@@ -34,10 +34,10 @@ export function SiteNav() {
         <div className="container-x flex items-center justify-between">
           <Link
             to="/"
-            className="font-display text-xl md:text-2xl tracking-wide text-[var(--cream)]"
+            className="font-display text-xl md:text-2xl tracking-wide text-[var(--cream)] text-red-600"
             onClick={() => setOpen(false)}
           >
-            Samresh <span className="text-[var(--crimson)]">·</span> Kumar
+            {"\u200B"}
           </Link>
           <nav className="hidden md:flex items-center gap-10">
             {links.map((l) => (
