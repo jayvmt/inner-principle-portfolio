@@ -12,7 +12,7 @@ export function SiteFooter() {
     <footer className="bg-[var(--ink)] text-[var(--light-text)] border-t-2 border-[var(--crimson)]">
       <div className="container-x py-14 grid grid-cols-1 md:grid-cols-3 items-center gap-8">
         <div className="font-display text-2xl tracking-wide">
-          Samresh <span className="text-[var(--crimson)]">·</span> Kumar
+          {"\u200B"}
         </div>
         <nav className="flex justify-center gap-6 md:gap-8 font-condensed uppercase tracking-[0.22em] text-xs">
           <Link to="/" className="hover:text-[var(--crimson)]">Home</Link>
