@@ -1,0 +1,192 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { GraduationCap, Globe, BookOpen, Briefcase, Linkedin, Facebook, Instagram } from "lucide-react";
+import { useReveal } from "@/hooks/use-reveal";
+import heroPhoto from "@/assets/samresh-red-tie-office.jpg";
+import bwPhoto from "@/assets/samresh-bw-executive.jpg";
+import casualPhoto from "@/assets/samresh-casual-outdoor.jpg";
+import headshot from "@/assets/samresh-headshot-formal.jpg";
+import facebookCover from "@/assets/samresh-facebook-cover.png";
+import bookSplit from "@/assets/book-hero-held-two-hands.jpg";
+
+export const Route = createFileRoute("/about")({
+  head: () => ({
+    meta: [
+      { title: "About — Samresh Kumar" },
+      { name: "description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur and investor across India, Vietnam, and South Korea." },
+      { property: "og:title", content: "About — Samresh Kumar" },
+      { property: "og:description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur across India, Vietnam, and South Korea." },
+      { property: "og:url", content: "/about" },
+    ],
+    links: [{ rel: "canonical", href: "/about" }],
+  }),
+  component: AboutPage,
+});
+
+function AboutPage() {
+  useReveal();
+  return (
+    <>
+      {/* HERO */}
+      <section className="relative min-h-screen bg-[var(--ink)] text-[var(--cream)] flex items-center justify-center overflow-hidden pt-28 pb-12">
+        <h1
+          aria-hidden
+          className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2 text-center font-display text-[18vw] md:text-[15vw] leading-none text-[var(--crimson)]/20 select-none"
+        >
+          SAMRESH
+        </h1>
+        <div className="relative container-x flex flex-col items-center text-center">
+          <div className="hidden md:flex absolute top-1/3 left-12 flex-col items-start">
+            <span className="eyebrow">Author</span>
+          </div>
+          <div className="hidden md:flex absolute top-1/3 right-12 flex-col items-end">
+            <span className="eyebrow">Entrepreneur</span>
+          </div>
+          <img
+            src={heroPhoto}
+            alt="Samresh Kumar"
+            className="relative w-72 md:w-[28rem] aspect-[3/4] object-cover object-top mt-12"
+          />
+          <p className="mt-10 font-condensed uppercase tracking-[0.4em] text-sm md:text-base text-[var(--cream)]">
+            Clarity <span className="text-[var(--crimson)]">|</span> Discipline <span className="text-[var(--crimson)]">|</span> Inner Transformation
+          </p>
+          <p className="mt-4 max-w-xl text-[var(--cream)]/70 font-display italic text-lg">
+            Helping people build clarity, discipline &amp; inner transformation for modern life.
+          </p>
+        </div>
+      </section>
+
+      {/* THE STORY */}
+      <section className="bg-[var(--cream)] py-28">
+        <div className="container-x max-w-4xl">
+          <span className="eyebrow fade-up">The Story</span>
+          <h2 className="fade-up font-display text-5xl md:text-7xl mt-4 leading-[1.05] text-[var(--ink)]">
+            Built for the outside.<br/>
+            <span className="italic text-[var(--crimson)]">Searching inside.</span>
+          </h2>
+          <div className="mt-12 space-y-7 text-lg text-[var(--ink)]/75 leading-relaxed">
+            <p className="fade-up">
+              Samresh Kumar has spent the better part of two decades building businesses,
+              leading teams, and living at full speed across India, Vietnam, and beyond.
+              An IIT-trained engineer with an MBA from IIM, he went on to work at
+              world-class consultancies and build companies across three countries.
+            </p>
+            <p className="fade-up">
+              On the outside, by almost every measure, he was succeeding. On the inside,
+              something was off. He realised, slowly and then all at once, that his
+              elite education had prepared him brilliantly for the external game — and
+              taught him almost nothing about the internal one.
+            </p>
+            <p className="fade-up">
+              The result of years of honest self-examination, trial, error, and reflection
+              is <span className="italic font-display">9 Principles</span> — a book he describes
+              not as theory, but as a lived account of nine inner principles he has tested,
+              refined, and continues to practise every day.
+            </p>
+            <p className="fade-up">
+              Today, Samresh splits his time between his business ventures in Vietnam and
+              South Korea, writing, and working on ideas that bridge Eastern wisdom with
+              the language of high performance.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* CREDENTIALS */}
+      <section className="bg-[var(--ink)] text-[var(--cream)] py-20">
+        <div className="container-x grid grid-cols-2 md:grid-cols-4 gap-px bg-white/10">
+          {[
+            { icon: GraduationCap, label: "IIT Delhi", sub: "Engineering" },
+            { icon: GraduationCap, label: "IIM", sub: "MBA" },
+            { icon: Globe, label: "3 Countries", sub: "India · Vietnam · South Korea" },
+            { icon: BookOpen, label: "1 Book", sub: "9 Principles (2025)" },
+          ].map((c) => (
+            <div key={c.label} className="bg-[var(--ink)] p-8 text-center">
+              <c.icon size={28} className="mx-auto text-[var(--crimson)]" strokeWidth={1.4} />
+              <div className="mt-4 font-display text-2xl">{c.label}</div>
+              <div className="mt-1 font-condensed uppercase tracking-[0.22em] text-[10px] text-[var(--cream)]/60">
+                {c.sub}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* GALLERY */}
+      <section className="bg-[var(--cream)] py-28">
+        <div className="container-x">
+          <span className="eyebrow fade-up">In Frame</span>
+          <h2 className="fade-up font-display text-5xl md:text-6xl mt-4 text-[var(--ink)]">
+            Moments &amp; milestones.
+          </h2>
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-3 gap-4">
+            {[
+              { src: heroPhoto, h: "aspect-[3/4]" },
+              { src: bwPhoto, h: "aspect-[4/3]" },
+              { src: casualPhoto, h: "aspect-[3/4]" },
+              { src: headshot, h: "aspect-[4/5]" },
+              { src: facebookCover, h: "aspect-[16/9] col-span-2" },
+            ].map((img, i) => (
+              <div key={i} className={`overflow-hidden ${img.h} fade-up`}>
+                <img
+                  src={img.src}
+                  alt=""
+                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ENTREPRENEUR */}
+      <section className="bg-[var(--charcoal)] text-[var(--cream)] py-28">
+        <div className="container-x grid md:grid-cols-2 gap-16 items-center">
+          <div className="fade-up">
+            <span className="eyebrow">The Entrepreneur</span>
+            <h2 className="font-display text-5xl md:text-6xl mt-4 leading-tight">
+              Two decades. Three countries. <span className="italic text-[var(--crimson)]">One clear vision.</span>
+            </h2>
+            <p className="mt-8 text-[var(--cream)]/75 leading-relaxed text-lg">
+              Beyond the book, Samresh is an active entrepreneur and investor. He has
+              built and led businesses in the energy, technology, and consulting sectors
+              across India, Vietnam, and South Korea. His work has been recognised at
+              industry events including the Solar Assets Asia conference, where his
+              company received recognition for contributions to clean energy development
+              in Southeast Asia.
+            </p>
+            <div className="mt-8 inline-flex items-center gap-3 font-condensed uppercase tracking-[0.22em] text-xs text-[var(--cream)]/60">
+              <Briefcase size={14} className="text-[var(--crimson)]" /> Energy · Technology · Consulting
+            </div>
+          </div>
+          <img src={bookSplit} alt="9 Principles" className="w-full aspect-[4/5] object-cover fade-up" />
+        </div>
+      </section>
+
+      {/* SOCIAL */}
+      <section className="bg-[var(--ink)] text-[var(--cream)] py-24 text-center">
+        <div className="container-x fade-up">
+          <span className="eyebrow">Stay Connected</span>
+          <h2 className="font-display text-4xl md:text-5xl mt-4">Follow the journey</h2>
+          <div className="mt-10 flex justify-center gap-6">
+            {[
+              { href: "https://www.linkedin.com/in/samresh/", Icon: Linkedin, label: "LinkedIn" },
+              { href: "https://www.facebook.com/profile.php?id=61572011407811", Icon: Facebook, label: "Facebook" },
+              { href: "https://www.instagram.com/ninebysam?igsh=MTUxMTB1NGx0Y2dyNA==", Icon: Instagram, label: "Instagram" },
+            ].map((s) => (
+              <a
+                key={s.label}
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={s.label}
+                className="w-14 h-14 rounded-full border border-[var(--cream)]/30 flex items-center justify-center hover:bg-[var(--crimson)] hover:border-[var(--crimson)] transition-colors"
+              >
+                <s.Icon size={20} />
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
