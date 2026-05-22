@@ -9,10 +9,10 @@ import bookCover from "@/assets/book-3d-beige-standing.jpg";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Samresh Kumar" },
-      { name: "description", content: "Reach Samresh Kumar — for the book, speaking opportunities, or business conversations." },
-      { property: "og:title", content: "Contact — Samresh Kumar" },
-      { property: "og:description", content: "Reach Samresh Kumar — for the book, speaking, or business." },
+      { title: "Contact - Samresh Kumar" },
+      { name: "description", content: "Reach Samresh Kumar - for the book, speaking opportunities, or business conversations." },
+      { property: "og:title", content: "Contact - Samresh Kumar" },
+      { property: "og:description", content: "Reach Samresh Kumar - for the book, speaking, or business." },
       { property: "og:url", content: "/contact" },
     ],
     links: [{ rel: "canonical", href: "/contact" }],
@@ -44,7 +44,7 @@ function ContactPage() {
           <h1 className="font-display text-7xl md:text-9xl mt-6 leading-none">Let's connect.</h1>
           <div className="w-20 h-px bg-[var(--crimson)] mt-8" />
           <p className="mt-8 max-w-2xl text-xl font-display italic text-[var(--cream)]/75">
-            Whether it's about the book, a speaking opportunity, or a business conversation — reach out.
+            Whether it's about the book, a speaking opportunity, or a business conversation - reach out.
           </p>
         </div>
       </section>
@@ -101,7 +101,7 @@ function ContactPage() {
               <div>
                 <div className="eyebrow">The Book</div>
                 <div className="font-display text-2xl mt-1 text-[var(--ink)]">9 Principles</div>
-                <a href="mailto:samresh.kumar@gmail.com?subject=9 Principles — Book Inquiry"
+                <a href="mailto:samresh.kumar@gmail.com?subject=9 Principles - Book Inquiry"
                    className="mt-3 inline-flex items-center gap-2 text-xs font-condensed uppercase tracking-[0.22em] text-[var(--crimson)] border-b border-[var(--crimson)] pb-0.5">
                   Get the book <ArrowRight size={12} />
                 </a>

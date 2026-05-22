@@ -2,19 +2,19 @@ import { createFileRoute } from "@tanstack/react-router";
 import { GraduationCap, Globe, BookOpen, Briefcase, Linkedin, Facebook, Instagram } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
 import heroBanner from "@/assets/about-hero-banner.png";
-import heroPhoto from "@/assets/samresh-red-tie-office.jpg";
-import bwPhoto from "@/assets/samresh-bw-executive.jpg";
-import casualPhoto from "@/assets/samresh-casual-outdoor.jpg";
-import headshot from "@/assets/samresh-headshot-formal.jpg";
-import facebookCover from "@/assets/samresh-facebook-cover.png";
+import galleryRedTie from "@/assets/gallery-red-tie-office.jpg";
+import galleryMountain from "@/assets/gallery-mountain-cafe.jpg";
+import galleryTeam from "@/assets/gallery-team-meeting.jpg";
+import galleryBlueSuit from "@/assets/gallery-blue-suit-portrait.jpg";
+import galleryBw from "@/assets/gallery-bw-portrait.jpg";
 import bookSplit from "@/assets/book-hero-held-two-hands.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Samresh Kumar" },
+      { title: "About - Samresh Kumar" },
       { name: "description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur and investor across India, Vietnam, and South Korea." },
-      { property: "og:title", content: "About — Samresh Kumar" },
+      { property: "og:title", content: "About - Samresh Kumar" },
       { property: "og:description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur across India, Vietnam, and South Korea." },
       { property: "og:url", content: "/about" },
     ],
@@ -40,7 +40,7 @@ function AboutPage() {
           <figure className="relative w-full border border-[var(--ink)]/10 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] overflow-hidden bg-white">
             <img
               src={heroBanner}
-              alt="Samresh Kumar — Author & Entrepreneur"
+              alt="Samresh Kumar - Author & Entrepreneur"
               className="w-full h-auto block"
             />
           </figure>
@@ -69,12 +69,12 @@ function AboutPage() {
             <p className="fade-up">
               On the outside, by almost every measure, he was succeeding. On the inside,
               something was off. He realised, slowly and then all at once, that his
-              elite education had prepared him brilliantly for the external game — and
+              elite education had prepared him brilliantly for the external game - and
               taught him almost nothing about the internal one.
             </p>
             <p className="fade-up">
               The result of years of honest self-examination, trial, error, and reflection
-              is <span className="italic font-display">9 Principles</span> — a book he describes
+              is <span className="italic font-display">9 Principles</span> - a book he describes
               not as theory, but as a lived account of nine inner principles he has tested,
               refined, and continues to practise every day.
             </p>
@@ -114,18 +114,18 @@ function AboutPage() {
           <h2 className="fade-up font-display text-5xl md:text-6xl mt-4 text-[var(--ink)]">
             Moments &amp; milestones.
           </h2>
-          <div className="mt-16 grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-3 gap-4 auto-rows-[260px] md:auto-rows-[320px]">
             {[
-              { src: heroPhoto, h: "aspect-[3/4]" },
-              { src: bwPhoto, h: "aspect-[4/3]" },
-              { src: casualPhoto, h: "aspect-[3/4]" },
-              { src: headshot, h: "aspect-[4/5]" },
-              { src: facebookCover, h: "aspect-[16/9] col-span-2" },
+              { src: galleryBlueSuit, alt: "Samresh Kumar portrait in blue suit", span: "row-span-1 col-span-1" },
+              { src: galleryRedTie, alt: "Samresh Kumar at office in red tie", span: "row-span-2 col-span-1" },
+              { src: galleryBw, alt: "Black and white portrait of Samresh Kumar", span: "row-span-1 col-span-1" },
+              { src: galleryTeam, alt: "Samresh Kumar with his team", span: "row-span-1 col-span-2" },
+              { src: galleryMountain, alt: "Samresh Kumar at mountain cafe in Vietnam", span: "row-span-1 col-span-1" },
             ].map((img, i) => (
-              <div key={i} className={`overflow-hidden ${img.h} fade-up`}>
+              <div key={i} className={`overflow-hidden ${img.span} fade-up`}>
                 <img
                   src={img.src}
-                  alt=""
+                  alt={img.alt}
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                 />
               </div>

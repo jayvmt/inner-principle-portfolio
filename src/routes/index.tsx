@@ -11,10 +11,10 @@ import bookFlat from "@/assets/book-3d-beige-flat.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Samresh Kumar — Author of 9 Principles" },
-      { name: "description", content: "9 Principles — a modern guide to clarity, discipline and inner transformation by author and entrepreneur Samresh Kumar." },
-      { property: "og:title", content: "Samresh Kumar — Author of 9 Principles" },
-      { property: "og:description", content: "9 Principles — a modern guide to clarity, discipline and inner transformation." },
+      { title: "Samresh Kumar - Author of 9 Principles" },
+      { name: "description", content: "9 Principles - a modern guide to clarity, discipline and inner transformation by author and entrepreneur Samresh Kumar." },
+      { property: "og:title", content: "Samresh Kumar - Author of 9 Principles" },
+      { property: "og:description", content: "9 Principles - a modern guide to clarity, discipline and inner transformation." },
       { property: "og:url", content: "/" },
     ],
     links: [{ rel: "canonical", href: "/" }],
@@ -108,7 +108,7 @@ function HomePage() {
                 Inside, something was missing.
               </p>
               <p>
-                The education from IIT and IIM — and years at world-class consultancies —
+                The education from IIT and IIM - and years at world-class consultancies -
                 had prepared him brilliantly for the external game. It taught him almost
                 nothing about the internal one.
               </p>
@@ -172,7 +172,7 @@ function HomePage() {
             <p className="mt-6 text-lg text-[var(--ink)]/70 leading-relaxed">
               This book is for anyone performing well on the outside but knowing
               something is missing on the inside. Students, professionals,
-              entrepreneurs, athletes, and parents — anyone navigating a complex
+              entrepreneurs, athletes, and parents - anyone navigating a complex
               world while trying to stay grounded.
             </p>
           </div>
@@ -202,7 +202,7 @@ function HomePage() {
             Ready to live from the inside out?
           </h2>
           <p className="mt-4 font-condensed uppercase tracking-[0.28em] text-sm text-[var(--cream)]/85">
-            9 Principles by Samresh Kumar — available now
+            9 Principles by Samresh Kumar - available now
           </p>
           <Link
             to="/contact"
@@ -222,7 +222,7 @@ function HomePage() {
             <h2 className="font-display text-5xl md:text-6xl mt-4">Samresh Kumar</h2>
             <p className="mt-6 text-[var(--cream)]/70 leading-relaxed text-lg">
               IIT &amp; IIM alumnus. Entrepreneur and investor operating across India,
-              Vietnam, and South Korea for two decades. Author of <span className="italic">9 Principles</span> — his first book.
+              Vietnam, and South Korea for two decades. Author of <span className="italic">9 Principles</span> - his first book.
             </p>
             <Link
               to="/about"
