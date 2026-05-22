@@ -10,15 +10,7 @@ const links = [
 ] as const;
 
 export function SiteNav() {
-  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -26,18 +18,15 @@ export function SiteNav() {
 
   return (
     <>
-      <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-          scrolled ? "bg-[var(--ink)]/95 backdrop-blur-md py-3 border-b border-white/5" : "bg-transparent py-6"
-        }`}
-      >
+      <header className="fixed top-0 left-0 right-0 z-50 bg-[var(--ink)]/95 backdrop-blur-md py-4 border-b border-white/5">
         <div className="container-x flex items-center justify-between">
           <Link
             to="/"
-            className="font-display text-xl md:text-2xl tracking-wide text-[var(--cream)] text-red-600"
+            className="font-display text-xl md:text-2xl tracking-wide leading-none flex items-center gap-2"
             onClick={() => setOpen(false)}
           >
-            {"\u200B"}
+            <span className="text-[var(--crimson)]">Samresh</span>
+            <span className="text-[var(--cream)]">Kumar</span>
           </Link>
           <nav className="hidden md:flex items-center gap-10">
             {links.map((l) => (
