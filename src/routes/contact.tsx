@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Phone, Mail, Linkedin, Facebook, Instagram, ArrowRight, MapPin } from "lucide-react";
+import { Mail, Linkedin, Facebook, Instagram, ArrowRight, MapPin } from "lucide-react";
 import { useState } from "react";
 import { useReveal } from "@/hooks/use-reveal";
 import { toast } from "sonner";
@@ -60,15 +60,6 @@ function ContactPage() {
             </h2>
 
             <div className="mt-10 space-y-6">
-              <a href="tel:+84902389060" className="flex items-center gap-5 group">
-                <span className="w-12 h-12 rounded-full bg-[var(--ink)] text-[var(--cream)] flex items-center justify-center group-hover:bg-[var(--crimson)] transition-colors">
-                  <Phone size={18} />
-                </span>
-                <div>
-                  <div className="font-condensed uppercase tracking-[0.22em] text-[10px] text-[var(--ink)]/55">Phone</div>
-                  <div className="font-display text-xl text-[var(--ink)]">+84 90 238 90 60</div>
-                </div>
-              </a>
               <a href="mailto:samresh.kumar@gmail.com" className="flex items-center gap-5 group">
                 <span className="w-12 h-12 rounded-full bg-[var(--ink)] text-[var(--cream)] flex items-center justify-center group-hover:bg-[var(--crimson)] transition-colors">
                   <Mail size={18} />
