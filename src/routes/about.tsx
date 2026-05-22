@@ -2,11 +2,11 @@ import { createFileRoute } from "@tanstack/react-router";
 import { GraduationCap, Globe, BookOpen, Briefcase, Linkedin, Facebook, Instagram } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
 import heroBanner from "@/assets/about-hero-banner.png";
-import heroPhoto from "@/assets/samresh-red-tie-office.jpg";
-import bwPhoto from "@/assets/samresh-bw-executive.jpg";
-import casualPhoto from "@/assets/samresh-casual-outdoor.jpg";
-import headshot from "@/assets/samresh-headshot-formal.jpg";
-import facebookCover from "@/assets/samresh-facebook-cover.png";
+import galleryRedTie from "@/assets/gallery-red-tie-office.jpg";
+import galleryMountain from "@/assets/gallery-mountain-cafe.jpg";
+import galleryTeam from "@/assets/gallery-team-meeting.jpg";
+import galleryBlueSuit from "@/assets/gallery-blue-suit-portrait.jpg";
+import galleryBw from "@/assets/gallery-bw-portrait.jpg";
 import bookSplit from "@/assets/book-hero-held-two-hands.jpg";
 
 export const Route = createFileRoute("/about")({
@@ -114,18 +114,18 @@ function AboutPage() {
           <h2 className="fade-up font-display text-5xl md:text-6xl mt-4 text-[var(--ink)]">
             Moments &amp; milestones.
           </h2>
-          <div className="mt-16 grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-3 gap-4 auto-rows-[260px] md:auto-rows-[320px]">
             {[
-              { src: heroPhoto, h: "aspect-[3/4]" },
-              { src: bwPhoto, h: "aspect-[4/3]" },
-              { src: casualPhoto, h: "aspect-[3/4]" },
-              { src: headshot, h: "aspect-[4/5]" },
-              { src: facebookCover, h: "aspect-[16/9] col-span-2" },
+              { src: galleryBlueSuit, alt: "Samresh Kumar portrait in blue suit", span: "row-span-1 col-span-1" },
+              { src: galleryRedTie, alt: "Samresh Kumar at office in red tie", span: "row-span-2 col-span-1" },
+              { src: galleryBw, alt: "Black and white portrait of Samresh Kumar", span: "row-span-1 col-span-1" },
+              { src: galleryTeam, alt: "Samresh Kumar with his team", span: "row-span-1 col-span-2" },
+              { src: galleryMountain, alt: "Samresh Kumar at mountain cafe in Vietnam", span: "row-span-1 col-span-1" },
             ].map((img, i) => (
-              <div key={i} className={`overflow-hidden ${img.h} fade-up`}>
+              <div key={i} className={`overflow-hidden ${img.span} fade-up`}>
                 <img
                   src={img.src}
-                  alt=""
+                  alt={img.alt}
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                 />
               </div>
