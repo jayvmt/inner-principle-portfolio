@@ -38,8 +38,10 @@ export function SiteFooter() {
       <div className="border-t border-white/10">
         <div className="container-x py-5 flex flex-col md:flex-row gap-2 justify-between text-xs text-[var(--light-text)]/60 font-condensed uppercase tracking-[0.2em]">
           <span>© 2025 Samresh Kumar. All rights reserved.</span>
+          <span>Developed by <a href="#" className="text-[var(--crimson)] hover:underline">Viral Marketing Trends</a></span>
           <span>9 Principles — Read · Reflect · Transform</span>
         </div>
+
       </div>
     </footer>
   );
