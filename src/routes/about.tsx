@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GraduationCap, Globe, BookOpen, Briefcase, Linkedin, Facebook, Instagram } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
+import heroBanner from "@/assets/about-hero-banner.png";
 import heroPhoto from "@/assets/samresh-red-tie-office.jpg";
 import bwPhoto from "@/assets/samresh-bw-executive.jpg";
 import casualPhoto from "@/assets/samresh-casual-outdoor.jpg";
@@ -27,33 +28,28 @@ function AboutPage() {
   return (
     <>
       {/* HERO */}
-      <section className="relative min-h-screen bg-[var(--ink)] text-[var(--cream)] flex items-center justify-center overflow-hidden pt-28 pb-12">
-        <h1
-          aria-hidden
-          className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2 text-center font-display text-[18vw] md:text-[15vw] leading-none text-[var(--crimson)]/20 select-none"
-        >
-          SAMRESH
-        </h1>
-        <div className="relative container-x flex flex-col items-center text-center">
-          <div className="hidden md:flex absolute top-1/3 left-12 flex-col items-start">
-            <span className="eyebrow">Author</span>
+      <section className="relative bg-[var(--cream)] pt-28 pb-16">
+        <div className="container-x">
+          <div className="text-center mb-10 fade-up">
+            <span className="eyebrow">Portrait</span>
+            <h1 className="font-display text-4xl md:text-6xl mt-3 text-[var(--ink)] tracking-tight">
+              Samresh <span className="italic text-[var(--crimson)]">Kumar</span>
+            </h1>
+            <div className="mx-auto mt-4 h-px w-24 bg-[var(--crimson)]" />
           </div>
-          <div className="hidden md:flex absolute top-1/3 right-12 flex-col items-end">
-            <span className="eyebrow">Entrepreneur</span>
-          </div>
-          <img
-            src={heroPhoto}
-            alt="Samresh Kumar"
-            className="relative w-72 md:w-[28rem] aspect-[3/4] object-cover object-top mt-12"
-          />
-          <p className="mt-10 font-condensed uppercase tracking-[0.4em] text-sm md:text-base text-[var(--cream)]">
-            Clarity <span className="text-[var(--crimson)]">|</span> Discipline <span className="text-[var(--crimson)]">|</span> Inner Transformation
-          </p>
-          <p className="mt-4 max-w-xl text-[var(--cream)]/70 font-display italic text-lg">
-            Helping people build clarity, discipline &amp; inner transformation for modern life.
+          <figure className="relative w-full border border-[var(--ink)]/10 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] overflow-hidden bg-white">
+            <img
+              src={heroBanner}
+              alt="Samresh Kumar — Author & Entrepreneur"
+              className="w-full h-auto block"
+            />
+          </figure>
+          <p className="mt-8 text-center font-display italic text-xl md:text-2xl text-[var(--ink)]/70 max-w-2xl mx-auto">
+            Clarity · Discipline · Inner Transformation
           </p>
         </div>
       </section>
+
 
       {/* THE STORY */}
       <section className="bg-[var(--cream)] py-28">
