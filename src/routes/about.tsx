@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { GraduationCap, Globe, BookOpen, Briefcase, Linkedin, Facebook, Instagram } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
 import heroBanner from "@/assets/about-hero-banner.png";
-import galleryRedTie from "@/assets/gallery-red-tie-office.jpg";
+import galleryRedTie from "@/assets/gallery-red-tie-office.png";
 import galleryMountain from "@/assets/gallery-mountain-cafe.jpg";
 import galleryTeam from "@/assets/gallery-team-meeting.jpg";
 import galleryBlueSuit from "@/assets/gallery-blue-suit-portrait.jpg";
@@ -31,7 +31,7 @@ function AboutPage() {
       <section className="relative bg-[var(--cream)] pt-28 pb-16">
         <div className="container-x">
           <div className="text-center mb-10 fade-up">
-            <span className="eyebrow">Portrait</span>
+            <span className="eyebrow">PortFolio</span>
             <h1 className="font-display text-4xl md:text-6xl mt-3 text-[var(--ink)] tracking-tight">
               Samresh <span className="italic text-[var(--crimson)]">Kumar</span>
             </h1>
@@ -126,7 +126,7 @@ function AboutPage() {
                 <img
                   src={img.src}
                   alt={img.alt}
-                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full hover:scale-105 transition-transform duration-700 object-contain mx-0"
                 />
               </div>
             ))}
