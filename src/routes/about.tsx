@@ -114,7 +114,7 @@ function AboutPage() {
           <h2 className="fade-up font-display text-5xl md:text-6xl mt-4 text-[var(--ink)]">
             Moments &amp; milestones.
           </h2>
-          <div className="mt-16 grid grid-cols-2 md:grid-cols-3 gap-4 auto-rows-[260px] md:auto-rows-[320px]">
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-3 gap-0 auto-rows-[260px] md:auto-rows-[320px]">
             {[
               { src: galleryBlueSuit, alt: "Samresh Kumar portrait in blue suit", span: "row-span-1 col-span-1" },
               { src: galleryRedTie, alt: "Samresh Kumar at office in red tie", span: "row-span-2 col-span-1" },
@@ -122,11 +122,11 @@ function AboutPage() {
               { src: galleryTeam, alt: "Samresh Kumar with his team", span: "row-span-1 col-span-2" },
               { src: galleryMountain, alt: "Samresh Kumar at mountain cafe in Vietnam", span: "row-span-1 col-span-1" },
             ].map((img, i) => (
-              <div key={i} className={`overflow-hidden ${img.span} fade-up`}>
+              <div key={i} className={`overflow-hidden bg-[var(--ink)] ${img.span} fade-up`}>
                 <img
                   src={img.src}
                   alt={img.alt}
-                  className="w-full h-full hover:scale-105 transition-transform duration-700 object-contain mx-0"
+                  className="w-full h-full object-cover block hover:scale-105 transition-transform duration-700"
                 />
               </div>
             ))}
