@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GraduationCap, Globe, BookOpen, Briefcase, Linkedin, Facebook, Instagram } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
+import heroBanner from "@/assets/about-hero-banner.png";
 import heroPhoto from "@/assets/samresh-red-tie-office.jpg";
 import bwPhoto from "@/assets/samresh-bw-executive.jpg";
 import casualPhoto from "@/assets/samresh-casual-outdoor.jpg";
