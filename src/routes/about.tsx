@@ -12,9 +12,9 @@ import bookSplit from "@/assets/book-hero-held-two-hands.jpg";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Samresh Kumar" },
+      { title: "About - Samresh Kumar" },
       { name: "description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur and investor across India, Vietnam, and South Korea." },
-      { property: "og:title", content: "About — Samresh Kumar" },
+      { property: "og:title", content: "About - Samresh Kumar" },
       { property: "og:description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur across India, Vietnam, and South Korea." },
       { property: "og:url", content: "/about" },
     ],
@@ -40,7 +40,7 @@ function AboutPage() {
           <figure className="relative w-full border border-[var(--ink)]/10 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] overflow-hidden bg-white">
             <img
               src={heroBanner}
-              alt="Samresh Kumar — Author & Entrepreneur"
+              alt="Samresh Kumar - Author & Entrepreneur"
               className="w-full h-auto block"
             />
           </figure>
@@ -69,12 +69,12 @@ function AboutPage() {
             <p className="fade-up">
               On the outside, by almost every measure, he was succeeding. On the inside,
               something was off. He realised, slowly and then all at once, that his
-              elite education had prepared him brilliantly for the external game — and
+              elite education had prepared him brilliantly for the external game - and
               taught him almost nothing about the internal one.
             </p>
             <p className="fade-up">
               The result of years of honest self-examination, trial, error, and reflection
-              is <span className="italic font-display">9 Principles</span> — a book he describes
+              is <span className="italic font-display">9 Principles</span> - a book he describes
               not as theory, but as a lived account of nine inner principles he has tested,
               refined, and continues to practise every day.
             </p>
