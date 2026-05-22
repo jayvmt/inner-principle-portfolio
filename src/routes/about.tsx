@@ -45,7 +45,7 @@ function AboutPage() {
             />
           </figure>
           <p className="mt-8 text-center font-display italic text-xl md:text-2xl text-[var(--ink)]/70 max-w-2xl mx-auto">
-            Clarity · Discipline · Inner Transformation
+            9 Principles | to live a life inside out
           </p>
         </div>
       </section>
