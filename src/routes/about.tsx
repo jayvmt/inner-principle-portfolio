@@ -166,7 +166,7 @@ function AboutPage() {
           <div className="mt-10 flex justify-center gap-6">
             {[
               { href: "https://www.linkedin.com/in/samresh/", Icon: Linkedin, label: "LinkedIn" },
-              { href: "https://www.facebook.com/profile.php?id=61572011407811", Icon: Facebook, label: "Facebook" },
+              { href: "https://www.facebook.com/people/NinebySam/61572011407811/", Icon: Facebook, label: "Facebook" },
               { href: "https://www.instagram.com/ninebysam?igsh=MTUxMTB1NGx0Y2dyNA==", Icon: Instagram, label: "Instagram" },
             ].map((s) => (
               <a
