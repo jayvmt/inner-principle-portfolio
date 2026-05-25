@@ -145,9 +145,9 @@ function ContactPage() {
       <section className="bg-[var(--charcoal)] text-[var(--cream)] py-20 text-center">
         <div className="container-x">
           <MapPin size={28} className="mx-auto text-[var(--crimson)]" strokeWidth={1.4} />
-          <p className="mt-6 font-display text-3xl md:text-4xl">Based in Ho Chi Minh City, Vietnam</p>
-          <p className="mt-3 font-condensed uppercase tracking-[0.28em] text-xs text-[var(--cream)]/60">
-            Operating across India · Vietnam · South Korea
+          <p className="mt-6 font-display text-3xl md:text-4xl">Operating across India · Vietnam · Shri Lanka</p>
+          <p className="mt-3 font-condensed uppercase tracking-[0.28em] text-4xl">
+            
           </p>
         </div>
       </section>
