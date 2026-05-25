@@ -3,7 +3,7 @@ import { Linkedin, Facebook, Instagram } from "lucide-react";
 
 const socials = [
   { href: "https://www.linkedin.com/in/samresh/", icon: Linkedin, label: "LinkedIn" },
-  { href: "https://www.facebook.com/profile.php?id=61572011407811", icon: Facebook, label: "Facebook" },
+  { href: "https://www.facebook.com/people/NinebySam/61572011407811/", icon: Facebook, label: "Facebook" },
   { href: "https://www.instagram.com/ninebysam?igsh=MTUxMTB1NGx0Y2dyNA==", icon: Instagram, label: "Instagram" },
 ];
 
