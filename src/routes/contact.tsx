@@ -76,7 +76,7 @@ function ContactPage() {
             <div className="space-y-3">
               {[
                 { Icon: Linkedin, label: "linkedin.com/in/samresh", href: "https://www.linkedin.com/in/samresh/" },
-                { Icon: Facebook, label: "facebook.com/samresh", href: "https://www.facebook.com/profile.php?id=61572011407811" },
+                { Icon: Facebook, label: "facebook.com/NinebySam", href: "https://www.facebook.com/profile.php?id=61572011407811" },
                 { Icon: Instagram, label: "instagram.com/ninebysam", href: "https://www.instagram.com/ninebysam?igsh=MTUxMTB1NGx0Y2dyNA==" },
               ].map((s) => (
                 <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer"
