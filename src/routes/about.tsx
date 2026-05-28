@@ -114,15 +114,15 @@ function AboutPage() {
           <h2 className="fade-up font-display text-5xl md:text-6xl mt-4 text-[var(--ink)]">
             Moments &amp; milestones.
           </h2>
-          <div className="mt-16 grid grid-cols-2 md:grid-cols-3 gap-0 auto-rows-[260px] md:auto-rows-[320px]">
+          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { src: galleryBlueSuit, alt: "Samresh Kumar portrait in blue suit", span: "row-span-1 col-span-1" },
-              { src: galleryRedTie, alt: "Samresh Kumar at office in red tie", span: "row-span-2 col-span-1" },
-              { src: galleryBw, alt: "Black and white portrait of Samresh Kumar", span: "row-span-1 col-span-1" },
-              { src: galleryTeam, alt: "Samresh Kumar with his team", span: "row-span-1 col-span-2" },
-              { src: galleryMountain, alt: "Samresh Kumar at mountain cafe in Vietnam", span: "row-span-1 col-span-1" },
+              { src: galleryBlueSuit, alt: "Samresh Kumar portrait in blue suit" },
+              { src: galleryRedTie, alt: "Samresh Kumar at office in red tie" },
+              { src: galleryBw, alt: "Black and white portrait of Samresh Kumar" },
+              { src: galleryTeam, alt: "Samresh Kumar with his team" },
+              { src: galleryMountain, alt: "Samresh Kumar at mountain cafe in Vietnam" },
             ].map((img, i) => (
-              <div key={i} className={`overflow-hidden bg-[var(--ink)] ${img.span} fade-up`}>
+              <div key={i} className="overflow-hidden bg-[var(--ink)] aspect-[4/3] fade-up">
                 <img
                   src={img.src}
                   alt={img.alt}
