@@ -70,36 +70,45 @@ function AboutPage() {
 
       {/* THE STORY */}
       <section className="bg-[var(--cream)] py-28">
-        <div className="container-x max-w-4xl">
-          <span className="eyebrow fade-up">The Story</span>
-          <h2 className="fade-up font-display text-5xl md:text-7xl mt-4 leading-[1.05] text-[var(--ink)]">
-            Built for the outside.<br/>
-            <span className="italic text-[var(--crimson)]">Searching inside.</span>
-          </h2>
-          <div className="mt-12 space-y-7 text-lg text-[var(--ink)]/75 leading-relaxed">
-            <p className="fade-up">
-              Samresh Kumar has spent the better part of two decades building businesses,
-              leading teams, and living at full speed across India, Vietnam, and beyond.
-              An IIT-trained engineer with an MBA from IIM, he went on to work at
-              world-class consultancies and build companies across three countries.
-            </p>
-            <p className="fade-up">
-              On the outside, by almost every measure, he was succeeding. On the inside,
-              something was off. He realised, slowly and then all at once, that his
-              elite education had prepared him brilliantly for the external game - and
-              taught him almost nothing about the internal one.
-            </p>
-            <p className="fade-up">
-              The result of years of honest self-examination, trial, error, and reflection
-              is <span className="italic font-display">9 Principles</span> - a book he describes
-              not as theory, but as a lived account of nine inner principles he has tested,
-              refined, and continues to practise every day.
-            </p>
-            <p className="fade-up">
-              Today, Samresh splits his time between his business ventures in Vietnam and
-              South Korea, writing, and working on ideas that bridge Eastern wisdom with
-              the language of high performance.
-            </p>
+        <div className="container-x grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <div>
+            <span className="eyebrow fade-up">The Story</span>
+            <h2 className="fade-up font-display text-5xl md:text-6xl lg:text-7xl mt-4 leading-[1.05] text-[var(--ink)]">
+              Built for the outside.<br/>
+              <span className="italic text-[var(--crimson)]">Searching inside.</span>
+            </h2>
+            <div className="mt-12 space-y-7 text-lg text-[var(--ink)]/75 leading-relaxed">
+              <p className="fade-up">
+                Samresh Kumar has spent the better part of two decades building businesses,
+                leading teams, and living at full speed across India, Vietnam, and beyond.
+                An IIT-trained engineer with an MBA from IIM, he went on to work at
+                world-class consultancies and build companies across three countries.
+              </p>
+              <p className="fade-up">
+                On the outside, by almost every measure, he was succeeding. On the inside,
+                something was off. He realised, slowly and then all at once, that his
+                elite education had prepared him brilliantly for the external game - and
+                taught him almost nothing about the internal one.
+              </p>
+              <p className="fade-up">
+                The result of years of honest self-examination, trial, error, and reflection
+                is <span className="italic font-display">9 Principles</span> - a book he describes
+                not as theory, but as a lived account of nine inner principles he has tested,
+                refined, and continues to practise every day.
+              </p>
+              <p className="fade-up">
+                Today, Samresh splits his time between his business ventures in Vietnam and
+                South Korea, writing, and working on ideas that bridge Eastern wisdom with
+                the language of high performance.
+              </p>
+            </div>
+          </div>
+          <div className="fade-up order-first md:order-last">
+            <img
+              src={storyPortrait}
+              alt="Samresh Kumar portrait"
+              className="w-full h-auto aspect-square object-cover rounded-2xl shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)]"
+            />
           </div>
         </div>
       </section>
