@@ -7,6 +7,10 @@ import galleryMountain from "@/assets/gallery-mountain-cafe.jpg";
 import galleryTeam from "@/assets/gallery-team-meeting.jpg";
 import galleryBlueSuit from "@/assets/gallery-blue-suit-portrait.jpg";
 import galleryBw from "@/assets/gallery-bw-portrait.jpg";
+import gallerySolarAwards from "@/assets/gallery-solar-awards.jpeg";
+import galleryBlueSuit2 from "@/assets/gallery-blue-suit-portrait-2.jpeg";
+import galleryVideo1 from "@/assets/gallery-video-1.mp4";
+import galleryVideo2 from "@/assets/gallery-video-2.mp4";
 import bookSplit from "@/assets/book-hero-held-two-hands.jpg";
 
 export const Route = createFileRoute("/about")({
@@ -116,18 +120,34 @@ function AboutPage() {
           </h2>
           <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { src: galleryBlueSuit, alt: "Samresh Kumar portrait in blue suit" },
-              { src: galleryRedTie, alt: "Samresh Kumar at office in red tie" },
-              { src: galleryBw, alt: "Black and white portrait of Samresh Kumar" },
-              { src: galleryTeam, alt: "Samresh Kumar with his team" },
-              { src: galleryMountain, alt: "Samresh Kumar at mountain cafe in Vietnam" },
-            ].map((img, i) => (
+              { type: "image", src: galleryBlueSuit, alt: "Samresh Kumar portrait in blue suit" },
+              { type: "image", src: galleryRedTie, alt: "Samresh Kumar at office in red tie" },
+              { type: "image", src: galleryBw, alt: "Black and white portrait of Samresh Kumar" },
+              { type: "image", src: galleryTeam, alt: "Samresh Kumar with his team" },
+              { type: "image", src: galleryMountain, alt: "Samresh Kumar at mountain cafe in Vietnam" },
+              { type: "image", src: gallerySolarAwards, alt: "Samresh Kumar at Solar Assets Asia awards" },
+              { type: "image", src: galleryBlueSuit2, alt: "Samresh Kumar formal portrait in blue suit" },
+              { type: "video", src: galleryVideo1, alt: "Samresh Kumar video" },
+              { type: "video", src: galleryVideo2, alt: "Samresh Kumar video" },
+            ].map((item, i) => (
               <div key={i} className="overflow-hidden bg-[var(--ink)] aspect-[4/3] fade-up">
-                <img
-                  src={img.src}
-                  alt={img.alt}
-                  className="w-full h-full object-cover block hover:scale-105 transition-transform duration-700"
-                />
+                {item.type === "video" ? (
+                  <video
+                    src={item.src}
+                    aria-label={item.alt}
+                    className="w-full h-full object-cover block"
+                    muted
+                    loop
+                    playsInline
+                    autoPlay
+                  />
+                ) : (
+                  <img
+                    src={item.src}
+                    alt={item.alt}
+                    className="w-full h-full object-cover block hover:scale-105 transition-transform duration-700"
+                  />
+                )}
               </div>
             ))}
           </div>
