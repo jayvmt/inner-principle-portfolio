@@ -21,6 +21,8 @@ import galleryCricketLegends from "@/assets/gallery-cricket-legends.jpg";
 import galleryUnclesRestaurant from "@/assets/gallery-uncles-restaurant.jpg";
 import galleryWasimAkram from "@/assets/gallery-wasim-akram.jpg";
 import galleryFriendsMalaysia from "@/assets/gallery-friends-malaysia.jpg";
+import galleryVinaCapitalKeynote from "@/assets/gallery-vinacapital-keynote.jpg";
+import galleryVietnamPanel from "@/assets/gallery-vietnam-panel.jpg";
 import bookSplit from "@/assets/book-hero-held-two-hands.jpg";
 
 export const Route = createFileRoute("/about")({
@@ -147,6 +149,8 @@ function AboutPage() {
               { type: "image", src: galleryUnclesRestaurant, alt: "Samresh Kumar in Sri Lanka" },
               { type: "image", src: galleryWasimAkram, alt: "Samresh Kumar with Wasim Akram and Waqar Younis" },
               { type: "image", src: galleryFriendsMalaysia, alt: "Samresh Kumar with friends in Malaysia" },
+              { type: "image", src: galleryVinaCapitalKeynote, alt: "Samresh Kumar keynote on Renewable Energy in Vietnam at VinaCapital" },
+              { type: "image", src: galleryVietnamPanel, alt: "Samresh Kumar on Vietnam solar energy panel" },
               { type: "video", src: galleryVideo1, alt: "Samresh Kumar video" },
               { type: "video", src: galleryVideo2, alt: "Samresh Kumar video" },
             ].map((item, i) => (
