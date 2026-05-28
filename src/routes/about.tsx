@@ -11,6 +11,16 @@ import gallerySolarAwards from "@/assets/gallery-solar-awards.jpeg";
 import galleryBlueSuit2 from "@/assets/gallery-blue-suit-portrait-2.jpeg";
 import galleryVideo1 from "@/assets/gallery-video-1.mp4";
 import galleryVideo2 from "@/assets/gallery-video-2.mp4";
+import galleryInterviewHtv from "@/assets/gallery-interview-htv.jpg";
+import gallerySolarWeek2023 from "@/assets/gallery-solar-week-2023.jpg";
+import galleryGavaskar from "@/assets/gallery-gavaskar.jpg";
+import gallerySolarAssetsAsia from "@/assets/gallery-solar-assets-asia.jpg";
+import galleryPanelAsia from "@/assets/gallery-panel-asia.jpg";
+import galleryLeadership2024 from "@/assets/gallery-leadership-2024.jpg";
+import galleryCricketLegends from "@/assets/gallery-cricket-legends.jpg";
+import galleryUnclesRestaurant from "@/assets/gallery-uncles-restaurant.jpg";
+import galleryWasimAkram from "@/assets/gallery-wasim-akram.jpg";
+import galleryFriendsMalaysia from "@/assets/gallery-friends-malaysia.jpg";
 import bookSplit from "@/assets/book-hero-held-two-hands.jpg";
 
 export const Route = createFileRoute("/about")({
@@ -127,6 +137,16 @@ function AboutPage() {
               { type: "image", src: galleryMountain, alt: "Samresh Kumar at mountain cafe in Vietnam" },
               { type: "image", src: gallerySolarAwards, alt: "Samresh Kumar at Solar Assets Asia awards" },
               { type: "image", src: galleryBlueSuit2, alt: "Samresh Kumar formal portrait in blue suit" },
+              { type: "image", src: galleryInterviewHtv, alt: "Samresh Kumar HTV interview" },
+              { type: "image", src: gallerySolarWeek2023, alt: "Samresh Kumar at Solar Week Vietnam 2023 Leadership Awards" },
+              { type: "image", src: galleryGavaskar, alt: "Samresh Kumar with Sunil Gavaskar" },
+              { type: "image", src: gallerySolarAssetsAsia, alt: "Samresh Kumar receiving Solar Assets Asia 2024 award" },
+              { type: "image", src: galleryPanelAsia, alt: "Samresh Kumar on Solar Assets Asia 2024 panel" },
+              { type: "image", src: galleryLeadership2024, alt: "Samresh Kumar at Solar Quarter Leadership Awards 2024" },
+              { type: "image", src: galleryCricketLegends, alt: "Samresh Kumar with cricket legends" },
+              { type: "image", src: galleryUnclesRestaurant, alt: "Samresh Kumar in Sri Lanka" },
+              { type: "image", src: galleryWasimAkram, alt: "Samresh Kumar with Wasim Akram and Waqar Younis" },
+              { type: "image", src: galleryFriendsMalaysia, alt: "Samresh Kumar with friends in Malaysia" },
               { type: "video", src: galleryVideo1, alt: "Samresh Kumar video" },
               { type: "video", src: galleryVideo2, alt: "Samresh Kumar video" },
             ].map((item, i) => (
