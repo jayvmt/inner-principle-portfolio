@@ -123,8 +123,8 @@ function ContactPage() {
                 <textarea required name="message" rows={5}
                   className="w-full bg-transparent border-b border-[var(--ink)]/25 py-3 focus:border-[var(--crimson)] outline-none text-[var(--ink)] resize-none" />
               </div>
-              <button type="submit" disabled={sending}
-                className="inline-flex items-center gap-3 bg-[var(--crimson)] text-[var(--cream)] px-7 py-4 font-condensed uppercase tracking-[0.22em] text-xs hover:bg-[var(--crimson-deep)] transition-colors disabled:opacity-60">
+              <button type="submit"
+                className="inline-flex items-center gap-3 bg-[var(--crimson)] text-[var(--cream)] px-7 py-4 font-condensed uppercase tracking-[0.22em] text-xs hover:bg-[var(--crimson-deep)] transition-colors">
                 {sending ? "Sending…" : "Send message"} <ArrowRight size={16} />
               </button>
               <p className="text-xs italic text-[var(--ink)]/55">
