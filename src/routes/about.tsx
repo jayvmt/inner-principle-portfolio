@@ -30,9 +30,9 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About - Samresh Kumar" },
-      { name: "description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur and investor across India, Vietnam, and South Korea." },
+      { name: "description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur and investor across India, Vietnam, and Sri Lanka." },
       { property: "og:title", content: "About - Samresh Kumar" },
-      { property: "og:description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur across India, Vietnam, and South Korea." },
+      { property: "og:description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur across India, Vietnam, and Sri Lanka." },
       { property: "og:url", content: "/about" },
     ],
     links: [{ rel: "canonical", href: "/about" }],
@@ -98,7 +98,7 @@ function AboutPage() {
               </p>
               <p className="fade-up">
                 Today, Samresh splits his time between his business ventures in Vietnam and
-                South Korea, writing, and working on ideas that bridge Eastern wisdom with
+                Sri Lanka, writing, and working on ideas that bridge Eastern wisdom with
                 the language of high performance.
               </p>
             </div>
@@ -119,7 +119,7 @@ function AboutPage() {
           {[
             { icon: GraduationCap, label: "IIT Delhi", sub: "Engineering" },
             { icon: GraduationCap, label: "IIM", sub: "MBA" },
-            { icon: Globe, label: "3 Countries", sub: "India · Vietnam · South Korea" },
+            { icon: Globe, label: "3 Countries", sub: "India · Vietnam · Sri Lanka" },
             { icon: BookOpen, label: "1 Book", sub: "9 Principles (2025)" },
           ].map((c) => (
             <div key={c.label} className="bg-[var(--ink)] p-8 text-center">
@@ -199,7 +199,7 @@ function AboutPage() {
             <p className="mt-8 text-[var(--cream)]/75 leading-relaxed text-lg">
               Beyond the book, Samresh is an active entrepreneur and investor. He has
               built and led businesses in the energy, technology, and consulting sectors
-              across India, Vietnam, and South Korea. His work has been recognised at
+              across India, Vietnam, and Sri Lanka. His work has been recognised at
               industry events including the Solar Assets Asia conference, where his
               company received recognition for contributions to clean energy development
               in Southeast Asia.
