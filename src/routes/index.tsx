@@ -104,7 +104,7 @@ function HomePage() {
             <div className="mt-8 space-y-5 text-[var(--ink)]/75 leading-relaxed">
               <p>
                 For over two decades, Samresh Kumar built businesses across India,
-                Vietnam, and South Korea. By every external measure, he was succeeding.
+                Vietnam, and Sri Lanka. By every external measure, he was succeeding.
                 Inside, something was missing.
               </p>
               <p>
@@ -222,7 +222,7 @@ function HomePage() {
             <h2 className="font-display text-5xl md:text-6xl mt-4">Samresh Kumar</h2>
             <p className="mt-6 text-[var(--cream)]/70 leading-relaxed text-lg">
               IIT &amp; IIM alumnus. Entrepreneur and investor operating across India,
-              Vietnam, and South Korea for two decades. Author of <span className="italic">9 Principles</span> - his first book.
+              Vietnam, and Sri Lanka for two decades. Author of <span className="italic">9 Principles</span> - his first book.
             </p>
             <Link
               to="/about"
