@@ -124,7 +124,7 @@ function ContactPage() {
               </div>
               <button type="submit"
                 className="inline-flex items-center gap-3 bg-[var(--crimson)] text-[var(--cream)] px-7 py-4 font-condensed uppercase tracking-[0.22em] text-xs hover:bg-[var(--crimson-deep)] transition-colors">
-                {sending ? "Sending…" : "Send message"} <ArrowRight size={16} />
+                Send message <ArrowRight size={16} />
               </button>
               <p className="text-xs italic text-[var(--ink)]/55">
                 Samresh personally reads every message.
