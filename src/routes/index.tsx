@@ -77,11 +77,11 @@ function HomePage() {
           </div>
 
           <div className="md:col-span-5 relative">
-            <div className="absolute -inset-8 bg-[var(--crimson)]/20 blur-3xl rounded-full" />
+            <div className="absolute -inset-8 bg-[var(--crimson)]/20 blur-3xl rounded-full glow-pulse" />
             <img
               src={bookHero}
               alt="9 Principles book cover by Samresh Kumar"
-              className="relative w-full max-w-md mx-auto drop-shadow-2xl"
+              className="relative w-full max-w-md mx-auto drop-shadow-2xl book-float transition-transform duration-500 hover:scale-105"
             />
           </div>
         </div>
