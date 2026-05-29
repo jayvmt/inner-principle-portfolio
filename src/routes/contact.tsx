@@ -25,12 +25,19 @@ function ContactPage() {
 
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSending(true);
-    setTimeout(() => {
-      setSending(false);
-      (e.target as HTMLFormElement).reset();
-      toast.success("Message sent", { description: "Samresh will get back to you personally." });
-    }, 700);
+    const fd = new FormData(e.currentTarget);
+    const name = fd.get("name")?.toString() || "";
+    const email = fd.get("email")?.toString() || "";
+    const subject = fd.get("subject")?.toString() || "";
+    const message = fd.get("message")?.toString() || "";
+
+    const mailto = `mailto:samresh.kumar@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
+      `From: ${name} <${email}>\n\n${message}`
+    )}`;
+
+    window.location.href = mailto;
+    (e.target as HTMLFormElement).reset();
+    toast.success("Opening your email app", { description: "Pre-filled message ready to send." });
   };
 
   return (
