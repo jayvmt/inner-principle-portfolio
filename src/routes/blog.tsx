@@ -38,27 +38,27 @@ function BlogPage() {
   return (
     <>
       {/* HERO */}
-      <section className="relative min-h-[70vh] bg-[var(--ink)] text-[var(--cream)] flex items-center pt-28 pb-16">
+      <section className="relative min-h-[55vh] md:min-h-[70vh] bg-[var(--ink)] text-[var(--cream)] flex items-center pt-24 md:pt-28 pb-10 md:pb-16">
         <div className="container-x max-w-4xl">
           <span className="eyebrow">Journal</span>
-          <h1 className="font-display text-7xl md:text-9xl mt-6 leading-none">Thoughts.</h1>
-          <div className="w-20 h-px bg-[var(--crimson)] mt-8" />
-          <p className="mt-8 max-w-2xl text-xl md:text-2xl font-display italic text-[var(--cream)]/75">
+          <h1 className="font-display text-5xl md:text-9xl mt-4 md:mt-6 leading-none">Thoughts.</h1>
+          <div className="w-16 md:w-20 h-px bg-[var(--crimson)] mt-6 md:mt-8" />
+          <p className="mt-5 md:mt-8 max-w-2xl text-base md:text-2xl font-display italic text-[var(--cream)]/75">
             Writing from the edge of business, life, and the inner game.
           </p>
         </div>
       </section>
 
       {/* GRID */}
-      <section className="bg-[var(--cream)] py-24">
-        <div className="container-x grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <section className="bg-[var(--cream)] py-12 md:py-24">
+        <div className="container-x grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {POSTS.map((p) => (
             <a
               key={p.url}
               href={p.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group fade-up bg-white border border-[var(--ink)]/10 p-8 flex flex-col hover-lift hover:border-[var(--crimson)] hover:shadow-[0_20px_60px_-20px_rgba(139,26,26,0.25)] relative overflow-hidden"
+              className="group fade-up bg-white border border-[var(--ink)]/10 p-6 md:p-8 flex flex-col hover-lift hover:border-[var(--crimson)] hover:shadow-[0_20px_60px_-20px_rgba(139,26,26,0.25)] relative overflow-hidden"
             >
               <span className="absolute top-0 left-0 right-0 h-[3px] bg-[var(--crimson)] group-hover:h-2 transition-all" />
               <div className="flex items-center justify-between mt-2">
@@ -69,9 +69,9 @@ function BlogPage() {
                   {p.tag}
                 </span>
               </div>
-              <h3 className="mt-6 font-display text-2xl text-[var(--ink)] leading-snug">{p.title}</h3>
+              <h3 className="mt-5 md:mt-6 font-display text-xl md:text-2xl text-[var(--ink)] leading-snug">{p.title}</h3>
               <p className="mt-3 text-sm text-[var(--ink)]/65 leading-relaxed flex-1">{p.preview}</p>
-              <div className="mt-8 flex items-center justify-between border-t border-[var(--ink)]/10 pt-5">
+              <div className="mt-6 md:mt-8 flex items-center justify-between border-t border-[var(--ink)]/10 pt-4 md:pt-5">
                 <span className="font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/70">
                   Samresh Kumar
                 </span>
@@ -81,6 +81,7 @@ function BlogPage() {
           ))}
         </div>
       </section>
+
     </>
   );
 }
