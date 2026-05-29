@@ -5,12 +5,10 @@ import heroBanner from "@/assets/about-hero-banner.png";
 import galleryRedTie from "@/assets/gallery-red-tie-office.png";
 import galleryMountain from "@/assets/gallery-mountain-cafe.jpg";
 import galleryTeam from "@/assets/gallery-team-meeting.jpg";
-import galleryBlueSuit from "@/assets/gallery-blue-suit-portrait.jpg";
+
 import galleryBw from "@/assets/gallery-bw-portrait.jpg";
 import gallerySolarAwards from "@/assets/gallery-solar-awards.jpeg";
 import galleryBlueSuit2 from "@/assets/gallery-blue-suit-portrait-2.jpeg";
-import galleryVideo1 from "@/assets/gallery-video-1.mp4";
-import galleryVideo2 from "@/assets/gallery-video-2.mp4";
 import galleryInterviewHtv from "@/assets/gallery-interview-htv.jpg";
 import gallerySolarWeek2023 from "@/assets/gallery-solar-week-2023.jpg";
 import galleryGavaskar from "@/assets/gallery-gavaskar.jpg";
@@ -142,7 +140,6 @@ function AboutPage() {
           </h2>
           <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { type: "image", src: galleryBlueSuit, alt: "Samresh Kumar portrait in blue suit" },
               { type: "image", src: galleryRedTie, alt: "Samresh Kumar at office in red tie" },
               { type: "image", src: galleryBw, alt: "Black and white portrait of Samresh Kumar" },
               { type: "image", src: galleryTeam, alt: "Samresh Kumar with his team" },
@@ -161,8 +158,6 @@ function AboutPage() {
               { type: "image", src: galleryFriendsMalaysia, alt: "Samresh Kumar with friends in Malaysia" },
               { type: "image", src: galleryVinaCapitalKeynote, alt: "Samresh Kumar keynote on Renewable Energy in Vietnam at VinaCapital" },
               { type: "image", src: galleryVietnamPanel, alt: "Samresh Kumar on Vietnam solar energy panel" },
-              { type: "video", src: galleryVideo1, alt: "Samresh Kumar video" },
-              { type: "video", src: galleryVideo2, alt: "Samresh Kumar video" },
             ].map((item, i) => (
               <div key={i} className="overflow-hidden bg-[var(--ink)] aspect-[4/3] fade-up">
                 {item.type === "video" ? (
