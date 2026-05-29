@@ -30,9 +30,9 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About - Samresh Kumar" },
-      { name: "description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur and investor across India, Vietnam, and Sri Lanka." },
+      { name: "description", content: "Author of 9 Principles. IIT & IIM Kolkata alumnus. Entrepreneur and investor across India, Vietnam, and Sri Lanka." },
       { property: "og:title", content: "About - Samresh Kumar" },
-      { property: "og:description", content: "Author of 9 Principles. IIT & IIM alumnus. Entrepreneur across India, Vietnam, and Sri Lanka." },
+      { property: "og:description", content: "Author of 9 Principles. IIT & IIM Kolkata alumnus. Entrepreneur across India, Vietnam, and Sri Lanka." },
       { property: "og:url", content: "/about" },
     ],
     links: [{ rel: "canonical", href: "/about" }],
@@ -81,7 +81,7 @@ function AboutPage() {
               <p className="fade-up">
                 Samresh Kumar has spent the better part of two decades building businesses,
                 leading teams, and living at full speed across India, Vietnam, and beyond.
-                An IIT-trained engineer with an MBA from IIM, he went on to work at
+                An IIT-trained engineer with an MBA from IIM Kolkata, he went on to work at
                 world-class consultancies and build companies across three countries.
               </p>
               <p className="fade-up">
@@ -118,9 +118,9 @@ function AboutPage() {
         <div className="container-x grid grid-cols-2 md:grid-cols-4 gap-px bg-white/10">
           {[
             { icon: GraduationCap, label: "IIT Delhi", sub: "Engineering" },
-            { icon: GraduationCap, label: "IIM", sub: "MBA" },
+            { icon: GraduationCap, label: "IIM Kolkata", sub: "MBA" },
             { icon: Globe, label: "3 Countries", sub: "India · Vietnam · Sri Lanka" },
-            { icon: BookOpen, label: "1 Book", sub: "9 Principles (2025)" },
+            { icon: BookOpen, label: "1 Book", sub: "9 Principles" },
           ].map((c) => (
             <div key={c.label} className="bg-[var(--ink)] p-8 text-center">
               <c.icon size={28} className="mx-auto text-[var(--crimson)]" strokeWidth={1.4} />
