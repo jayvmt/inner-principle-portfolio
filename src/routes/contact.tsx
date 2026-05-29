@@ -21,7 +21,6 @@ export const Route = createFileRoute("/contact")({
 
 function ContactPage() {
   useReveal();
-  const [sending, setSending] = useState(false);
 
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
