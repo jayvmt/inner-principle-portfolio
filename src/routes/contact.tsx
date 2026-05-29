@@ -4,7 +4,6 @@ import { useState } from "react";
 import { useReveal } from "@/hooks/use-reveal";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
-import bookCover from "@/assets/book-cover-9-principles.png";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -87,17 +86,6 @@ function ContactPage() {
               ))}
             </div>
 
-            <div className="mt-14 flex items-center gap-6 p-6 bg-white border border-[var(--ink)]/10">
-              <img src={bookCover} alt="9 Principles" className="w-24 aspect-[3/4] object-cover" />
-              <div>
-                <div className="eyebrow">The Book</div>
-                <div className="font-display text-2xl mt-1 text-[var(--ink)]">9 Principles</div>
-                <a href="mailto:samresh.kumar@gmail.com?subject=9 Principles - Book Inquiry"
-                   className="mt-3 inline-flex items-center gap-2 text-xs font-condensed uppercase tracking-[0.22em] text-[var(--crimson)] border-b border-[var(--crimson)] pb-0.5">
-                  Get the book <ArrowRight size={12} />
-                </a>
-              </div>
-            </div>
           </div>
 
           {/* Form */}
