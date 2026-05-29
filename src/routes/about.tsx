@@ -24,7 +24,7 @@ import galleryFriendsMalaysia from "@/assets/gallery-friends-malaysia.jpg";
 import galleryVinaCapitalKeynote from "@/assets/gallery-vinacapital-keynote.jpg";
 import galleryVietnamPanel from "@/assets/gallery-vietnam-panel.jpg";
 import bookSplit from "@/assets/book-hero-held-two-hands.jpg";
-import storyPortrait from "@/assets/about-story-portrait.png";
+import storyPortrait from "@/assets/samresh-story-portrait.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
