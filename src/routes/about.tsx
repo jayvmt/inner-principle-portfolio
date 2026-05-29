@@ -21,7 +21,7 @@ import galleryWasimAkram from "@/assets/gallery-wasim-akram.jpg";
 import galleryFriendsMalaysia from "@/assets/gallery-friends-malaysia.jpg";
 import galleryVinaCapitalKeynote from "@/assets/gallery-vinacapital-keynote.jpg";
 import galleryVietnamPanel from "@/assets/gallery-vietnam-panel.jpg";
-import bookSplit from "@/assets/9e02c5a8-c442-43a0-8ce6-62e71d636644.jpg";
+import bookSplit from "@/assets/bdfc045d-e053-4319-b4b9-38b7f1cccd09.jpg";
 import storyPortrait from "@/assets/samresh-story-portrait.jpg";
 
 export const Route = createFileRoute("/about")({
