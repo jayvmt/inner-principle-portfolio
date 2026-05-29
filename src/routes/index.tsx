@@ -72,7 +72,7 @@ function HomePage() {
             </div>
 
             <p className="mt-10 max-w-md text-sm text-[var(--cream)]/60 italic font-display">
-              "What IIT, IIM, and entrepreneurship never put in the syllabus."
+              "What IIT, IIM Kolkata, and entrepreneurship never put in the syllabus."
             </p>
           </div>
 
@@ -108,7 +108,7 @@ function HomePage() {
                 Inside, something was missing.
               </p>
               <p>
-                The education from IIT and IIM - and years at world-class consultancies -
+                The education from IIT and IIM Kolkata - and years at world-class consultancies -
                 had prepared him brilliantly for the external game. It taught him almost
                 nothing about the internal one.
               </p>
@@ -221,7 +221,7 @@ function HomePage() {
             <span className="eyebrow">The Author</span>
             <h2 className="font-display text-5xl md:text-6xl mt-4">Samresh Kumar</h2>
             <p className="mt-6 text-[var(--cream)]/70 leading-relaxed text-lg">
-              IIT &amp; IIM alumnus. Entrepreneur and investor operating across India,
+              IIT &amp; IIM Kolkata alumnus. Entrepreneur and investor operating across India,
               Vietnam, and Sri Lanka for two decades. Author of <span className="italic">9 Principles</span> - his first book.
             </p>
             <Link
