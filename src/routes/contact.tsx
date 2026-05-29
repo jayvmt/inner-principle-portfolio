@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Mail, Linkedin, Facebook, Instagram, ArrowRight, MapPin } from "lucide-react";
-import { useState } from "react";
 import { useReveal } from "@/hooks/use-reveal";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
