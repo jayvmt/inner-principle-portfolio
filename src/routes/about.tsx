@@ -43,11 +43,11 @@ function AboutPage() {
   return (
     <>
       {/* HERO */}
-      <section className="relative bg-[var(--cream)] pt-28 pb-16">
+      <section className="relative bg-[var(--cream)] pt-20 md:pt-28 pb-10 md:pb-16">
         <div className="container-x">
-          <div className="text-center mb-10 fade-up">
+          <div className="text-center mb-6 md:mb-10 fade-up">
             <span className="eyebrow">PortFolio</span>
-            <h1 className="font-display text-4xl md:text-6xl mt-3 text-[var(--ink)] tracking-tight">
+            <h1 className="font-display text-3xl md:text-6xl mt-3 text-[var(--ink)] tracking-tight">
               Samresh <span className="italic text-[var(--crimson)]">Kumar</span>
             </h1>
             <div className="mx-auto mt-4 h-px w-24 bg-[var(--crimson)]" />
@@ -59,7 +59,7 @@ function AboutPage() {
               className="w-full h-auto block"
             />
           </figure>
-          <p className="mt-8 text-center font-display italic text-xl md:text-2xl text-[var(--ink)]/70 max-w-2xl mx-auto">
+          <p className="mt-6 md:mt-8 text-center font-display italic text-lg md:text-2xl text-[var(--ink)]/70 max-w-2xl mx-auto">
             9 Principles | to live a life inside out
           </p>
         </div>
@@ -67,15 +67,16 @@ function AboutPage() {
 
 
       {/* THE STORY */}
-      <section className="bg-[var(--cream)] py-28">
-        <div className="container-x grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <section className="bg-[var(--cream)] py-14 md:py-28">
+        <div className="container-x grid md:grid-cols-2 gap-8 md:gap-12 lg:gap-16 items-center">
           <div>
             <span className="eyebrow fade-up">The Story</span>
-            <h2 className="fade-up font-display text-5xl md:text-6xl lg:text-7xl mt-4 leading-[1.05] text-[var(--ink)]">
+            <h2 className="fade-up font-display text-3xl md:text-6xl lg:text-7xl mt-3 md:mt-4 leading-[1.1] md:leading-[1.05] text-[var(--ink)]">
               Built for the outside.<br/>
               <span className="italic text-[var(--crimson)]">Searching inside.</span>
             </h2>
-            <div className="mt-12 space-y-7 text-lg text-[var(--ink)]/75 leading-relaxed">
+            <div className="mt-6 md:mt-12 space-y-5 md:space-y-7 text-base md:text-lg text-[var(--ink)]/75 leading-relaxed">
+
               <p className="fade-up">
                 Samresh Kumar has spent the better part of two decades building businesses,
                 leading teams, and living at full speed across India, Vietnam, and beyond.
