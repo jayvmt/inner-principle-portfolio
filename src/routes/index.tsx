@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowDown, Target, Sparkles, RefreshCw } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
 import bookHero from "@/assets/book-cover-9-principles.png";
-import bookSplit from "@/assets/samresh-hero.jpg";
+import bookSplit from "@/assets/9e02c5a8-c442-43a0-8ce6-62e71d636644.jpg";
 import samreshAuthor from "@/assets/samresh-headshot-formal.jpg";
 import bookStack from "@/assets/book-stack-leather-chair.jpg";
 import booksRed from "@/assets/books-red-spine-dark.jpg";
