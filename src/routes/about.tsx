@@ -102,7 +102,7 @@ function AboutPage() {
               </p>
             </div>
           </div>
-          <div className="fade-up order-first md:order-last">
+          <div className="fade-up md:order-last">
             <img
               src={storyPortrait}
               alt="Samresh Kumar portrait"
