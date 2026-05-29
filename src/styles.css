@@ -134,4 +134,26 @@
   .hover-lift {
     transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
   }
+
+  @keyframes book-float {
+    0%, 100% { transform: translateY(0) rotate(-2deg); }
+    50%      { transform: translateY(-18px) rotate(2deg); }
+  }
+  .book-float {
+    animation: book-float 6s ease-in-out infinite;
+    transform-origin: center;
+    will-change: transform;
+  }
+  .book-float:hover {
+    animation-play-state: paused;
+  }
+
+  @keyframes glow-pulse {
+    0%, 100% { opacity: 0.25; transform: scale(1); }
+    50%      { opacity: 0.45; transform: scale(1.08); }
+  }
+  .glow-pulse {
+    animation: glow-pulse 6s ease-in-out infinite;
+  }
 }
+
