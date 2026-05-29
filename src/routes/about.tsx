@@ -113,7 +113,7 @@ function AboutPage() {
       </section>
 
       {/* CREDENTIALS */}
-      <section className="bg-[var(--ink)] text-[var(--cream)] py-20">
+      <section className="bg-[var(--ink)] text-[var(--cream)] py-10 md:py-20">
         <div className="container-x grid grid-cols-2 md:grid-cols-4 gap-px bg-white/10">
           {[
             { icon: GraduationCap, label: "IIT Delhi", sub: "Engineering" },
@@ -121,10 +121,11 @@ function AboutPage() {
             { icon: Globe, label: "3 Countries", sub: "India · Vietnam · Sri Lanka" },
             { icon: BookOpen, label: "1 Book", sub: "9 Principles" },
           ].map((c) => (
-            <div key={c.label} className="bg-[var(--ink)] p-8 text-center">
-              <c.icon size={28} className="mx-auto text-[var(--crimson)]" strokeWidth={1.4} />
-              <div className="mt-4 font-display text-2xl">{c.label}</div>
-              <div className="mt-1 font-condensed uppercase tracking-[0.22em] text-[10px] text-[var(--cream)]/60">
+            <div key={c.label} className="bg-[var(--ink)] p-5 md:p-8 text-center">
+              <c.icon size={24} className="mx-auto text-[var(--crimson)] md:hidden" strokeWidth={1.4} />
+              <c.icon size={28} className="mx-auto text-[var(--crimson)] hidden md:block" strokeWidth={1.4} />
+              <div className="mt-3 md:mt-4 font-display text-lg md:text-2xl">{c.label}</div>
+              <div className="mt-1 font-condensed uppercase tracking-[0.2em] text-[9px] md:text-[10px] text-[var(--cream)]/60">
                 {c.sub}
               </div>
             </div>
@@ -133,13 +134,13 @@ function AboutPage() {
       </section>
 
       {/* GALLERY */}
-      <section className="bg-[var(--cream)] py-28">
+      <section className="bg-[var(--cream)] py-14 md:py-28">
         <div className="container-x">
           <span className="eyebrow fade-up">In Frame</span>
-          <h2 className="fade-up font-display text-5xl md:text-6xl mt-4 text-[var(--ink)]">
+          <h2 className="fade-up font-display text-3xl md:text-6xl mt-3 md:mt-4 text-[var(--ink)]">
             Moments &amp; milestones.
           </h2>
-          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="mt-8 md:mt-16 grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
             {[
               { type: "image", src: galleryRedTie, alt: "Samresh Kumar at office in red tie" },
               { type: "image", src: galleryBw, alt: "Black and white portrait of Samresh Kumar" },
@@ -185,14 +186,14 @@ function AboutPage() {
       </section>
 
       {/* ENTREPRENEUR */}
-      <section className="bg-[var(--charcoal)] text-[var(--cream)] py-28">
-        <div className="container-x grid md:grid-cols-2 gap-16 items-center">
+      <section className="bg-[var(--charcoal)] text-[var(--cream)] py-14 md:py-28">
+        <div className="container-x grid md:grid-cols-2 gap-8 md:gap-16 items-center">
           <div className="fade-up">
             <span className="eyebrow">The Entrepreneur</span>
-            <h2 className="font-display text-5xl md:text-6xl mt-4 leading-tight">
+            <h2 className="font-display text-3xl md:text-6xl mt-3 md:mt-4 leading-tight">
               Two decades. Three countries. <span className="italic text-[var(--crimson)]">One clear vision.</span>
             </h2>
-            <p className="mt-8 text-[var(--cream)]/75 leading-relaxed text-lg">
+            <p className="mt-5 md:mt-8 text-[var(--cream)]/75 leading-relaxed text-base md:text-lg">
               Beyond the book, Samresh is an active entrepreneur and investor. He has
               built and led businesses in the energy, technology, and consulting sectors
               across India, Vietnam, and Sri Lanka. His work has been recognised at
@@ -200,7 +201,7 @@ function AboutPage() {
               company received recognition for contributions to clean energy development
               in Southeast Asia.
             </p>
-            <div className="mt-8 inline-flex items-center gap-3 font-condensed uppercase tracking-[0.22em] text-xs text-[var(--cream)]/60">
+            <div className="mt-6 md:mt-8 inline-flex items-center gap-3 font-condensed uppercase tracking-[0.22em] text-[10px] md:text-xs text-[var(--cream)]/60">
               <Briefcase size={14} className="text-[var(--crimson)]" /> Energy · Technology · Consulting
             </div>
           </div>
@@ -209,11 +210,12 @@ function AboutPage() {
       </section>
 
       {/* SOCIAL */}
-      <section className="bg-[var(--ink)] text-[var(--cream)] py-24 text-center">
+      <section className="bg-[var(--ink)] text-[var(--cream)] py-12 md:py-24 text-center">
         <div className="container-x fade-up">
           <span className="eyebrow">Stay Connected</span>
-          <h2 className="font-display text-4xl md:text-5xl mt-4">Follow the journey</h2>
-          <div className="mt-10 flex justify-center gap-6">
+          <h2 className="font-display text-2xl md:text-5xl mt-3 md:mt-4">Follow the journey</h2>
+          <div className="mt-6 md:mt-10 flex justify-center gap-4 md:gap-6">
+
             {[
               { href: "https://www.linkedin.com/in/samresh/", Icon: Linkedin, label: "LinkedIn" },
               { href: "https://www.facebook.com/people/NinebySam/61572011407811/", Icon: Facebook, label: "Facebook" },
