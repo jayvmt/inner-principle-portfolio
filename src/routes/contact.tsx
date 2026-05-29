@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Mail, Linkedin, Facebook, Instagram, ArrowRight, MapPin } from "lucide-react";
-import { useState } from "react";
 import { useReveal } from "@/hooks/use-reveal";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
@@ -21,16 +20,22 @@ export const Route = createFileRoute("/contact")({
 
 function ContactPage() {
   useReveal();
-  const [sending, setSending] = useState(false);
 
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSending(true);
-    setTimeout(() => {
-      setSending(false);
-      (e.target as HTMLFormElement).reset();
-      toast.success("Message sent", { description: "Samresh will get back to you personally." });
-    }, 700);
+    const fd = new FormData(e.currentTarget);
+    const name = fd.get("name")?.toString() || "";
+    const email = fd.get("email")?.toString() || "";
+    const subject = fd.get("subject")?.toString() || "";
+    const message = fd.get("message")?.toString() || "";
+
+    const mailto = `mailto:samresh.kumar@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
+      `From: ${name} <${email}>\n\n${message}`
+    )}`;
+
+    window.location.href = mailto;
+    (e.target as HTMLFormElement).reset();
+    toast.success("Opening your email app", { description: "Pre-filled message ready to send." });
   };
 
   return (
@@ -117,9 +122,9 @@ function ContactPage() {
                 <textarea required name="message" rows={5}
                   className="w-full bg-transparent border-b border-[var(--ink)]/25 py-3 focus:border-[var(--crimson)] outline-none text-[var(--ink)] resize-none" />
               </div>
-              <button type="submit" disabled={sending}
-                className="inline-flex items-center gap-3 bg-[var(--crimson)] text-[var(--cream)] px-7 py-4 font-condensed uppercase tracking-[0.22em] text-xs hover:bg-[var(--crimson-deep)] transition-colors disabled:opacity-60">
-                {sending ? "Sending…" : "Send message"} <ArrowRight size={16} />
+              <button type="submit"
+                className="inline-flex items-center gap-3 bg-[var(--crimson)] text-[var(--cream)] px-7 py-4 font-condensed uppercase tracking-[0.22em] text-xs hover:bg-[var(--crimson-deep)] transition-colors">
+                Send message <ArrowRight size={16} />
               </button>
               <p className="text-xs italic text-[var(--ink)]/55">
                 Samresh personally reads every message.
