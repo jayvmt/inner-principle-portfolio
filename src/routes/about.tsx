@@ -9,8 +9,6 @@ import galleryBlueSuit from "@/assets/gallery-blue-suit-portrait.jpg";
 import galleryBw from "@/assets/gallery-bw-portrait.jpg";
 import gallerySolarAwards from "@/assets/gallery-solar-awards.jpeg";
 import galleryBlueSuit2 from "@/assets/gallery-blue-suit-portrait-2.jpeg";
-import galleryVideo1 from "@/assets/gallery-video-1.mp4";
-import galleryVideo2 from "@/assets/gallery-video-2.mp4";
 import galleryInterviewHtv from "@/assets/gallery-interview-htv.jpg";
 import gallerySolarWeek2023 from "@/assets/gallery-solar-week-2023.jpg";
 import galleryGavaskar from "@/assets/gallery-gavaskar.jpg";
