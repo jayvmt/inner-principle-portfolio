@@ -4,7 +4,6 @@ import { useState } from "react";
 import { useReveal } from "@/hooks/use-reveal";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
-import { useReveal } from "@/hooks/use-reveal";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
