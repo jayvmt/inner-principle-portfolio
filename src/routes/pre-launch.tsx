@@ -17,13 +17,17 @@ import {
 import { useReveal } from "@/hooks/use-reveal";
 import { LeadCaptureForm } from "@/components/LeadCaptureForm";
 
-import bookHero from "@/assets/book-cover-9-principles.png";
-import bookHeld from "@/assets/book-hero-held-two-hands.jpg";
-import bookStanding from "@/assets/book-3d-standing-new.png";
-import bookFlat from "@/assets/book-3d-beige-flat.jpg";
-import bookStack from "@/assets/book-stack-leather-chair.jpg";
-import booksRed from "@/assets/books-red-spine-dark.jpg";
+import bookHero from "@/assets/book-held-both-hands.jpg";
+import bookHeld from "@/assets/book-held-one-hand.jpg";
+import bookStanding from "@/assets/promo-built-for-more.jpg";
+import bookFlat from "@/assets/book-on-chair.jpg";
+import bookStack from "@/assets/book-stack-spines.jpg";
+import booksRed from "@/assets/promo-within-you.jpg";
 import samreshAuthor from "@/assets/samresh-headshot-formal.jpg";
+import promoMastered from "@/assets/promo-mastered-outside.jpg";
+import promo20Years from "@/assets/promo-20-years.jpg";
+import promoEducation from "@/assets/promo-education.jpg";
+import promoInnerGame from "@/assets/promo-inner-game.jpg";
 
 export const Route = createFileRoute("/pre-launch")({
   head: () => ({
@@ -124,10 +128,10 @@ function PreLaunchPage() {
             <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full glow-pulse" />
             <img
               src={bookHero}
-              alt="9 Principles book cover by Samresh Kumar"
-              className="relative mx-auto w-full max-w-[280px] md:max-w-md drop-shadow-2xl book-float"
+              alt="9 Principles book by Samresh Kumar"
+              className="relative mx-auto w-full max-w-[320px] md:max-w-lg rounded-2xl object-cover shadow-2xl book-float"
             />
-            <span className="absolute top-2 left-1/2 -translate-x-1/2 md:left-4 md:translate-x-0 inline-flex items-center gap-2 bg-[var(--ink)] text-[var(--cream)] px-4 py-2 font-condensed uppercase tracking-[0.28em] text-[10px] md:text-[11px]">
+            <span className="absolute top-4 left-4 inline-flex items-center gap-2 bg-[var(--ink)] text-[var(--cream)] px-4 py-2 font-condensed uppercase tracking-[0.28em] text-[10px] md:text-[11px]">
               <span className="h-1.5 w-1.5 rounded-full bg-[var(--crimson)]" /> Coming Soon
             </span>
           </div>
@@ -225,6 +229,40 @@ function PreLaunchPage() {
             >
               Get Exclusive Updates <ArrowRight size={16} />
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* PROMO POSTERS */}
+      <section className="bg-[var(--cream)] py-16 md:py-24">
+        <div className="container-x">
+          <div className="max-w-2xl mx-auto text-center fade-up">
+            <span className="eyebrow">The message</span>
+            <h2 className="font-display text-3xl md:text-5xl mt-3 md:mt-4 leading-tight">
+              A different kind of teaching.
+            </h2>
+            <div className="w-12 h-px bg-[var(--crimson)] mx-auto mt-5" />
+          </div>
+
+          <div className="mt-12 md:mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+            {[
+              { src: promoMastered, alt: "You've mastered the outside world — now master yourself" },
+              { src: promo20Years, alt: "20 years, 3 continents, 9 lessons that changed everything" },
+              { src: promoEducation, alt: "The education system taught you everything except how to live" },
+              { src: promoInnerGame, alt: "Nobody teaches you the inner game — until now" },
+            ].map((p) => (
+              <div
+                key={p.alt}
+                className="fade-up overflow-hidden rounded-2xl aspect-[4/5] bg-white shadow-[0_10px_40px_-20px_rgba(13,13,13,0.25)]"
+              >
+                <img
+                  src={p.src}
+                  alt={p.alt}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                />
+              </div>
+            ))}
           </div>
         </div>
       </section>
