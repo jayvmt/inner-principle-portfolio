@@ -93,23 +93,9 @@ function PreLaunchPage() {
 
   return (
     <div className="bg-white text-[var(--ink)]">
-      {/* Minimal header — no nav, just brand wordmark */}
-      <header className="absolute top-0 left-0 right-0 z-20 py-5 md:py-6">
-        <div className="container-x flex items-center justify-between">
-          <Link to="/" className="font-display text-lg md:text-xl tracking-wide text-[var(--ink)]">
-            <span className="text-[var(--crimson)]">Samresh</span> Kumar
-          </Link>
-          <a
-            href="#signup"
-            className="hidden md:inline-flex items-center gap-2 font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/70 hover:text-[var(--crimson)] transition-colors"
-          >
-            Reserve your spot <ArrowRight size={14} />
-          </a>
-        </div>
-      </header>
-
       {/* HERO */}
-      <section className="relative overflow-hidden pt-28 md:pt-32 pb-16 md:pb-28">
+      <section className="relative overflow-hidden pt-10 md:pt-16 pb-16 md:pb-28">
+
         {/* Subtle luxury accents */}
         <div
           aria-hidden
@@ -123,21 +109,10 @@ function PreLaunchPage() {
         />
 
         <div className="container-x grid lg:grid-cols-2 gap-10 md:gap-14 items-center relative">
-          {/* Book */}
-          <div className="relative order-1 lg:order-1">
-            <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full glow-pulse" />
-            <img
-              src={bookHero}
-              alt="9 Principles book by Samresh Kumar"
-              className="relative mx-auto w-full max-w-[320px] md:max-w-lg rounded-2xl object-cover shadow-2xl book-float"
-            />
-            <span className="absolute top-4 left-4 inline-flex items-center gap-2 bg-[var(--ink)] text-[var(--cream)] px-4 py-2 font-condensed uppercase tracking-[0.28em] text-[10px] md:text-[11px]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[var(--crimson)]" /> Coming Soon
-            </span>
-          </div>
-
           {/* Copy + form */}
-          <div className="order-2 lg:order-2">
+          <div className="order-1 lg:order-1">
+
+
             <p className="eyebrow">A new book by Samresh Kumar</p>
             <h1 className="font-display mt-4 text-4xl sm:text-5xl md:text-6xl leading-[1.05] text-[var(--ink)]">
               9 Principles
@@ -156,7 +131,23 @@ function PreLaunchPage() {
               <LeadCaptureForm ctaLabel="Join the Early Reader List" />
             </div>
           </div>
+
+
+
+          {/* Book */}
+          <div className="relative order-2 lg:order-2">
+            <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full" />
+            <img
+              src={bookHero}
+              alt="9 Principles book by Samresh Kumar"
+              className="relative mx-auto w-full max-w-[280px] md:max-w-md rounded-2xl object-cover shadow-2xl"
+            />
+            <span className="absolute top-4 left-4 inline-flex items-center gap-2 bg-[var(--ink)] text-[var(--cream)] px-4 py-2 font-condensed uppercase tracking-[0.28em] text-[10px] md:text-[11px]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[var(--crimson)]" /> Coming Soon
+            </span>
+          </div>
         </div>
+
       </section>
 
       {/* WHY THIS BOOK */}
@@ -423,19 +414,6 @@ function PreLaunchPage() {
         </div>
       </section>
 
-      {/* FOOTER */}
-      <footer className="bg-white border-t border-[var(--ink)]/10">
-        <div className="container-x py-10 md:py-12 flex flex-col md:flex-row gap-6 md:gap-4 items-center justify-between">
-          <p className="font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/60">
-            © {new Date().getFullYear()} Samresh Kumar. All rights reserved.
-          </p>
-          <nav className="flex gap-6 md:gap-8 font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/60">
-            <a href="#" className="hover:text-[var(--crimson)] transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-[var(--crimson)] transition-colors">Terms</a>
-            <a href="#signup" className="hover:text-[var(--crimson)] transition-colors">Contact</a>
-          </nav>
-        </div>
-      </footer>
     </div>
   );
 }
