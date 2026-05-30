@@ -414,19 +414,6 @@ function PreLaunchPage() {
         </div>
       </section>
 
-      {/* FOOTER */}
-      <footer className="bg-white border-t border-[var(--ink)]/10">
-        <div className="container-x py-10 md:py-12 flex flex-col md:flex-row gap-6 md:gap-4 items-center justify-between">
-          <p className="font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/60">
-            © {new Date().getFullYear()} Samresh Kumar. All rights reserved.
-          </p>
-          <nav className="flex gap-6 md:gap-8 font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/60">
-            <a href="#" className="hover:text-[var(--crimson)] transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-[var(--crimson)] transition-colors">Terms</a>
-            <a href="#signup" className="hover:text-[var(--crimson)] transition-colors">Contact</a>
-          </nav>
-        </div>
-      </footer>
     </div>
   );
 }
