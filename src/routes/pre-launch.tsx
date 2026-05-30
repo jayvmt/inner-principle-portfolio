@@ -93,23 +93,9 @@ function PreLaunchPage() {
 
   return (
     <div className="bg-white text-[var(--ink)]">
-      {/* Minimal header — no nav, just brand wordmark */}
-      <header className="absolute top-0 left-0 right-0 z-20 py-5 md:py-6">
-        <div className="container-x flex items-center justify-between">
-          <Link to="/" className="font-display text-lg md:text-xl tracking-wide text-[var(--ink)]">
-            <span className="text-[var(--crimson)]">Samresh</span> Kumar
-          </Link>
-          <a
-            href="#signup"
-            className="hidden md:inline-flex items-center gap-2 font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/70 hover:text-[var(--crimson)] transition-colors"
-          >
-            Reserve your spot <ArrowRight size={14} />
-          </a>
-        </div>
-      </header>
-
       {/* HERO */}
-      <section className="relative overflow-hidden pt-28 md:pt-32 pb-16 md:pb-28">
+      <section className="relative overflow-hidden pt-10 md:pt-16 pb-16 md:pb-28">
+
         {/* Subtle luxury accents */}
         <div
           aria-hidden
