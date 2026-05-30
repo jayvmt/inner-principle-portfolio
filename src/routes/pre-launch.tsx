@@ -17,13 +17,17 @@ import {
 import { useReveal } from "@/hooks/use-reveal";
 import { LeadCaptureForm } from "@/components/LeadCaptureForm";
 
-import bookHero from "@/assets/book-cover-9-principles.png";
-import bookHeld from "@/assets/book-hero-held-two-hands.jpg";
-import bookStanding from "@/assets/book-3d-standing-new.png";
-import bookFlat from "@/assets/book-3d-beige-flat.jpg";
-import bookStack from "@/assets/book-stack-leather-chair.jpg";
-import booksRed from "@/assets/books-red-spine-dark.jpg";
+import bookHero from "@/assets/book-held-both-hands.jpg";
+import bookHeld from "@/assets/book-held-one-hand.jpg";
+import bookStanding from "@/assets/promo-built-for-more.jpg";
+import bookFlat from "@/assets/book-on-chair.jpg";
+import bookStack from "@/assets/book-stack-spines.jpg";
+import booksRed from "@/assets/promo-within-you.jpg";
 import samreshAuthor from "@/assets/samresh-headshot-formal.jpg";
+import promoMastered from "@/assets/promo-mastered-outside.jpg";
+import promo20Years from "@/assets/promo-20-years.jpg";
+import promoEducation from "@/assets/promo-education.jpg";
+import promoInnerGame from "@/assets/promo-inner-game.jpg";
 
 export const Route = createFileRoute("/pre-launch")({
   head: () => ({
