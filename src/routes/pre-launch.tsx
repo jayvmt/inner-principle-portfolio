@@ -129,7 +129,10 @@ function PreLaunchPage() {
 
             <div id="signup" className="mt-7 md:mt-9 max-w-md">
               <LeadCaptureForm ctaLabel="Join the Early Reader List" />
+            </div>
           </div>
+
+
 
           {/* Book */}
           <div className="relative order-2 lg:order-2">
