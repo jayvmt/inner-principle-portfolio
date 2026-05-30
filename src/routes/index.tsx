@@ -58,7 +58,7 @@ function HomePage() {
 
             <div className="mt-6 md:mt-10 flex flex-wrap gap-3 md:gap-4">
               <Link
-                to="/contact"
+                to="/pre-launch"
                 className="group inline-flex items-center gap-3 bg-[var(--crimson)] text-[var(--cream)] px-5 md:px-7 py-3 md:py-4 font-condensed uppercase tracking-[0.22em] text-[11px] md:text-xs hover:bg-[var(--crimson-deep)] transition-colors"
               >
                 Get the book <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
@@ -205,7 +205,7 @@ function HomePage() {
             9 Principles by Samresh Kumar - available now
           </p>
           <Link
-            to="/contact"
+            to="/pre-launch"
             className="mt-6 md:mt-10 inline-flex items-center gap-3 bg-[var(--cream)] text-[var(--ink)] px-6 md:px-8 py-3 md:py-4 font-condensed uppercase tracking-[0.22em] text-[11px] md:text-xs hover:bg-white transition-colors"
           >
             Get your copy <ArrowRight size={16} />
