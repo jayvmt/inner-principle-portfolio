@@ -128,10 +128,10 @@ function PreLaunchPage() {
             <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full glow-pulse" />
             <img
               src={bookHero}
-              alt="9 Principles book cover by Samresh Kumar"
-              className="relative mx-auto w-full max-w-[280px] md:max-w-md drop-shadow-2xl book-float"
+              alt="9 Principles book by Samresh Kumar"
+              className="relative mx-auto w-full max-w-[320px] md:max-w-lg rounded-2xl object-cover shadow-2xl book-float"
             />
-            <span className="absolute top-2 left-1/2 -translate-x-1/2 md:left-4 md:translate-x-0 inline-flex items-center gap-2 bg-[var(--ink)] text-[var(--cream)] px-4 py-2 font-condensed uppercase tracking-[0.28em] text-[10px] md:text-[11px]">
+            <span className="absolute top-4 left-4 inline-flex items-center gap-2 bg-[var(--ink)] text-[var(--cream)] px-4 py-2 font-condensed uppercase tracking-[0.28em] text-[10px] md:text-[11px]">
               <span className="h-1.5 w-1.5 rounded-full bg-[var(--crimson)]" /> Coming Soon
             </span>
           </div>
