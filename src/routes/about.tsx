@@ -60,7 +60,7 @@ function AboutPage() {
             />
           </figure>
           <p className="mt-6 md:mt-8 text-center font-display italic text-lg md:text-2xl text-[var(--ink)]/70 max-w-2xl mx-auto">
-            9 Principles | to live a life inside out
+            9 Principles | to live a life from the inside out
           </p>
         </div>
       </section>
