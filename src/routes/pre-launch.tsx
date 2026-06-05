@@ -109,10 +109,21 @@ function PreLaunchPage() {
         />
 
         <div className="container-x grid lg:grid-cols-2 gap-10 md:gap-14 items-center relative">
+          {/* Book */}
+          <div className="relative order-1 lg:order-2">
+            <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full" />
+            <img
+              src={bookHero}
+              alt="9 Principles book by Samresh Kumar"
+              className="relative mx-auto w-full max-w-[280px] md:max-w-md rounded-2xl object-cover shadow-2xl"
+            />
+            <span className="absolute top-4 left-4 inline-flex items-center gap-2 bg-[var(--ink)] text-[var(--cream)] px-4 py-2 font-condensed uppercase tracking-[0.28em] text-[10px] md:text-[11px]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[var(--crimson)]" /> Coming Soon
+            </span>
+          </div>
+
           {/* Copy + form */}
-          <div className="order-1 lg:order-1">
-
-
+          <div className="order-2 lg:order-1">
             <p className="eyebrow">A new book by Samresh Kumar</p>
             <h1 className="font-display mt-4 text-4xl sm:text-5xl md:text-6xl leading-[1.05] text-[var(--ink)]">
               9 Principles
@@ -130,21 +141,6 @@ function PreLaunchPage() {
             <div id="signup" className="mt-7 md:mt-9 max-w-md">
               <LeadCaptureForm ctaLabel="Join the Early Reader List" />
             </div>
-          </div>
-
-
-
-          {/* Book */}
-          <div className="relative order-2 lg:order-2">
-            <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full" />
-            <img
-              src={bookHero}
-              alt="9 Principles book by Samresh Kumar"
-              className="relative mx-auto w-full max-w-[280px] md:max-w-md rounded-2xl object-cover shadow-2xl"
-            />
-            <span className="absolute top-4 left-4 inline-flex items-center gap-2 bg-[var(--ink)] text-[var(--cream)] px-4 py-2 font-condensed uppercase tracking-[0.28em] text-[10px] md:text-[11px]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[var(--crimson)]" /> Coming Soon
-            </span>
           </div>
         </div>
 

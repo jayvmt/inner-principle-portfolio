@@ -210,7 +210,7 @@ function HomePage() {
       {/* BOOK INTRO - light section, book-forward */}
       <section id="book" className="bg-[var(--paper)] py-20 md:py-32 border-y border-[var(--ink)]/10">
         <div className="container-x grid md:grid-cols-2 gap-12 md:gap-20 items-center">
-          <div className="fade-up order-2 md:order-1 relative">
+          <div className="fade-up order-1 md:order-1 relative">
             <div className="absolute -inset-10 bg-[var(--crimson)]/8 blur-3xl rounded-full glow-pulse" />
             <img
               src={bookHero}
@@ -218,7 +218,7 @@ function HomePage() {
               className="relative w-full max-w-[300px] md:max-w-sm mx-auto drop-shadow-2xl book-float"
             />
           </div>
-          <div className="fade-up order-1 md:order-2">
+          <div className="fade-up order-2 md:order-2">
             <div className="flex items-center gap-3 mb-6">
               <span className="block w-10 h-px bg-[var(--crimson)]" />
               <span className="eyebrow">Now - His First Book</span>
