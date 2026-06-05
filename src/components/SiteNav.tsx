@@ -56,7 +56,7 @@ export function SiteNav() {
               key={l.to}
               to={l.to}
               onClick={() => setOpen(false)}
-              className="font-display text-4xl text-[var(--cream)] hover:text-[var(--crimson)]"
+              className="font-display text-4xl text-[var(--cream)]"
             >
               {l.label}
             </Link>
