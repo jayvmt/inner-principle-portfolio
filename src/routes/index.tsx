@@ -51,9 +51,9 @@ function HomePage() {
               <span className="block w-10 h-px bg-[var(--crimson)]" />
               <span className="eyebrow">Business Builder · CEO · Investor</span>
             </div>
-            <h1 className="font-display text-6xl md:text-8xl lg:text-[8.5rem] leading-[0.95] tracking-[-0.035em] text-[var(--ink)]">
-              Samresh
-              <span className="block italic font-light text-[var(--crimson)]">Kumar.</span>
+            <h1 className="font-display text-6xl md:text-8xl lg:text-[8.5rem] leading-[0.95] tracking-[-0.035em]">
+              <span className="text-[var(--crimson)]">Samresh</span>
+              <span className="block font-light text-[var(--ink)]">Kumar.</span>
             </h1>
             <p className="mt-8 md:mt-10 font-display text-xl md:text-3xl text-[var(--ink)]/85 leading-snug max-w-xl tracking-tight">
               Writer of <span className="italic text-[var(--crimson)]">9 Principles</span> - a guide to living from the inside out.
@@ -99,8 +99,8 @@ function HomePage() {
               {/* Caption overlay */}
               <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 flex items-end justify-between text-white">
                 <div>
-                  <div className="font-condensed uppercase tracking-[0.32em] text-[10px] text-white/80">Samresh Kumar</div>
-                  <div className="mt-1 font-display italic text-lg md:text-xl">Writer · Builder</div>
+                  <div className="font-display text-[10px] text-white/80">Samresh Kumar</div>
+                  <div className="mt-1 font-display text-lg md:text-xl">Writer · Builder</div>
                 </div>
                 <div className="font-display text-4xl md:text-5xl leading-none text-[var(--crimson)]">9</div>
               </div>
