@@ -52,7 +52,7 @@ export function SiteNav() {
       </header>
 
       {open && (
-        <div className="fixed inset-0 z-40 bg-[var(--ink)] md:hidden flex flex-col items-center justify-center gap-8">
+        <div className="fixed inset-0 z-40 bg-[var(--crimson)] md:hidden flex flex-col items-center justify-center gap-8">
           {links.map((l) => (
             <Link
               key={l.to}
