@@ -52,11 +52,11 @@ function AboutPage() {
             </h1>
             <div className="mx-auto mt-4 h-px w-24 bg-[var(--crimson)]" />
           </div>
-          <figure className="relative w-full border border-[var(--ink)]/10 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] overflow-hidden bg-white">
+          <figure className="relative w-full border border-[var(--ink)]/10 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] overflow-hidden bg-white group">
             <img
               src={heroBanner}
               alt="Samresh Kumar - Author & Entrepreneur"
-              className="w-full h-auto block"
+              className="w-full h-auto block ken-burns transition-transform duration-700 group-hover:scale-[1.04]"
             />
           </figure>
           <p className="mt-6 md:mt-8 text-center font-display italic text-lg md:text-2xl text-[var(--ink)]/70 max-w-2xl mx-auto">
