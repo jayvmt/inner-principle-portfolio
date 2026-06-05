@@ -155,5 +155,16 @@
   .glow-pulse {
     animation: glow-pulse 6s ease-in-out infinite;
   }
+
+  @keyframes ken-burns {
+    0%   { transform: scale(1) translate(0, 0); }
+    50%  { transform: scale(1.08) translate(-1%, -1%); }
+    100% { transform: scale(1) translate(0, 0); }
+  }
+  .ken-burns {
+    animation: ken-burns 14s ease-in-out infinite;
+    transform-origin: center;
+    will-change: transform;
+  }
 }
 
