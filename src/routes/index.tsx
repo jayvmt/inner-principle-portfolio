@@ -45,8 +45,8 @@ function HomePage() {
     <>
       {/* HERO - airy, white, premium */}
       <section className="relative bg-white text-[var(--ink)] pt-36 md:pt-44 pb-20 md:pb-32 overflow-hidden">
-        <div className="container-x grid md:grid-cols-12 gap-12 md:gap-16 items-center relative">
-          <div className="md:col-span-7 order-2 md:order-1">
+        <div className="container-x grid md:grid-cols-12 gap-12 md:gap-14 items-center relative">
+          <div className="md:col-span-6 order-2 md:order-1">
             <div className="flex items-center gap-3 mb-8">
               <span className="block w-10 h-px bg-[var(--crimson)]" />
               <span className="eyebrow">Business Builder · CEO · Investor · Author</span>
@@ -79,19 +79,43 @@ function HomePage() {
             </div>
           </div>
 
-          <div className="md:col-span-5 order-1 md:order-2 relative">
-            <div className="absolute -inset-6 bg-[var(--crimson)]/8 blur-3xl rounded-full glow-pulse" />
-            <div className="relative overflow-hidden aspect-[4/5] max-w-[320px] md:max-w-md mx-auto">
+          <div className="md:col-span-6 order-1 md:order-2 relative">
+            {/* Decorative crimson block - offset for editorial feel */}
+            <div className="hidden md:block absolute -top-6 -right-6 w-2/3 h-[88%] bg-[var(--crimson)]/10" aria-hidden />
+            <div className="hidden md:block absolute -bottom-6 -left-6 w-24 h-24 border-l-2 border-b-2 border-[var(--crimson)]" aria-hidden />
+
+            {/* Vertical eyebrow label */}
+            <div className="hidden md:flex absolute -left-4 lg:-left-8 top-8 items-center gap-3 -rotate-90 origin-top-left translate-y-32">
+              <span className="block w-8 h-px bg-[var(--ink)]/40" />
+              <span className="font-condensed uppercase tracking-[0.4em] text-[10px] text-[var(--ink)]/50">Portrait No. 01</span>
+            </div>
+
+            <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full glow-pulse" aria-hidden />
+
+            <div className="relative overflow-hidden aspect-[3/4] w-full max-w-[420px] md:max-w-none mx-auto group">
               <img
                 src={samreshAuthor}
                 alt="Samresh Kumar - author, entrepreneur and investor"
-                className="w-full h-full object-cover ken-burns grayscale-[15%]"
+                className="w-full h-full object-cover object-top ken-burns transition-transform duration-700 group-hover:scale-[1.04]"
               />
-              <div className="absolute bottom-0 left-0 right-0 h-1 bg-[var(--crimson)]" />
+              {/* Soft ink gradient at bottom for depth */}
+              <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[var(--ink)]/55 via-[var(--ink)]/10 to-transparent" />
+
+              {/* Caption overlay */}
+              <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 flex items-end justify-between text-white">
+                <div>
+                  <div className="font-condensed uppercase tracking-[0.32em] text-[10px] text-white/80">Samresh Kumar</div>
+                  <div className="mt-1 font-display italic text-lg md:text-xl">Author · Builder</div>
+                </div>
+                <div className="font-display text-4xl md:text-5xl leading-none text-[var(--crimson)]">9</div>
+              </div>
+
+              <div className="absolute top-0 left-0 right-0 h-1 bg-[var(--crimson)]" />
             </div>
           </div>
         </div>
       </section>
+
 
       {/* QUOTE / TRANSITION */}
       <section className="bg-white border-y border-[var(--ink)]/10 py-20 md:py-32">
