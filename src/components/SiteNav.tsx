@@ -18,7 +18,7 @@ export function SiteNav() {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-50 bg-[var(--ink)]/95 backdrop-blur-md py-4 border-b border-white/5">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-[var(--crimson)] py-4 border-b border-white/10">
         <div className="container-x flex items-center justify-between">
           <Link
             to="/"
