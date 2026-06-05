@@ -32,7 +32,7 @@ const PRINCIPLES = [
   ["Protect and Grow Self-Love", "Your most important relationship."],
   ["Bulletproof Self-Confidence", "Through competence."],
   ["Build Quality Relationships", "Be authentic, be present."],
-  ["Master the Art of Right Storytelling", "You become the story you tell."],
+  ["Master the Story You Tell Yourself", "You become the story you tell."],
 ];
 
 const STATS = [
