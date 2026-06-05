@@ -84,11 +84,6 @@ function HomePage() {
             <div className="hidden md:block absolute -top-6 -right-6 w-2/3 h-[88%] bg-[var(--crimson)]/10" aria-hidden />
             <div className="hidden md:block absolute -bottom-6 -left-6 w-24 h-24 border-l-2 border-b-2 border-[var(--crimson)]" aria-hidden />
 
-            {/* Vertical eyebrow label */}
-            <div className="hidden md:flex absolute -left-4 lg:-left-8 top-8 items-center gap-3 -rotate-90 origin-top-left translate-y-32">
-              <span className="block w-8 h-px bg-[var(--ink)]/40" />
-              <span className="font-condensed uppercase tracking-[0.4em] text-[10px] text-[var(--ink)]/50">Portrait No. 01</span>
-            </div>
 
             <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full glow-pulse" aria-hidden />
 
