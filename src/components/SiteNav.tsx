@@ -18,15 +18,15 @@ export function SiteNav() {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-50 bg-[var(--ink)]/95 backdrop-blur-md py-4 border-b border-white/5">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-[var(--crimson)] py-4 border-b border-white/10">
         <div className="container-x flex items-center justify-between">
           <Link
             to="/"
             className="font-display text-xl md:text-2xl tracking-wide leading-none flex items-center gap-2"
             onClick={() => setOpen(false)}
           >
-            <span className="text-[var(--crimson)]">Samresh</span>
-            <span className="text-[var(--cream)]">Kumar</span>
+            <span className="text-[var(--cream)]">Samresh</span>
+            <span className="text-[var(--cream)]/80">Kumar</span>
           </Link>
           <nav className="hidden md:flex items-center gap-10">
             {links.map((l) => (
@@ -52,7 +52,7 @@ export function SiteNav() {
       </header>
 
       {open && (
-        <div className="fixed inset-0 z-40 bg-[var(--ink)] md:hidden flex flex-col items-center justify-center gap-8">
+        <div className="fixed inset-0 z-40 bg-[var(--crimson)] md:hidden flex flex-col items-center justify-center gap-8">
           {links.map((l) => (
             <Link
               key={l.to}
