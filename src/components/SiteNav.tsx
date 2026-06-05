@@ -25,8 +25,8 @@ export function SiteNav() {
             className="font-display text-xl md:text-2xl tracking-wide leading-none flex items-center gap-2"
             onClick={() => setOpen(false)}
           >
-            <span className="text-[var(--crimson)]">Samresh</span>
-            <span className="text-[var(--cream)]">Kumar</span>
+            <span className="text-[var(--cream)]">Samresh</span>
+            <span className="text-[var(--cream)]/80">Kumar</span>
           </Link>
           <nav className="hidden md:flex items-center gap-10">
             {links.map((l) => (
