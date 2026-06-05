@@ -99,8 +99,8 @@ function HomePage() {
               {/* Caption overlay */}
               <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 flex items-end justify-between text-white">
                 <div>
-                  <div className="font-condensed uppercase tracking-[0.32em] text-[10px] text-white/80">Samresh Kumar</div>
-                  <div className="mt-1 font-display italic text-lg md:text-xl">Writer · Builder</div>
+                  <div className="font-display text-[10px] text-white/80">Samresh Kumar</div>
+                  <div className="mt-1 font-display text-lg md:text-xl">Writer · Builder</div>
                 </div>
                 <div className="font-display text-4xl md:text-5xl leading-none text-[var(--crimson)]">9</div>
               </div>
