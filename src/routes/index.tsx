@@ -56,7 +56,7 @@ function HomePage() {
               <span className="block font-light text-[var(--ink)]">Kumar.</span>
             </h1>
             <p className="mt-8 md:mt-10 font-display text-xl md:text-3xl text-[var(--ink)]/85 leading-snug max-w-xl tracking-tight">
-              Writer of <span className="italic text-[var(--crimson)]">9 Principles</span> - to live a life inside out.
+              Writer of <span className="italic text-[var(--crimson)]">9 Principles</span> - to live a life from the inside out.
             </p>
             <p className="mt-6 max-w-lg text-base md:text-lg text-[var(--ink)]/60 leading-relaxed font-light">
               Two decades building businesses across Vietnam, India, SE Asia, UK and USA -
