@@ -35,7 +35,7 @@ interface SubscriptionPayload {
  *   });
  *
  * The API key should be stored as a secret (server-side env) and the
- * actual request should be made from a server function — never expose
+ * actual request should be made from a server function - never expose
  * the key in client code.
  */
 async function handleReachSubscription(payload: SubscriptionPayload): Promise<void> {

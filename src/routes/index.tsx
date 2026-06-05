@@ -59,11 +59,11 @@ function HomePage() {
               Samresh <span className="block text-[var(--crimson)]">Kumar</span>
             </h1>
             <p className="mt-5 md:mt-7 font-display italic text-lg md:text-2xl text-[var(--ink)]/80 max-w-xl">
-              Author of <span className="text-[var(--crimson)]">9 Principles</span> — to live a life from the inside out.
+              Author of <span className="text-[var(--crimson)]">9 Principles</span> - to live a life from the inside out.
             </p>
             <p className="mt-4 md:mt-5 max-w-xl text-base md:text-lg text-[var(--ink)]/70 leading-relaxed">
               A passionate business builder, CEO and astute private equity investor.
-              Two decades of global experience across Vietnam, India, SE Asia, UK and USA —
+              Two decades of global experience across Vietnam, India, SE Asia, UK and USA -
               now sharing the inner principles that quietly shaped it all.
             </p>
 
@@ -141,17 +141,17 @@ function HomePage() {
                 He is currently Founder and CEO of <span className="font-semibold text-[var(--ink)]">Mega Energy</span>,
                 which has formed an exclusive JV with August Energy in Vietnam for an Energy-as-a-Service business.
                 Previously, as Founder, Chairman and CEO of <span className="font-semibold text-[var(--ink)]">SkyX Solar</span>,
-                he built one of Vietnam's leading renewable energy players from scratch — raising ~USD 100 million from
+                he built one of Vietnam's leading renewable energy players from scratch - raising ~USD 100 million from
                 VinaCapital and EDF Renewables before a successful exit.
               </p>
               <p>
                 Earlier roles include Managing Director at <span className="font-semibold text-[var(--ink)]">VinaCapital</span> (USD 3.5 Bn investment group),
-                EVP at <span className="font-semibold text-[var(--ink)]">Masan Group</span> — where he helped transform a USD 600 Mn promoter-driven business
-                into a USD 3.5 Bn listed conglomerate in four years — core team at <span className="font-semibold text-[var(--ink)]">SUN Group</span>,
+                EVP at <span className="font-semibold text-[var(--ink)]">Masan Group</span> - where he helped transform a USD 600 Mn promoter-driven business
+                into a USD 3.5 Bn listed conglomerate in four years - core team at <span className="font-semibold text-[var(--ink)]">SUN Group</span>,
                 and the start of his career as a management consultant at <span className="font-semibold text-[var(--ink)]">Accenture</span>.
               </p>
               <p className="italic text-[var(--ink)]/70">
-                He has served on boards across Vietnam, India and Sri Lanka — including Gene Solutions, Ambeon Group and MIT —
+                He has served on boards across Vietnam, India and Sri Lanka - including Gene Solutions, Ambeon Group and MIT -
                 and is one of the few officially certified independent directors in Vietnam.
               </p>
             </div>
@@ -190,10 +190,10 @@ function HomePage() {
           <div className="fade-up order-1 md:order-2">
             <div className="flex items-center gap-4 mb-4 md:mb-6">
               <span className="block w-12 h-px bg-[var(--crimson)]" />
-              <span className="eyebrow text-[var(--crimson)]">Now — His First Book</span>
+              <span className="eyebrow text-[var(--crimson)]">Now - His First Book</span>
             </div>
             <h2 className="font-display text-3xl md:text-6xl leading-[1.05]">
-              9 Principles — a guide to living from the inside out.
+              9 Principles - a guide to living from the inside out.
             </h2>
             <div className="mt-5 md:mt-8 space-y-4 md:space-y-5 text-base text-[var(--cream)]/80 leading-relaxed">
               <p>
@@ -201,7 +201,7 @@ function HomePage() {
                 measure Samresh was succeeding. Inside, something was missing.
               </p>
               <p>
-                The education from IIT and IIM Calcutta — and years at world-class firms — had prepared him
+                The education from IIT and IIM Calcutta - and years at world-class firms - had prepared him
                 brilliantly for the external game. It taught him almost nothing about the internal one.
               </p>
               <p>
@@ -314,7 +314,7 @@ function HomePage() {
             Ready to live from the inside out?
           </h2>
           <p className="mt-4 font-condensed uppercase tracking-[0.28em] text-xs md:text-sm text-[var(--cream)]/85">
-            9 Principles by Samresh Kumar — coming soon
+            9 Principles by Samresh Kumar - coming soon
           </p>
           <Link
             to="/pre-launch"

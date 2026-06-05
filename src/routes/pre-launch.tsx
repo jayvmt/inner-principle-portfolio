@@ -32,13 +32,13 @@ import promoInnerGame from "@/assets/promo-inner-game.jpg";
 export const Route = createFileRoute("/pre-launch")({
   head: () => ({
     meta: [
-      { title: "9 Principles by Samresh Kumar — Join the Early Reader List" },
+      { title: "9 Principles by Samresh Kumar - Join the Early Reader List" },
       {
         name: "description",
         content:
-          "Reserve your spot for the launch of 9 Principles — a transformative guide to clarity, purpose, resilience and fulfillment from within. Join the Early Reader List.",
+          "Reserve your spot for the launch of 9 Principles - a transformative guide to clarity, purpose, resilience and fulfillment from within. Join the Early Reader List.",
       },
-      { property: "og:title", content: "9 Principles by Samresh Kumar — Join the Early Reader List" },
+      { property: "og:title", content: "9 Principles by Samresh Kumar - Join the Early Reader List" },
       {
         property: "og:description",
         content:
@@ -70,9 +70,9 @@ export const Route = createFileRoute("/pre-launch")({
 const WHY_THIS_BOOK = [
   { icon: Heart, title: "Discover lasting inner fulfillment", body: "Move beyond fleeting wins and root your life in something deeper." },
   { icon: Shield, title: "Build resilience during challenges", body: "Stay grounded and clear-headed when life pulls you in every direction." },
-  { icon: Compass, title: "Align actions with your values", body: "Make decisions you're proud of — at work, at home, and within." },
+  { icon: Compass, title: "Align actions with your values", body: "Make decisions you're proud of - at work, at home, and within." },
   { icon: Sprout, title: "Develop a purpose-driven life", body: "Translate inner clarity into a life that genuinely means something." },
-  { icon: Sparkles, title: "Create meaningful personal growth", body: "A framework for becoming the person you want to be — quietly, daily." },
+  { icon: Sparkles, title: "Create meaningful personal growth", body: "A framework for becoming the person you want to be - quietly, daily." },
   { icon: BookOpen, title: "Practical principles for everyday living", body: "Real tools you can apply this week, not abstract theory." },
 ];
 
@@ -187,7 +187,7 @@ function PreLaunchPage() {
               A Journey Worth Taking
             </h2>
             <p className="mt-4 md:mt-6 text-base md:text-lg text-[var(--ink)]/70 leading-relaxed">
-              Nine timeless principles, lived and tested across two decades of building, leading, and learning —
+              Nine timeless principles, lived and tested across two decades of building, leading, and learning -
               distilled into one quiet, practical guide.
             </p>
           </div>
@@ -237,10 +237,10 @@ function PreLaunchPage() {
 
           <div className="mt-12 md:mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
             {[
-              { src: promoMastered, alt: "You've mastered the outside world — now master yourself" },
+              { src: promoMastered, alt: "You've mastered the outside world - now master yourself" },
               { src: promo20Years, alt: "20 years, 3 continents, 9 lessons that changed everything" },
               { src: promoEducation, alt: "The education system taught you everything except how to live" },
-              { src: promoInnerGame, alt: "Nobody teaches you the inner game — until now" },
+              { src: promoInnerGame, alt: "Nobody teaches you the inner game - until now" },
             ].map((p) => (
               <div
                 key={p.alt}
@@ -319,10 +319,10 @@ function PreLaunchPage() {
             <div className="mt-5 md:mt-6 space-y-4 text-base md:text-lg text-[var(--ink)]/75 leading-relaxed">
               <p>
                 Samresh Kumar is an author, entrepreneur, and investor who has spent over two decades building businesses
-                across India, Vietnam, and Sri Lanka — while quietly walking a deeper, inner path.
+                across India, Vietnam, and Sri Lanka - while quietly walking a deeper, inner path.
               </p>
               <p>
-                His work focuses on personal growth, life transformation, and purpose-driven living — helping readers
+                His work focuses on personal growth, life transformation, and purpose-driven living - helping readers
                 discover their potential and build a life that's meaningful from the inside out.
               </p>
               <p>
