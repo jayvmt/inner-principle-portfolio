@@ -85,7 +85,7 @@ const READER_BENEFITS = [
 const TESTIMONIALS = [
   { quote: "Add a short, honest reaction from an early reader here once available.", name: "Early Reader", role: "Founder" },
   { quote: "A second placeholder quote that captures the calm, grounded tone of the book.", name: "Early Reader", role: "Coach" },
-  { quote: "A third placeholder testimonial that speaks to lasting personal change.", name: "Early Reader", role: "Author" },
+  { quote: "A third placeholder testimonial that speaks to lasting personal change.", name: "Early Reader", role: "Writer" },
 ];
 
 function PreLaunchPage() {
