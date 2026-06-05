@@ -300,19 +300,19 @@ function PreLaunchPage() {
               <div className="absolute -inset-4 bg-[var(--crimson)]/10 rounded-2xl rotate-2" />
               <img
                 src={samreshAuthor}
-                alt="Samresh Kumar, author of 9 Principles"
+                alt="Samresh Kumar, writer of 9 Principles"
                 className="relative w-full aspect-[4/5] object-cover rounded-2xl"
               />
             </div>
           </div>
           <div className="md:col-span-7 fade-up">
-            <span className="eyebrow">About the author</span>
+            <span className="eyebrow">About the writer</span>
             <h2 className="font-display text-3xl md:text-5xl mt-3 md:mt-4 leading-tight">
               Meet Samresh Kumar
             </h2>
             <div className="mt-5 md:mt-6 space-y-4 text-base md:text-lg text-[var(--ink)]/75 leading-relaxed">
               <p>
-                Samresh Kumar is an author, entrepreneur, and investor who has spent over two decades building businesses
+                Samresh Kumar is a writer, entrepreneur, and investor who has spent over two decades building businesses
                 across India, Vietnam, and Sri Lanka - while quietly walking a deeper, inner path.
               </p>
               <p>

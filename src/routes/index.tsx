@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
       { title: "Samresh Kumar - 9 Principles" },
       { name: "description", content: "Samresh Kumar - business builder, CEO, private equity investor and writer of 9 Principles. A modern guide to clarity, discipline and inner transformation." },
       { property: "og:title", content: "Samresh Kumar - 9 Principles" },
-      { property: "og:description", content: "Business builder, CEO, investor and author of 9 Principles." },
+      { property: "og:description", content: "Business builder, CEO, investor and writer of 9 Principles." },
       { property: "og:url", content: "/" },
     ],
     links: [{ rel: "canonical", href: "/" }],
@@ -90,7 +90,7 @@ function HomePage() {
             <div className="relative overflow-hidden aspect-[3/4] w-full max-w-[420px] md:max-w-none mx-auto group">
               <img
                 src={samreshAuthor}
-                alt="Samresh Kumar - author, entrepreneur and investor"
+                alt="Samresh Kumar - writer, entrepreneur and investor"
                 className="w-full h-full object-cover object-top ken-burns transition-transform duration-700 group-hover:scale-[1.04]"
               />
               {/* Soft ink gradient at bottom for depth */}
