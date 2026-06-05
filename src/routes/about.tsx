@@ -103,11 +103,13 @@ function AboutPage() {
             </div>
           </div>
           <div className="fade-up md:order-last">
-            <img
-              src={storyPortrait}
-              alt="Samresh Kumar portrait"
-              className="w-full h-auto aspect-square object-cover rounded-2xl shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)]"
-            />
+            <div className="relative overflow-hidden rounded-2xl shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] group">
+              <img
+                src={storyPortrait}
+                alt="Samresh Kumar portrait"
+                className="w-full h-auto aspect-square object-cover ken-burns transition-transform duration-700 group-hover:scale-[1.05]"
+              />
+            </div>
           </div>
         </div>
       </section>
