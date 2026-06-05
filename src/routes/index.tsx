@@ -264,7 +264,7 @@ function HomePage() {
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[var(--ink)]/10 border border-[var(--ink)]/10">
-            {PRINCIPLES.slice(0, 6).map(([name, tag], i) => (
+            {PRINCIPLES.slice(0, 4).map(([name, tag], i) => (
               <div
                 key={name}
                 className="group bg-white p-8 md:p-10 hover:bg-[var(--paper)] transition-colors"
@@ -276,17 +276,17 @@ function HomePage() {
                 <p className="mt-3 text-sm text-[var(--ink)]/55 font-light leading-relaxed">{tag}</p>
               </div>
             ))}
-            <div className="bg-[var(--ink)] p-8 md:p-10 flex flex-col justify-between text-white">
-              <div>
-                <span className="font-display text-5xl md:text-6xl text-[var(--crimson)] leading-none">+3</span>
-                <h3 className="mt-6 font-display text-xl md:text-2xl tracking-tight">Three more principles await.</h3>
+            <div className="sm:col-span-2 lg:col-span-2 bg-[var(--ink)] p-8 md:p-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-white">
+              <div className="md:max-w-md">
+                <span className="font-display text-5xl md:text-6xl text-[var(--crimson)] leading-none">+5</span>
+                <h3 className="mt-6 font-display text-xl md:text-2xl tracking-tight">Five more principles await.</h3>
                 <p className="mt-3 text-sm text-white/65 font-light leading-relaxed">
                   Enter your email to unlock the full nine.
                 </p>
               </div>
               <Link
                 to="/pre-launch"
-                className="mt-8 inline-flex items-center justify-between gap-2 bg-[var(--crimson)] text-white px-5 py-3 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--crimson-deep)] transition-colors"
+                className="shrink-0 inline-flex items-center justify-between gap-3 bg-[var(--crimson)] text-white px-6 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--crimson-deep)] transition-colors"
               >
                 Unlock all nine <ArrowRight size={14} />
               </Link>
