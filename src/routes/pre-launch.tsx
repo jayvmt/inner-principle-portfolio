@@ -192,26 +192,22 @@ function PreLaunchPage() {
             </p>
           </div>
 
-          <div className="mt-10 md:mt-16 grid md:grid-cols-12 gap-4 md:gap-6 md:items-stretch">
-            <div className="md:col-span-6 fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-[4/5]">
+          <div className="mt-10 md:mt-16 grid md:grid-cols-3 md:grid-rows-2 gap-4 md:gap-6 md:h-[680px]">
+            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] md:row-span-2 aspect-[4/5] md:aspect-auto">
               <img
                 src={bookHeld}
                 alt="9 Principles book held in hands"
                 className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
               />
             </div>
-            <div className="md:col-span-6 flex flex-col gap-4 md:gap-6">
-              <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] flex-1 min-h-[280px] aspect-square md:aspect-auto">
-                <img src={bookStack} alt="Stack of 9 Principles" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
-              </div>
-              <div className="grid grid-cols-2 gap-4 md:gap-6">
-                <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square">
-                  <img src={bookStanding} alt="9 Principles standing" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
-                </div>
-                <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square">
-                  <img src={bookFlat} alt="9 Principles flat lay" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
-                </div>
-              </div>
+            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] md:row-span-2 aspect-[4/5] md:aspect-auto">
+              <img src={bookStack} alt="Stack of 9 Principles" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
+            </div>
+            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square md:aspect-auto">
+              <img src={bookStanding} alt="9 Principles standing" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
+            </div>
+            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square md:aspect-auto">
+              <img src={bookFlat} alt="9 Principles flat lay" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
             </div>
           </div>
 
