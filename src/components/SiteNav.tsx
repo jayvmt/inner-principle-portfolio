@@ -33,9 +33,7 @@ export function SiteNav() {
               <Link
                 key={l.to}
                 to={l.to}
-                className="font-condensed uppercase tracking-[0.22em] text-xs text-[var(--cream)]/80 hover:text-[var(--crimson)] transition-colors"
-                activeProps={{ className: "text-[var(--crimson)]" }}
-                activeOptions={{ exact: l.to === "/" }}
+                className="font-condensed uppercase tracking-[0.22em] text-xs text-[var(--cream)]/80"
               >
                 {l.label}
               </Link>
@@ -58,7 +56,7 @@ export function SiteNav() {
               key={l.to}
               to={l.to}
               onClick={() => setOpen(false)}
-              className="font-display text-4xl text-[var(--cream)] hover:text-[var(--crimson)]"
+              className="font-display text-4xl text-[var(--cream)]"
             >
               {l.label}
             </Link>
