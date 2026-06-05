@@ -9,10 +9,10 @@ import samreshEditorial from "@/assets/samresh-bw-executive.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Samresh Kumar - Author of 9 Principles" },
-      { name: "description", content: "Samresh Kumar - business builder, CEO, private equity investor and author of 9 Principles. A modern guide to clarity, discipline and inner transformation." },
-      { property: "og:title", content: "Samresh Kumar - Author of 9 Principles" },
-      { property: "og:description", content: "Business builder, CEO, investor and author of 9 Principles." },
+      { title: "Samresh Kumar - 9 Principles" },
+      { name: "description", content: "Samresh Kumar - business builder, CEO, private equity investor and writer of 9 Principles. A modern guide to clarity, discipline and inner transformation." },
+      { property: "og:title", content: "Samresh Kumar - 9 Principles" },
+      { property: "og:description", content: "Business builder, CEO, investor and writer of 9 Principles." },
       { property: "og:url", content: "/" },
     ],
     links: [{ rel: "canonical", href: "/" }],
@@ -49,14 +49,14 @@ function HomePage() {
           <div className="md:col-span-6 order-2 md:order-1">
             <div className="flex items-center gap-3 mb-8">
               <span className="block w-10 h-px bg-[var(--crimson)]" />
-              <span className="eyebrow">Business Builder · CEO · Investor · Author</span>
+              <span className="eyebrow">Business Builder · CEO · Investor</span>
             </div>
             <h1 className="font-display text-6xl md:text-8xl lg:text-[8.5rem] leading-[0.95] tracking-[-0.035em] text-[var(--ink)]">
               Samresh
               <span className="block italic font-light text-[var(--crimson)]">Kumar.</span>
             </h1>
             <p className="mt-8 md:mt-10 font-display text-xl md:text-3xl text-[var(--ink)]/85 leading-snug max-w-xl tracking-tight">
-              Author of <span className="italic text-[var(--crimson)]">9 Principles</span> - a guide to living from the inside out.
+              Writer of <span className="italic text-[var(--crimson)]">9 Principles</span> - a guide to living from the inside out.
             </p>
             <p className="mt-6 max-w-lg text-base md:text-lg text-[var(--ink)]/60 leading-relaxed font-light">
               Two decades building businesses across Vietnam, India, SE Asia, UK and USA -
@@ -90,7 +90,7 @@ function HomePage() {
             <div className="relative overflow-hidden aspect-[3/4] w-full max-w-[420px] md:max-w-none mx-auto group">
               <img
                 src={samreshAuthor}
-                alt="Samresh Kumar - author, entrepreneur and investor"
+                alt="Samresh Kumar - writer, entrepreneur and investor"
                 className="w-full h-full object-cover object-top ken-burns transition-transform duration-700 group-hover:scale-[1.04]"
               />
               {/* Soft ink gradient at bottom for depth */}
@@ -100,7 +100,7 @@ function HomePage() {
               <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 flex items-end justify-between text-white">
                 <div>
                   <div className="font-condensed uppercase tracking-[0.32em] text-[10px] text-white/80">Samresh Kumar</div>
-                  <div className="mt-1 font-display italic text-lg md:text-xl">Author · Builder</div>
+                  <div className="mt-1 font-display italic text-lg md:text-xl">Writer · Builder</div>
                 </div>
                 <div className="font-display text-4xl md:text-5xl leading-none text-[var(--crimson)]">9</div>
               </div>
@@ -142,7 +142,7 @@ function HomePage() {
           <div className="md:col-span-7 fade-up">
             <div className="flex items-center gap-3 mb-6">
               <span className="block w-10 h-px bg-[var(--crimson)]" />
-              <span className="eyebrow">The Author</span>
+              <span className="eyebrow">The Writer</span>
             </div>
             <h2 className="font-display text-4xl md:text-6xl leading-[1.05] text-[var(--ink)] tracking-tight">
               Two decades.<br />

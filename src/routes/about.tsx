@@ -28,9 +28,9 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About - Samresh Kumar" },
-      { name: "description", content: "Author of 9 Principles. IIT & IIM Kolkata alumnus. Entrepreneur and investor across India, Vietnam, and Sri Lanka." },
+      { name: "description", content: "Writer of 9 Principles. IIT & IIM Kolkata alumnus. Entrepreneur and investor across India, Vietnam, and Sri Lanka." },
       { property: "og:title", content: "About - Samresh Kumar" },
-      { property: "og:description", content: "Author of 9 Principles. IIT & IIM Kolkata alumnus. Entrepreneur across India, Vietnam, and Sri Lanka." },
+      { property: "og:description", content: "Writer of 9 Principles. IIT & IIM Kolkata alumnus. Entrepreneur across India, Vietnam, and Sri Lanka." },
       { property: "og:url", content: "/about" },
     ],
     links: [{ rel: "canonical", href: "/about" }],
@@ -55,7 +55,7 @@ function AboutPage() {
           <figure className="relative w-full border border-[var(--ink)]/10 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] overflow-hidden bg-white group">
             <img
               src={heroBanner}
-              alt="Samresh Kumar - Author & Entrepreneur"
+              alt="Samresh Kumar - Writer & Entrepreneur"
               className="w-full h-auto block ken-burns transition-transform duration-700 group-hover:scale-[1.04]"
             />
           </figure>
