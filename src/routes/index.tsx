@@ -129,11 +129,11 @@ function HomePage() {
       <section id="author" className="bg-white py-20 md:py-32">
         <div className="container-x grid md:grid-cols-12 gap-12 md:gap-20 items-start">
           <div className="md:col-span-5 fade-up md:sticky md:top-32">
-            <div className="relative overflow-hidden">
+            <div className="relative overflow-hidden group">
               <img
                 src={samreshEditorial}
                 alt="Samresh Kumar portrait"
-                className="w-full aspect-[4/5] object-cover"
+                className="w-full aspect-[4/5] object-cover ken-burns transition-transform duration-700 group-hover:scale-[1.05]"
               />
               <div className="absolute bottom-0 left-0 right-0 h-1 bg-[var(--crimson)]" />
             </div>

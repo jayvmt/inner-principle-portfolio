@@ -52,11 +52,11 @@ function AboutPage() {
             </h1>
             <div className="mx-auto mt-4 h-px w-24 bg-[var(--crimson)]" />
           </div>
-          <figure className="relative w-full border border-[var(--ink)]/10 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] overflow-hidden bg-white">
+          <figure className="relative w-full border border-[var(--ink)]/10 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] overflow-hidden bg-white group">
             <img
               src={heroBanner}
               alt="Samresh Kumar - Author & Entrepreneur"
-              className="w-full h-auto block"
+              className="w-full h-auto block ken-burns transition-transform duration-700 group-hover:scale-[1.04]"
             />
           </figure>
           <p className="mt-6 md:mt-8 text-center font-display italic text-lg md:text-2xl text-[var(--ink)]/70 max-w-2xl mx-auto">
@@ -103,11 +103,60 @@ function AboutPage() {
             </div>
           </div>
           <div className="fade-up md:order-last">
-            <img
-              src={storyPortrait}
-              alt="Samresh Kumar portrait"
-              className="w-full h-auto aspect-square object-cover rounded-2xl shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)]"
-            />
+            <div className="relative overflow-hidden rounded-2xl shadow-[0_30px_80px_-40px_rgba(0,0,0,0.45)] group">
+              <img
+                src={storyPortrait}
+                alt="Samresh Kumar portrait"
+                className="w-full h-auto aspect-square object-cover ken-burns transition-transform duration-700 group-hover:scale-[1.05]"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* EXECUTIVE SUMMARY */}
+      <section className="bg-white py-14 md:py-28 border-y border-[var(--ink)]/10">
+        <div className="container-x max-w-5xl mx-auto">
+          <div className="text-center fade-up mb-10 md:mb-16">
+            <span className="eyebrow">Executive Summary</span>
+            <h2 className="font-display text-3xl md:text-6xl mt-3 md:mt-4 text-[var(--ink)] tracking-tight">
+              The <span className="italic text-[var(--crimson)]">Business Builder.</span>
+            </h2>
+            <div className="mx-auto mt-6 h-px w-16 bg-[var(--crimson)]" />
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-px bg-[var(--ink)]/10 border border-[var(--ink)]/10 mb-12 md:mb-16 fade-up">
+            {[
+              { label: "Functional Expertise", body: "P&L Mgmt · Private Equity + M&A · Capital Raising · Strategy · BD · Finance · Operations" },
+              { label: "Sectoral Experience", body: "Renewable Energy · F&B · Agri · Retail · Healthcare · Technology" },
+              { label: "Geographies", body: "Vietnam · SE Asia · India · UK · USA · Singapore" },
+            ].map((c) => (
+              <div key={c.label} className="bg-white p-6 md:p-8">
+                <div className="font-condensed uppercase tracking-[0.22em] text-[10px] text-[var(--crimson)]">{c.label}</div>
+                <p className="mt-3 text-sm md:text-base text-[var(--ink)]/75 leading-relaxed font-light">{c.body}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="space-y-6 text-base md:text-lg text-[var(--ink)]/75 leading-relaxed font-light">
+            <p className="fade-up">
+              Samresh Kumar is a passionate <span className="text-[var(--ink)] font-medium">business builder</span>, CEO and an astute <span className="text-[var(--ink)] font-medium">private equity investor</span>. Leveraging his diverse and deep global experience in multi-billion-dollar companies, investment funds and ultra-high-growth companies, he shapes the vision of an organization and then achieves it through ruthless and people-centric execution. He has built and helped build multiple successful businesses across sectors and countries. He has structured, negotiated and closed <span className="text-[var(--ink)] font-medium">over 300 transactions</span>, invested <span className="text-[var(--ink)] font-medium">more than USD 2.0 billion</span>, and raised <span className="text-[var(--ink)] font-medium">over USD 1.5 billion</span> in equity and debt capital.
+            </p>
+            <p className="fade-up">
+              He currently is the founder and CEO of <span className="text-[var(--ink)] font-medium">Mega Energy</span>, which has formed an exclusive JV with August Energy in Vietnam for an Energy-as-a-Service business. Previously, he built and exited as the Founder, Chairman and CEO of <span className="text-[var(--ink)] font-medium">SkyX Solar</span> — a solar developer and investor focused in Vietnam, scaling it from scratch into one of the leading renewable energy players with over 100 MWp under operation, and raising ~USD 100 million from VinaCapital and EDF Renewables.
+            </p>
+            <p className="fade-up">
+              As Managing Director at <span className="text-[var(--ink)] font-medium">VinaCapital</span>, a USD 3.5 billion diversified investments management group, he led private equity and platform development for its principal investments arm and set up its long-term energy investment platform. Earlier, as Executive Vice-President at <span className="text-[var(--ink)] font-medium">Masan Group</span> in Vietnam, he transformed the company from promoter-driven to a professionally managed listed conglomerate, growing it from USD 600 million to USD 3.5 billion in value in four years.
+            </p>
+            <p className="fade-up">
+              Earlier, Samresh was a core member of the private equity and business-building team at <span className="text-[var(--ink)] font-medium">SUN Group</span> (a USD 2 billion PE group across India, Russia and the UK), instrumental in building a global billion-dollar oil & gas company from inception. He also founded and managed an investment bank in India, and began his career as a management consultant with <span className="text-[var(--ink)] font-medium">Accenture</span> (formerly Andersen Consulting).
+            </p>
+            <p className="fade-up">
+              A strong proponent of good corporate governance, Samresh is one of the few <span className="text-[var(--ink)] font-medium">officially certified independent directors in Vietnam</span>. His current and past board directorships span Vietnamese, Indian and Sri Lankan companies including Gene Solutions, Ambeon Group and MIT. He has been recognised with multiple honours including <span className="text-[var(--crimson)] font-medium">Solar CEO of the Year</span> and the <span className="text-[var(--crimson)] font-medium">Master Entrepreneur Award</span>.
+            </p>
+            <p className="fade-up">
+              Samresh holds an MBA from IIM Calcutta and a B.Tech from IIT Delhi, both with academic distinctions. He has lived and worked across Vietnam, Singapore, India, UK, USA, Russia, Sri Lanka and the Middle East, and is an active speaker, having addressed over 50 conferences in recent years. Beyond building businesses, he is passionate about sports and serving the under-privileged.
+            </p>
           </div>
         </div>
       </section>
@@ -176,7 +225,7 @@ function AboutPage() {
                   <img
                     src={item.src}
                     alt={item.alt}
-                    className="w-full h-full object-cover block hover:scale-105 transition-transform duration-700"
+                    className="w-full h-full object-cover block ken-burns transition-transform duration-700 hover:scale-110"
                   />
                 )}
               </div>
