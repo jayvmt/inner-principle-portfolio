@@ -17,7 +17,7 @@ export function SiteFooter() {
         <nav className="flex justify-center gap-6 md:gap-8 font-condensed uppercase tracking-[0.22em] text-xs">
           <Link to="/" className="hover:text-[var(--crimson)]">Home</Link>
           <Link to="/about" className="hover:text-[var(--crimson)]">About</Link>
-          <Link to="/blog" className="hover:text-[var(--crimson)]">Blog</Link>
+          <Link to="/blog" className="hover:text-[var(--crimson)]">Blogs</Link>
           <Link to="/contact" className="hover:text-[var(--crimson)]">Contact</Link>
         </nav>
         <div className="flex md:justify-end gap-5">
