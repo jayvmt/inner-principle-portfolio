@@ -243,7 +243,7 @@ function HomePage() {
             <div className="w-12 h-px bg-[var(--crimson)] mx-auto mt-4 md:mt-6" />
           </div>
           <div className="mt-10 md:mt-20 grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10">
-            {PRINCIPLES.map(([name, tag], i) => (
+            {PRINCIPLES.slice(0, 6).map(([name, tag], i) => (
               <div
                 key={name}
                 className="group relative bg-[var(--charcoal)] p-6 md:p-10 hover-lift hover:bg-[var(--ink)] border-l-2 border-transparent hover:border-[var(--crimson)] cursor-default"
@@ -255,6 +255,17 @@ function HomePage() {
                 <p className="mt-2 italic text-sm text-[var(--cream)]/60">{tag}</p>
               </div>
             ))}
+            <div className="relative bg-[var(--crimson)] p-6 md:p-10 flex flex-col justify-center items-start">
+              <span className="font-display text-5xl md:text-7xl text-[var(--cream)]/90">+3</span>
+              <h3 className="mt-3 md:mt-4 font-display text-xl md:text-2xl text-[var(--cream)]">Three more principles await.</h3>
+              <p className="mt-2 italic text-sm text-[var(--cream)]/80">Enter your email to unlock the full nine.</p>
+              <Link
+                to="/pre-launch"
+                className="mt-5 inline-flex items-center gap-2 bg-[var(--cream)] text-[var(--crimson)] px-5 py-2.5 font-condensed uppercase tracking-widest text-sm hover:bg-[var(--ink)] hover:text-[var(--cream)] transition-colors"
+              >
+                Unlock all nine <ArrowDown size={16} className="-rotate-90" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
