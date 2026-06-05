@@ -178,7 +178,7 @@ function AboutPage() {
                   <img
                     src={item.src}
                     alt={item.alt}
-                    className="w-full h-full object-cover block hover:scale-105 transition-transform duration-700"
+                    className="w-full h-full object-cover block ken-burns transition-transform duration-700 hover:scale-110"
                   />
                 )}
               </div>
