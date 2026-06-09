@@ -24,10 +24,6 @@ import bookFlat from "@/assets/book-on-chair.jpg";
 import bookStack from "@/assets/book-stack-spines.jpg";
 import booksRed from "@/assets/promo-within-you.jpg";
 import samreshAuthor from "@/assets/samresh-headshot-formal.jpg";
-import promoMastered from "@/assets/promo-mastered-outside.jpg";
-import promo20Years from "@/assets/promo-20-years.jpg";
-import promoEducation from "@/assets/promo-education.jpg";
-import promoInnerGame from "@/assets/promo-inner-game.jpg";
 
 export const Route = createFileRoute("/pre-launch")({
   head: () => ({
