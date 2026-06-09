@@ -181,21 +181,21 @@ function PreLaunchPage() {
             </p>
           </div>
 
-          <div className="mt-10 md:mt-16 grid md:grid-cols-3 md:grid-rows-2 gap-4 md:gap-6 md:h-[680px]">
-            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] md:row-span-2 aspect-[4/5] md:aspect-auto">
+          <div className="mt-10 md:mt-16 grid grid-cols-2 gap-4 md:gap-6">
+            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square">
               <img
                 src={bookHeld}
                 alt="9 Principles book held in hands"
                 className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
               />
             </div>
-            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] md:row-span-2 aspect-[4/5] md:aspect-auto">
+            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square">
               <img src={bookStack} alt="Stack of 9 Principles" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
             </div>
-            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square md:aspect-auto">
+            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square">
               <img src={bookStanding} alt="9 Principles standing" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
             </div>
-            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square md:aspect-auto">
+            <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square">
               <img src={bookFlat} alt="9 Principles flat lay" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
             </div>
           </div>
