@@ -279,26 +279,6 @@ function HomePage() {
         </div>
       </section>
 
-      {/* CTA BANNER - bold red close */}
-      <section className="bg-white py-20 md:py-32">
-        <div className="container-x">
-          <div className="bg-[var(--crimson)] text-white py-20 md:py-28 px-8 md:px-16 text-center fade-up">
-            <span className="eyebrow text-white/80">Coming Soon</span>
-            <h2 className="font-display text-4xl md:text-7xl leading-[1.05] max-w-3xl mx-auto mt-6 tracking-tight">
-              Ready to live <span className="italic font-light">from the inside out?</span>
-            </h2>
-            <p className="mt-6 font-light text-white/85 max-w-xl mx-auto text-base md:text-lg">
-              9 Principles by Samresh Kumar. Be the first to read it.
-            </p>
-            <Link
-              to="/pre-launch"
-              className="mt-12 inline-flex items-center gap-3 bg-white text-[var(--ink)] px-8 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--ink)] hover:text-white transition-colors"
-            >
-              Get your copy <ArrowRight size={16} />
-            </Link>
-          </div>
-        </div>
-      </section>
     </>
   );
 }
