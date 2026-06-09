@@ -41,6 +41,15 @@ const STATS = [
 
 function HomePage() {
   useReveal();
+  const navigate = useNavigate();
+  const [unlocking, setUnlocking] = useState(false);
+
+  const handleUnlock = () => {
+    if (unlocking) return;
+    setUnlocking(true);
+    setTimeout(() => navigate({ to: "/pre-launch" }), 1600);
+  };
+
 
   return (
     <>
