@@ -11,7 +11,7 @@ import {
   Linkedin,
   Facebook,
   Instagram,
-  Quote,
+  
 } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
 import { LeadCaptureForm } from "@/components/LeadCaptureForm";
