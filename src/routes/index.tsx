@@ -252,24 +252,24 @@ function HomePage() {
             What you will <span className="italic font-light text-[var(--crimson)]">discover.</span>
           </h2>
 
-          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 fade-up">
+          <div className="mt-16 md:mt-24 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 fade-up">
             {PRINCIPLES.slice(0, 4).map(([title, desc], i) => (
               <div
                 key={title}
-                className="group border border-[var(--ink)]/10 p-6 md:p-8 hover:border-[var(--crimson)]/30 transition-colors"
+                className="group border border-[var(--ink)]/10 p-8 md:p-10 hover:border-[var(--crimson)]/30 transition-all duration-500"
               >
-                <span className="font-display text-3xl text-[var(--crimson)] leading-none">0{i + 1}</span>
-                <h3 className="mt-4 font-condensed uppercase tracking-[0.18em] text-sm text-[var(--ink)]">{title}</h3>
-                <p className="mt-3 text-sm text-[var(--ink)]/60 font-light leading-relaxed">{desc}</p>
+                <span className="font-display text-4xl md:text-5xl text-[var(--crimson)] leading-none tracking-tight">0{i + 1}</span>
+                <h3 className="mt-6 font-condensed uppercase tracking-[0.2em] text-sm md:text-base text-[var(--ink)]">{title}</h3>
+                <p className="mt-4 text-base md:text-lg text-[var(--ink)]/60 font-light leading-relaxed">{desc}</p>
               </div>
             ))}
-            <div className="border border-[var(--ink)]/10 p-6 md:p-8 flex flex-col items-center justify-center text-center bg-[var(--paper)]">
-              <span className="font-display text-4xl text-[var(--crimson)]">+5</span>
-              <p className="mt-2 font-condensed uppercase tracking-[0.18em] text-xs text-[var(--ink)]/60">More inside</p>
+            <div className="border border-[var(--ink)]/10 p-8 md:p-10 flex flex-col items-center justify-center text-center bg-[var(--paper)] hover:border-[var(--crimson)]/30 transition-all duration-500">
+              <span className="font-display text-5xl md:text-6xl text-[var(--crimson)] leading-none tracking-tight">+5</span>
+              <p className="mt-4 font-condensed uppercase tracking-[0.2em] text-sm text-[var(--ink)]/60">More inside</p>
             </div>
           </div>
 
-          <div className="mt-12 fade-up">
+          <div className="mt-16 md:mt-20 fade-up">
             <Link
               to="/pre-launch"
               className="inline-flex items-center gap-3 border border-[var(--ink)] text-[var(--ink)] px-7 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--ink)] hover:text-white transition-colors"
