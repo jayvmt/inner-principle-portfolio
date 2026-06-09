@@ -282,12 +282,13 @@ function HomePage() {
                   Enter your email to unlock the full nine.
                 </p>
               </div>
-              <Link
-                to="/pre-launch"
+              <button
+                type="button"
+                onClick={handleUnlock}
                 className="shrink-0 inline-flex items-center justify-between gap-3 bg-[var(--crimson)] text-white px-6 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--crimson-deep)] transition-colors"
               >
                 Unlock all nine <ArrowRight size={14} />
-              </Link>
+              </button>
             </div>
           </div>
         </div>
