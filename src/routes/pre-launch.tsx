@@ -100,9 +100,9 @@ function PreLaunchPage() {
           style={{ background: "radial-gradient(circle, #c9a84c 0%, transparent 60%)" }}
         />
 
-        <div className="container-x grid lg:grid-cols-2 gap-10 md:gap-14 items-center relative">
+        <div className="container-x grid md:grid-cols-2 gap-10 md:gap-14 items-center relative">
           {/* Book */}
-          <div className="relative order-1 lg:order-2">
+          <div className="relative order-1 md:order-2">
             <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full" />
             <img
               src={bookHero}
@@ -115,7 +115,7 @@ function PreLaunchPage() {
           </div>
 
           {/* Copy + form */}
-          <div className="order-2 lg:order-1">
+          <div className="order-2 md:order-1">
             <p className="eyebrow">A new book by Samresh Kumar</p>
             <h1 className="font-display mt-4 text-4xl sm:text-5xl md:text-6xl leading-[1.05] text-[var(--ink)]">
               9 Principles
