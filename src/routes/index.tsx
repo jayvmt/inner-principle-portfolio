@@ -195,50 +195,6 @@ function HomePage() {
         </div>
       </section>
 
-      {/* BOOK INTRO - light section, book-forward */}
-      <section id="book" className="bg-[var(--paper)] py-20 md:py-32 border-y border-[var(--ink)]/10">
-        <div className="container-x grid md:grid-cols-2 gap-12 md:gap-20 items-center">
-          <div className="fade-up order-1 md:order-1 relative">
-            <div className="absolute -inset-10 bg-[var(--crimson)]/8 blur-3xl rounded-full glow-pulse" />
-            <img
-              src={bookHero}
-              alt="9 Principles book cover"
-              className="relative w-full max-w-[300px] md:max-w-sm mx-auto drop-shadow-2xl book-float"
-            />
-          </div>
-          <div className="fade-up order-2 md:order-2">
-            <div className="flex items-center gap-3 mb-6">
-              <span className="block w-10 h-px bg-[var(--crimson)]" />
-              <span className="eyebrow">Now - His First Book</span>
-            </div>
-            <h2 className="font-display text-4xl md:text-6xl leading-[1.05] text-[var(--ink)] tracking-tight">
-              9 Principles.
-              <span className="block italic font-light text-[var(--crimson)] mt-2">to live a life from the inside out.</span>
-            </h2>
-            <div className="mt-8 space-y-5 text-base md:text-lg text-[var(--ink)]/70 leading-relaxed font-light">
-              <p>
-                25+ Years of building Businesses across India, Vietnam and Sri Lanka, by every external
-                measure Samresh was succeeding. Inside, something was missing.
-              </p>
-              <p>
-                The education from IIT and IIM Calcutta - and years at world-class firms - had prepared him
-                brilliantly for the external game. It taught him almost nothing about the internal one.
-              </p>
-              <p className="font-display italic text-xl text-[var(--ink)]">
-                Nine timeless inner principles - lived, tested, and quietly transformative.
-              </p>
-            </div>
-            <div className="mt-10">
-              <Link
-                to="/pre-launch"
-                className="inline-flex items-center gap-3 bg-[var(--crimson)] text-white px-7 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--crimson-deep)] transition-colors"
-              >
-                Join the early reader list <ArrowRight size={16} />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
 
 
       {/* BOOK SPLIT IMAGE */}
