@@ -31,13 +31,15 @@ export const Route = createFileRoute("/pre-launch")({
       {
         name: "description",
         content:
-          "Reserve your spot for the launch of 9 Principles - a transformative guide to clarity, purpose, resilience and fulfillment from within. Join the Early Reader List.",
+          "Reserve your spot for the launch of 9 Principles - A Business operators guide to achieving success, wealth and peace by living a life from within. Join the Early Reader List.",
+
       },
       { property: "og:title", content: "9 Principles by Samresh Kumar - Join the Early Reader List" },
       {
         property: "og:description",
         content:
-          "A transformative guide to discovering clarity, purpose, resilience, and fulfillment from within. Join the Early Reader List.",
+          "A Business operators guide to achieving success, wealth and peace by living a life from within. Join the Early Reader List.",
+
       },
       { property: "og:type", content: "book" },
       { property: "og:url", content: "https://inner-principle-portfolio.lovable.app/pre-launch" },
@@ -54,7 +56,8 @@ export const Route = createFileRoute("/pre-launch")({
           bookFormat: "https://schema.org/Hardcover",
           inLanguage: "en",
           description:
-            "A transformative guide to discovering clarity, purpose, resilience, and fulfillment from within.",
+            "A Business operators guide to achieving success, wealth and peace by living a life from within.",
+
         }),
       },
     ],
@@ -122,8 +125,9 @@ function PreLaunchPage() {
               </span>
             </h1>
             <p className="mt-5 md:mt-6 text-base md:text-lg text-[var(--ink)]/75 leading-relaxed max-w-xl">
-              A transformative guide to discovering clarity, purpose, resilience, and fulfillment from within.
+              A Business operators guide to achieving success, wealth and peace by living a life from within.
             </p>
+
             <p className="mt-3 text-sm md:text-base text-[var(--ink)]/60 leading-relaxed max-w-xl">
               Discover practical principles designed to help you create a meaningful, purpose-driven life from the inside out.
             </p>
