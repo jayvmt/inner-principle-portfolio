@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
-  ArrowRight,
   Sparkles,
   Shield,
   Compass,
@@ -203,14 +202,6 @@ function PreLaunchPage() {
             </div>
           </div>
 
-          <div className="mt-10 md:mt-14 text-center fade-up">
-            <a
-              href="#signup"
-              className="inline-flex items-center gap-3 border border-[var(--ink)] px-6 md:px-8 py-3 md:py-4 font-condensed uppercase tracking-[0.22em] text-[11px] md:text-xs text-[var(--ink)] hover:bg-[var(--ink)] hover:text-[var(--cream)] transition-colors"
-            >
-              Get Exclusive Updates <ArrowRight size={16} />
-            </a>
-          </div>
         </div>
       </section>
 
