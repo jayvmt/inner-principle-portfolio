@@ -27,9 +27,9 @@ import storyPortrait from "@/assets/samresh-story-portrait.jpg";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About - Samresh Kumar" },
+      { title: "The Journey - Samresh Kumar" },
       { name: "description", content: "Writer of 9 Principles. IIT & IIM Kolkata alumnus. Entrepreneur and investor across India, Vietnam, and Sri Lanka." },
-      { property: "og:title", content: "About - Samresh Kumar" },
+      { property: "og:title", content: "The Journey - Samresh Kumar" },
       { property: "og:description", content: "Writer of 9 Principles. IIT & IIM Kolkata alumnus. Entrepreneur across India, Vietnam, and Sri Lanka." },
       { property: "og:url", content: "/about" },
     ],
@@ -46,7 +46,7 @@ function AboutPage() {
       <section className="relative bg-[var(--cream)] pt-20 md:pt-28 pb-10 md:pb-16">
         <div className="container-x">
           <div className="text-center mb-6 md:mb-10 fade-up">
-            <span className="eyebrow">PortFolio</span>
+            <span className="eyebrow">The Journey</span>
             <h1 className="font-display text-3xl md:text-6xl mt-3 text-[var(--ink)] tracking-tight">
               Samresh <span className="italic text-[var(--crimson)]">Kumar</span>
             </h1>
