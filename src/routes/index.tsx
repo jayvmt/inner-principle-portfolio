@@ -1,5 +1,6 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { ArrowRight, ArrowDown, Linkedin } from "lucide-react";
+import { useState } from "react";
 import { useReveal } from "@/hooks/use-reveal";
 import bookHero from "@/assets/book-cover-9-principles.png";
 
