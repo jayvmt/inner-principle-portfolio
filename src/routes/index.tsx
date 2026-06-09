@@ -54,7 +54,7 @@ function HomePage() {
   return (
     <>
       {/* HERO - airy, white, premium */}
-      <section className="relative bg-white text-[var(--ink)] pt-36 md:pt-44 pb-20 md:pb-32 overflow-hidden">
+      <section className="relative bg-white text-[var(--ink)] pt-24 md:pt-44 pb-10 md:pb-32 overflow-hidden">
         <div className="container-x grid md:grid-cols-12 gap-12 md:gap-14 items-center relative">
           <div className="md:col-span-6 order-2 md:order-1">
             <div className="mb-8">
@@ -64,7 +64,7 @@ function HomePage() {
               <span className="italic font-light text-[var(--crimson)]">Samresh </span>
               <span className="italic font-light text-[var(--ink)]">Kumar.</span>
             </h1>
-            <p className="mt-8 md:mt-10 font-display text-xl md:text-3xl text-[var(--ink)]/85 leading-snug max-w-xl tracking-tight">
+            <p className="mt-5 md:mt-10 font-display text-xl md:text-3xl text-[var(--ink)]/85 leading-snug max-w-xl tracking-tight">
               Writer of <span className="italic text-[var(--crimson)]">9 Principles</span> - to live a life from the inside out.
             </p>
             <p className="mt-6 max-w-lg text-base md:text-lg text-[var(--ink)]/60 leading-relaxed font-light">
@@ -72,7 +72,7 @@ function HomePage() {
               now sharing the inner principles that quietly shaped it all.
             </p>
 
-            <div className="mt-10 md:mt-14 flex flex-wrap gap-4">
+            <div className="mt-6 md:mt-14 flex flex-wrap gap-4">
               <a
                 href="#author"
                 className="group inline-flex items-center gap-3 border border-[var(--ink)] text-[var(--ink)] px-7 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--ink)] hover:text-white transition-colors"
@@ -108,7 +108,7 @@ function HomePage() {
 
 
       {/* QUOTE / TRANSITION */}
-      <section className="bg-white border-y border-[var(--ink)]/10 py-20 md:py-32">
+      <section className="bg-white border-y border-[var(--ink)]/10 py-10 md:py-32">
         <div className="container-x max-w-4xl mx-auto text-center fade-up">
           <p className="font-display italic text-2xl md:text-5xl leading-[1.25] text-[var(--ink)] tracking-tight">
             "Live your life guided by your principles."
@@ -123,8 +123,8 @@ function HomePage() {
       </section>
 
       {/* ABOUT THE AUTHOR */}
-      <section id="author" className="bg-white py-20 md:py-32">
-        <div className="container-x grid md:grid-cols-12 gap-12 md:gap-20 items-start">
+      <section id="author" className="bg-white py-12 md:py-32">
+        <div className="container-x grid md:grid-cols-12 gap-8 md:gap-20 items-start">
           <div className="md:col-span-5 fade-up md:sticky md:top-32">
             <div className="relative overflow-hidden group">
               <img
@@ -156,7 +156,7 @@ function HomePage() {
               <span className="text-[var(--ink)] font-medium"> over USD 1.5 billion</span> in equity and debt capital.
             </p>
 
-            <div className="mt-12 grid grid-cols-3 gap-6 md:gap-8">
+            <div className="mt-8 md:mt-12 grid grid-cols-3 gap-4 md:gap-8">
               {STATS.map(([n, l]) => (
                 <div key={l} className="border-t border-[var(--ink)] pt-4">
                   <div className="font-display text-2xl md:text-4xl text-[var(--crimson)] leading-none tracking-tight">{n}</div>
@@ -165,7 +165,7 @@ function HomePage() {
               ))}
             </div>
 
-            <div className="mt-12 space-y-5 text-base text-[var(--ink)]/70 leading-relaxed font-light">
+            <div className="mt-8 md:mt-12 space-y-4 md:space-y-5 text-base text-[var(--ink)]/70 leading-relaxed font-light">
               <p>
                 Currently Founder and CEO of <span className="text-[var(--ink)] font-medium">Mega Energy</span>,
                 in an exclusive JV with August Energy in Vietnam for an Energy-as-a-Service business.
@@ -205,8 +205,8 @@ function HomePage() {
       </section>
 
       {/* BOOK INTRO - light section, book-forward */}
-      <section id="book" className="bg-[var(--paper)] py-20 md:py-32 border-y border-[var(--ink)]/10">
-        <div className="container-x grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+      <section id="book" className="bg-[var(--paper)] py-12 md:py-32 border-y border-[var(--ink)]/10">
+        <div className="container-x grid md:grid-cols-2 gap-8 md:gap-20 items-center">
           <div className="fade-up order-1 md:order-1 relative">
             <div className="absolute -inset-10 bg-[var(--crimson)]/8 blur-3xl rounded-full glow-pulse" />
             <img
@@ -250,9 +250,9 @@ function HomePage() {
       </section>
 
       {/* 9 PRINCIPLES - clean white grid */}
-      <section className="bg-white py-20 md:py-32">
+      <section className="bg-white py-12 md:py-32">
         <div className="container-x">
-          <div className="text-center max-w-2xl mx-auto fade-up mb-16 md:mb-24">
+          <div className="text-center max-w-2xl mx-auto fade-up mb-10 md:mb-24">
             <span className="eyebrow">The Framework</span>
             <h2 className="font-display text-4xl md:text-7xl mt-4 leading-tight text-[var(--ink)] tracking-tight">
               The Nine <span className="italic font-light text-[var(--crimson)]">Principles</span>
