@@ -52,7 +52,7 @@ function HomePage() {
               <span className="eyebrow">Business Builder · CEO · Investor</span>
             </div>
             <h1 className="font-display text-6xl md:text-8xl lg:text-[8.5rem] leading-[0.95] tracking-[-0.035em] text-[var(--ink)]">
-              Samresh
+              <span className="italic font-light text-[var(--crimson)]">Samresh</span>
               <span className="block italic font-light text-[var(--crimson)]">Kumar.</span>
             </h1>
             <p className="mt-8 md:mt-10 font-display text-xl md:text-3xl text-[var(--ink)]/85 leading-snug max-w-xl tracking-tight">
