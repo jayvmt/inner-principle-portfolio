@@ -246,14 +246,6 @@ function PreLaunchPage() {
             ))}
           </div>
 
-          <div className="mt-10 md:mt-14 text-center fade-up">
-            <a
-              href="#signup"
-              className="inline-flex items-center gap-3 bg-[var(--crimson)] text-[var(--cream)] px-6 md:px-8 py-3 md:py-4 font-condensed uppercase tracking-[0.22em] text-[11px] md:text-xs hover:bg-[var(--crimson-deep)] transition-colors"
-            >
-              Reserve Your Spot <ArrowRight size={16} />
-            </a>
-          </div>
         </div>
       </section>
 
