@@ -240,48 +240,6 @@ function HomePage() {
         </div>
       </section>
 
-      {/* 9 PRINCIPLES - clean white grid */}
-      <section className="bg-white py-20 md:py-32">
-        <div className="container-x">
-          <div className="text-center max-w-2xl mx-auto fade-up mb-16 md:mb-24">
-            <span className="eyebrow">The Framework</span>
-            <h2 className="font-display text-4xl md:text-7xl mt-4 leading-tight text-[var(--ink)] tracking-tight">
-              The Nine <span className="italic font-light text-[var(--crimson)]">Principles</span>
-            </h2>
-            <div className="w-10 h-px bg-[var(--crimson)] mx-auto mt-8" />
-          </div>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[var(--ink)]/10 border border-[var(--ink)]/10">
-            {PRINCIPLES.slice(0, 4).map(([name, tag], i) => (
-              <div
-                key={name}
-                className="group bg-white p-8 md:p-10 hover:bg-[var(--paper)] transition-colors"
-              >
-                <span className="font-display text-5xl md:text-6xl text-[var(--crimson)]/25 group-hover:text-[var(--crimson)] transition-colors leading-none">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <h3 className="mt-6 font-display text-xl md:text-2xl text-[var(--ink)] tracking-tight">{name}</h3>
-                <p className="mt-3 text-sm text-[var(--ink)]/55 font-light leading-relaxed">{tag}</p>
-              </div>
-            ))}
-            <div className="sm:col-span-2 lg:col-span-2 bg-[var(--ink)] p-8 md:p-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-white">
-              <div className="md:max-w-md">
-                <span className="font-display text-5xl md:text-6xl text-[var(--crimson)] leading-none">+5</span>
-                <h3 className="mt-6 font-display text-xl md:text-2xl tracking-tight">Five more principles await.</h3>
-                <p className="mt-3 text-sm text-white/65 font-light leading-relaxed">
-                  Enter your email to unlock the full nine.
-                </p>
-              </div>
-              <Link
-                to="/pre-launch"
-                className="shrink-0 inline-flex items-center justify-between gap-3 bg-[var(--crimson)] text-white px-6 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--crimson-deep)] transition-colors"
-              >
-                Unlock all nine <ArrowRight size={14} />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* BOOK SPLIT IMAGE */}
       <section className="bg-white">
