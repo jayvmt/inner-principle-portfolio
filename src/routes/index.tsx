@@ -241,6 +241,45 @@ function HomePage() {
       </section>
 
 
+      {/* THE NINE PRINCIPLES - teaser grid */}
+      <section className="bg-white py-20 md:py-32 border-y border-[var(--ink)]/10">
+        <div className="container-x">
+          <div className="flex items-center gap-3 mb-4 fade-up">
+            <span className="block w-10 h-px bg-[var(--crimson)]" />
+            <span className="eyebrow">The Nine Principles</span>
+          </div>
+          <h2 className="font-display text-4xl md:text-6xl leading-[1.05] text-[var(--ink)] tracking-tight fade-up">
+            What you will <span className="italic font-light text-[var(--crimson)]">discover.</span>
+          </h2>
+
+          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 fade-up">
+            {PRINCIPLES.slice(0, 4).map(([title, desc], i) => (
+              <div
+                key={title}
+                className="group border border-[var(--ink)]/10 p-6 md:p-8 hover:border-[var(--crimson)]/30 transition-colors"
+              >
+                <span className="font-display text-3xl text-[var(--crimson)] leading-none">0{i + 1}</span>
+                <h3 className="mt-4 font-condensed uppercase tracking-[0.18em] text-sm text-[var(--ink)]">{title}</h3>
+                <p className="mt-3 text-sm text-[var(--ink)]/60 font-light leading-relaxed">{desc}</p>
+              </div>
+            ))}
+            <div className="border border-[var(--ink)]/10 p-6 md:p-8 flex flex-col items-center justify-center text-center bg-[var(--paper)]">
+              <span className="font-display text-4xl text-[var(--crimson)]">+5</span>
+              <p className="mt-2 font-condensed uppercase tracking-[0.18em] text-xs text-[var(--ink)]/60">More inside</p>
+            </div>
+          </div>
+
+          <div className="mt-12 fade-up">
+            <Link
+              to="/pre-launch"
+              className="inline-flex items-center gap-3 border border-[var(--ink)] text-[var(--ink)] px-7 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--ink)] hover:text-white transition-colors"
+            >
+              Unlock all nine <ArrowRight size={16} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* BOOK SPLIT IMAGE */}
       <section className="bg-white">
         <div className="grid md:grid-cols-2">
