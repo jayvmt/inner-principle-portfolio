@@ -24,10 +24,6 @@ import bookFlat from "@/assets/book-on-chair.jpg";
 import bookStack from "@/assets/book-stack-spines.jpg";
 import booksRed from "@/assets/promo-within-you.jpg";
 import samreshAuthor from "@/assets/samresh-headshot-formal.jpg";
-import promoMastered from "@/assets/promo-mastered-outside.jpg";
-import promo20Years from "@/assets/promo-20-years.jpg";
-import promoEducation from "@/assets/promo-education.jpg";
-import promoInnerGame from "@/assets/promo-inner-game.jpg";
 
 export const Route = createFileRoute("/pre-launch")({
   head: () => ({
@@ -218,39 +214,8 @@ function PreLaunchPage() {
         </div>
       </section>
 
-      {/* PROMO POSTERS */}
-      <section className="bg-[var(--cream)] py-16 md:py-24">
-        <div className="container-x">
-          <div className="max-w-2xl mx-auto text-center fade-up">
-            <span className="eyebrow">The message</span>
-            <h2 className="font-display text-3xl md:text-5xl mt-3 md:mt-4 leading-tight">
-              A different kind of teaching.
-            </h2>
-            <div className="w-12 h-px bg-[var(--crimson)] mx-auto mt-5" />
-          </div>
 
-          <div className="mt-12 md:mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-            {[
-              { src: promoMastered, alt: "You've mastered the outside world - now master yourself" },
-              { src: promo20Years, alt: "20 years, 3 continents, 9 lessons that changed everything" },
-              { src: promoEducation, alt: "The education system taught you everything except how to live" },
-              { src: promoInnerGame, alt: "Nobody teaches you the inner game - until now" },
-            ].map((p) => (
-              <div
-                key={p.alt}
-                className="fade-up overflow-hidden rounded-2xl aspect-[4/5] bg-white shadow-[0_10px_40px_-20px_rgba(13,13,13,0.25)]"
-              >
-                <img
-                  src={p.src}
-                  alt={p.alt}
-                  loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+
 
       {/* EARLY READER BENEFITS */}
       <section className="bg-[var(--ink)] text-[var(--cream)] py-16 md:py-28">
