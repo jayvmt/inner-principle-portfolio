@@ -14,7 +14,7 @@ export function SiteFooter() {
         <div className="font-display text-2xl tracking-wide">
           {"\u200B"}
         </div>
-        <nav className="flex flex-wrap justify-center gap-x-4 gap-y-2 md:gap-8 font-condensed uppercase tracking-[0.18em] md:tracking-[0.22em] text-[11px] md:text-xs">
+        <nav className="flex flex-nowrap justify-center gap-x-3 md:gap-8 font-condensed uppercase tracking-[0.18em] md:tracking-[0.22em] text-[11px] md:text-xs">
           <Link to="/" className="hover:text-[var(--crimson)] whitespace-nowrap">Home</Link>
           <Link to="/about" className="hover:text-[var(--crimson)] whitespace-nowrap">The Journey</Link>
           <Link to="/blog" className="hover:text-[var(--crimson)] whitespace-nowrap">Blogs</Link>
