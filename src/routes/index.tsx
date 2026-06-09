@@ -59,7 +59,7 @@ function HomePage() {
               Writer of <span className="italic text-[var(--crimson)]">9 Principles</span> - to live a life from the inside out.
             </p>
             <p className="mt-6 max-w-lg text-base md:text-lg text-[var(--ink)]/60 leading-relaxed font-light">
-              Two decades building businesses across Vietnam, India, SE Asia, UK and USA -
+              25+ years of building Businesses across Vietnam, India, SE Asia, UK and USA -
               now sharing the inner principles that quietly shaped it all.
             </p>
 
