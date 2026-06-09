@@ -102,11 +102,13 @@ function HomePage() {
       <section className="bg-white border-y border-[var(--ink)]/10 py-20 md:py-32">
         <div className="container-x max-w-4xl mx-auto text-center fade-up">
           <p className="font-display italic text-2xl md:text-5xl leading-[1.25] text-[var(--ink)] tracking-tight">
-            "The external game taught me how to win.
-            <span className="block mt-2 text-[var(--crimson)]">The internal game taught me why."</span>
+            "Live your life guided by your principles."
           </p>
           <p className="mt-8 font-condensed uppercase tracking-[0.32em] text-xs text-[var(--ink)]/50">
-            - Samresh Kumar
+            - Aravinda de Silva
+          </p>
+          <p className="mt-2 font-condensed uppercase tracking-[0.32em] text-xs text-[var(--crimson)]">
+            World Cup-Winning Cricketer and Business Leader
           </p>
         </div>
       </section>
