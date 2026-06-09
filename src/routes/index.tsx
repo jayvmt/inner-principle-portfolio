@@ -59,7 +59,7 @@ function HomePage() {
           <div className="md:col-span-6 order-2 md:order-1">
             <div className="flex items-center gap-3 mb-8">
               <span className="block w-10 h-px bg-[var(--crimson)]" />
-              <span className="eyebrow">Business Builder · CEO · Investor</span>
+              <span className="eyebrow">Business Builder · CEO · Investor · Speaker </span>
             </div>
             <h1 className="font-display text-6xl md:text-8xl lg:text-[8.5rem] leading-[0.95] tracking-[-0.035em] text-[var(--ink)]">
               <span className="italic font-light text-[var(--crimson)]">Samresh</span>
