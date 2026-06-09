@@ -21,7 +21,6 @@ import bookHeld from "@/assets/book-held-one-hand.jpg";
 import bookStanding from "@/assets/promo-built-for-more.jpg";
 import bookFlat from "@/assets/book-on-chair.jpg";
 import bookStack from "@/assets/book-stack-spines.jpg";
-import booksRed from "@/assets/promo-within-you.jpg";
 import samreshAuthor from "@/assets/samresh-headshot-formal.jpg";
 
 export const Route = createFileRoute("/pre-launch")({
