@@ -168,7 +168,7 @@
     100% { transform: scale(1) translate(0, 0); }
   }
   .ken-burns {
-    animation: ken-burns 16s ease-in-out infinite;
+    animation: ken-burns 8s ease-in-out infinite;
     transform-origin: center;
     will-change: transform;
   }
