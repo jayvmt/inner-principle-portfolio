@@ -294,6 +294,21 @@ function HomePage() {
         </div>
       </section>
 
+      {/* UNLOCK TRANSITION OVERLAY */}
+      {unlocking && (
+        <div className="fixed inset-0 z-[100] pointer-events-none unlock-overlay">
+          <div className="absolute inset-0 unlock-fog" />
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="relative flex flex-col items-center gap-6">
+              <div className="unlock-ring" />
+              <p className="font-condensed uppercase tracking-[0.4em] text-xs text-[var(--ink)]/70 unlock-text">
+                Unlocking
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
     </>
+
   );
 }
