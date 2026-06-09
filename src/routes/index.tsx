@@ -1,5 +1,6 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { ArrowRight, ArrowDown, Linkedin } from "lucide-react";
+import { useState } from "react";
 import { useReveal } from "@/hooks/use-reveal";
 import bookHero from "@/assets/book-cover-9-principles.png";
 
@@ -40,6 +41,15 @@ const STATS = [
 
 function HomePage() {
   useReveal();
+  const navigate = useNavigate();
+  const [unlocking, setUnlocking] = useState(false);
+
+  const handleUnlock = () => {
+    if (unlocking) return;
+    setUnlocking(true);
+    setTimeout(() => navigate({ to: "/pre-launch" }), 1600);
+  };
+
 
   return (
     <>
@@ -272,17 +282,33 @@ function HomePage() {
                   Enter your email to unlock the full nine.
                 </p>
               </div>
-              <Link
-                to="/pre-launch"
+              <button
+                type="button"
+                onClick={handleUnlock}
                 className="shrink-0 inline-flex items-center justify-between gap-3 bg-[var(--crimson)] text-white px-6 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--crimson-deep)] transition-colors"
               >
                 Unlock all nine <ArrowRight size={14} />
-              </Link>
+              </button>
             </div>
           </div>
         </div>
       </section>
 
+      {/* UNLOCK TRANSITION OVERLAY */}
+      {unlocking && (
+        <div className="fixed inset-0 z-[100] pointer-events-none unlock-overlay">
+          <div className="absolute inset-0 unlock-fog" />
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="relative flex flex-col items-center gap-6">
+              <div className="unlock-ring" />
+              <p className="font-condensed uppercase tracking-[0.4em] text-xs text-[var(--ink)]/70 unlock-text">
+                Unlocking
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
     </>
+
   );
 }
