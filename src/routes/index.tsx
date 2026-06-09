@@ -104,7 +104,7 @@ function HomePage() {
           <p className="font-display italic text-2xl md:text-5xl leading-[1.25] text-[var(--ink)] tracking-tight">
             "Live your life guided by your principles."
           </p>
-          <p className="mt-8 font-condensed uppercase tracking-[0.32em] text-xs text-[var(--ink)]/50">
+          <p className="mt-8 font-condensed uppercase tracking-[0.32em] text-base">
             - Aravinda de Silva
           </p>
           <p className="mt-2 font-condensed uppercase tracking-[0.32em] text-xs text-[var(--crimson)]">
