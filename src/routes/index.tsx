@@ -20,17 +20,6 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
-const PRINCIPLES = [
-  ["Focus on the Now", "Own the moment, win the day."],
-  ["Control the Controllables", "Let go, find peace."],
-  ["Follow the Process", "Focus on the journey, not the outcome."],
-  ["Manage Your Emotions", "Feel deeply, respond wisely."],
-  ["Be Grateful Always", "Ground yourself in appreciation."],
-  ["Protect and Grow Self-Love", "Your most important relationship."],
-  ["Bulletproof Self-Confidence", "Through competence."],
-  ["Build Quality Relationships", "Be authentic, be present."],
-  ["Master the Story You Tell Yourself", "You become the story you tell."],
-];
 
 const STATS = [
   ["300+", "Transactions structured"],
