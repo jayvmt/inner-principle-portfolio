@@ -263,18 +263,13 @@ function HomePage() {
                 <p className="mt-4 text-sm text-[var(--ink)]/60 font-light leading-relaxed">{desc}</p>
               </div>
             ))}
-            <div className="border border-[var(--ink)]/10 p-6 md:p-8 flex flex-col items-center justify-center text-center bg-[var(--paper)] hover:border-[var(--crimson)]/30 transition-colors">
-              <span className="font-display text-3xl text-[var(--crimson)] leading-none tracking-tight">+5</span>
-              <p className="mt-4 font-condensed uppercase tracking-[0.18em] text-xs text-[var(--ink)]/60">More inside</p>
-            </div>
-          </div>
-
-          <div className="mt-12 fade-up">
             <Link
               to="/pre-launch"
-              className="inline-flex items-center gap-3 border border-[var(--ink)] text-[var(--ink)] px-7 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--ink)] hover:text-white transition-colors"
+              className="group border border-[var(--ink)]/10 p-6 md:p-8 flex flex-col items-center justify-center text-center bg-[var(--paper)] hover:border-[var(--crimson)]/30 hover:bg-[var(--ink)] transition-all duration-500"
             >
-              Unlock all nine <ArrowRight size={16} />
+              <span className="font-display text-3xl text-[var(--crimson)] group-hover:text-white leading-none tracking-tight transition-colors duration-500">+5</span>
+              <p className="mt-4 font-condensed uppercase tracking-[0.18em] text-xs text-[var(--ink)]/60 group-hover:text-white/70 transition-colors duration-500">Unlock all nine</p>
+              <ArrowRight size={16} className="mt-3 text-[var(--crimson)] group-hover:text-white transition-colors duration-500" />
             </Link>
           </div>
         </div>
