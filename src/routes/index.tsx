@@ -1,7 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { ArrowDown, Linkedin } from "lucide-react";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight, ArrowDown, Linkedin } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
-
+import bookHero from "@/assets/book-cover-9-principles.png";
 import bookSplit from "@/assets/bdfc045d-e053-4319-b4b9-38b7f1cccd09.jpg";
 import samreshAuthor from "@/assets/samresh-headshot-formal.jpg";
 import samreshEditorial from "@/assets/samresh-bw-executive.jpg";
@@ -20,6 +20,17 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
+const PRINCIPLES = [
+  ["Focus on the Now", "Own the moment, win the day."],
+  ["Control the Controllables", "Let go, find peace."],
+  ["Follow the Process", "Focus on the journey, not the outcome."],
+  ["Manage Your Emotions", "Feel deeply, respond wisely."],
+  ["Be Grateful Always", "Ground yourself in appreciation."],
+  ["Protect and Grow Self-Love", "Your most important relationship."],
+  ["Bulletproof Self-Confidence", "Through competence."],
+  ["Build Quality Relationships", "Be authentic, be present."],
+  ["Master the Story You Tell Yourself", "You become the story you tell."],
+];
 
 const STATS = [
   ["300+", "Transactions structured"],
@@ -184,6 +195,50 @@ function HomePage() {
         </div>
       </section>
 
+      {/* BOOK INTRO - light section, book-forward */}
+      <section id="book" className="bg-[var(--paper)] py-20 md:py-32 border-y border-[var(--ink)]/10">
+        <div className="container-x grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+          <div className="fade-up order-1 md:order-1 relative">
+            <div className="absolute -inset-10 bg-[var(--crimson)]/8 blur-3xl rounded-full glow-pulse" />
+            <img
+              src={bookHero}
+              alt="9 Principles book cover"
+              className="relative w-full max-w-[300px] md:max-w-sm mx-auto drop-shadow-2xl book-float"
+            />
+          </div>
+          <div className="fade-up order-2 md:order-2">
+            <div className="flex items-center gap-3 mb-6">
+              <span className="block w-10 h-px bg-[var(--crimson)]" />
+              <span className="eyebrow">Now - His First Book</span>
+            </div>
+            <h2 className="font-display text-4xl md:text-6xl leading-[1.05] text-[var(--ink)] tracking-tight">
+              9 Principles.
+              <span className="block italic font-light text-[var(--crimson)] mt-2">to live a life from the inside out.</span>
+            </h2>
+            <div className="mt-8 space-y-5 text-base md:text-lg text-[var(--ink)]/70 leading-relaxed font-light">
+              <p>
+                25+ Years of building Businesses across India, Vietnam and Sri Lanka, by every external
+                measure Samresh was succeeding. Inside, something was missing.
+              </p>
+              <p>
+                The education from IIT and IIM Calcutta - and years at world-class firms - had prepared him
+                brilliantly for the external game. It taught him almost nothing about the internal one.
+              </p>
+              <p className="font-display italic text-xl text-[var(--ink)]">
+                Nine timeless inner principles - lived, tested, and quietly transformative.
+              </p>
+            </div>
+            <div className="mt-10">
+              <Link
+                to="/pre-launch"
+                className="inline-flex items-center gap-3 bg-[var(--crimson)] text-white px-7 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--crimson-deep)] transition-colors"
+              >
+                Join the early reader list <ArrowRight size={16} />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
 
       {/* BOOK SPLIT IMAGE */}
@@ -224,6 +279,26 @@ function HomePage() {
         </div>
       </section>
 
+      {/* CTA BANNER - bold red close */}
+      <section className="bg-white py-20 md:py-32">
+        <div className="container-x">
+          <div className="bg-[var(--crimson)] text-white py-20 md:py-28 px-8 md:px-16 text-center fade-up">
+            <span className="eyebrow text-white/80">Coming Soon</span>
+            <h2 className="font-display text-4xl md:text-7xl leading-[1.05] max-w-3xl mx-auto mt-6 tracking-tight">
+              Ready to live <span className="italic font-light">from the inside out?</span>
+            </h2>
+            <p className="mt-6 font-light text-white/85 max-w-xl mx-auto text-base md:text-lg">
+              9 Principles by Samresh Kumar. Be the first to read it.
+            </p>
+            <Link
+              to="/pre-launch"
+              className="mt-12 inline-flex items-center gap-3 bg-white text-[var(--ink)] px-8 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--ink)] hover:text-white transition-colors"
+            >
+              Get your copy <ArrowRight size={16} />
+            </Link>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
