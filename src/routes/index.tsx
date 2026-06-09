@@ -283,64 +283,6 @@ function HomePage() {
         </div>
       </section>
 
-      {/* BOOK SPLIT IMAGE */}
-      <section className="bg-white">
-        <div className="grid md:grid-cols-2">
-          <div className="relative aspect-[4/5] md:aspect-auto md:min-h-[600px] overflow-hidden">
-            <img src={bookSplit} alt="Holding 9 Principles" className="w-full h-full object-cover" />
-          </div>
-          <div className="bg-[var(--ink)] text-white p-12 md:p-20 lg:p-24 flex flex-col justify-center fade-up">
-            <div className="flex items-center gap-3 mb-6">
-              <span className="block w-10 h-px bg-[var(--crimson)]" />
-              <span className="eyebrow">For The Reader</span>
-            </div>
-            <h2 className="font-display text-3xl md:text-5xl leading-[1.1] tracking-tight">
-              Is this book <span className="italic font-light text-[var(--crimson)]">for you?</span>
-            </h2>
-            <p className="mt-6 text-base md:text-lg text-white/70 leading-relaxed font-light max-w-md">
-              For anyone performing well on the outside but knowing something is missing on the inside.
-              Students, professionals, entrepreneurs, athletes, and parents - anyone navigating a complex
-              world while trying to stay grounded.
-            </p>
-            <div className="mt-10 space-y-4">
-              {[
-                ["01", "Clarity", "Understand yourself more honestly."],
-                ["02", "Discipline", "Build from the inside, not just the outside."],
-                ["03", "Transformation", "Nine principles. One life. Changed."],
-              ].map(([n, label, body]) => (
-                <div key={label} className="flex gap-5 pt-4 border-t border-white/15">
-                  <span className="font-display text-2xl text-[var(--crimson)]">{n}</span>
-                  <div>
-                    <div className="font-condensed uppercase tracking-[0.28em] text-xs text-white">{label}</div>
-                    <p className="mt-1 text-sm text-white/60 font-light">{body}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA BANNER - bold red close */}
-      <section className="bg-white py-20 md:py-32">
-        <div className="container-x">
-          <div className="bg-[var(--crimson)] text-white py-20 md:py-28 px-8 md:px-16 text-center fade-up">
-            <span className="eyebrow text-white/80">Coming Soon</span>
-            <h2 className="font-display text-4xl md:text-7xl leading-[1.05] max-w-3xl mx-auto mt-6 tracking-tight">
-              Ready to live <span className="italic font-light">from the inside out?</span>
-            </h2>
-            <p className="mt-6 font-light text-white/85 max-w-xl mx-auto text-base md:text-lg">
-              9 Principles by Samresh Kumar. Be the first to read it.
-            </p>
-            <Link
-              to="/pre-launch"
-              className="mt-12 inline-flex items-center gap-3 bg-white text-[var(--ink)] px-8 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--ink)] hover:text-white transition-colors"
-            >
-              Get your copy <ArrowRight size={16} />
-            </Link>
-          </div>
-        </div>
-      </section>
     </>
   );
 }
