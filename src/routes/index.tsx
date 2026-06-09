@@ -59,7 +59,7 @@ function HomePage() {
               Writer of <span className="italic text-[var(--crimson)]">9 Principles</span> - to live a life from the inside out.
             </p>
             <p className="mt-6 max-w-lg text-base md:text-lg text-[var(--ink)]/60 leading-relaxed font-light">
-              Two decades building businesses across Vietnam, India, SE Asia, UK and USA -
+              25+ years of building Businesses across Vietnam, India, SE Asia, UK and USA -
               now sharing the inner principles that quietly shaped it all.
             </p>
 
@@ -104,7 +104,7 @@ function HomePage() {
           <p className="font-display italic text-2xl md:text-5xl leading-[1.25] text-[var(--ink)] tracking-tight">
             "Live your life guided by your principles."
           </p>
-          <p className="mt-8 font-condensed uppercase tracking-[0.32em] text-xs text-[var(--ink)]/50">
+          <p className="mt-8 font-condensed uppercase tracking-[0.32em] text-base">
             - Aravinda de Silva
           </p>
           <p className="mt-2 font-condensed uppercase tracking-[0.32em] text-xs text-[var(--crimson)]">
@@ -240,37 +240,45 @@ function HomePage() {
         </div>
       </section>
 
-
-      {/* THE NINE PRINCIPLES - teaser grid */}
-      <section className="bg-white py-20 md:py-32 border-y border-[var(--ink)]/10">
+      {/* 9 PRINCIPLES - clean white grid */}
+      <section className="bg-white py-20 md:py-32">
         <div className="container-x">
-          <div className="flex items-center gap-3 mb-4 fade-up">
-            <span className="block w-10 h-px bg-[var(--crimson)]" />
-            <span className="eyebrow">The Nine Principles</span>
+          <div className="text-center max-w-2xl mx-auto fade-up mb-16 md:mb-24">
+            <span className="eyebrow">The Framework</span>
+            <h2 className="font-display text-4xl md:text-7xl mt-4 leading-tight text-[var(--ink)] tracking-tight">
+              The Nine <span className="italic font-light text-[var(--crimson)]">Principles</span>
+            </h2>
+            <div className="w-10 h-px bg-[var(--crimson)] mx-auto mt-8" />
           </div>
-          <h2 className="font-display text-4xl md:text-6xl leading-[1.05] text-[var(--ink)] tracking-tight fade-up">
-            What you will <span className="italic font-light text-[var(--crimson)]">discover.</span>
-          </h2>
 
-          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 fade-up">
-            {PRINCIPLES.slice(0, 4).map(([title, desc], i) => (
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[var(--ink)]/10 border border-[var(--ink)]/10">
+            {PRINCIPLES.slice(0, 4).map(([name, tag], i) => (
               <div
-                key={title}
-                className="group border border-[var(--ink)]/10 p-6 md:p-8 hover:border-[var(--crimson)]/30 transition-colors"
+                key={name}
+                className="group bg-white p-8 md:p-10 hover:bg-[var(--paper)] transition-colors"
               >
-                <span className="font-display text-3xl text-[var(--crimson)] leading-none tracking-tight">0{i + 1}</span>
-                <h3 className="mt-6 font-condensed uppercase tracking-[0.18em] text-sm text-[var(--ink)]">{title}</h3>
-                <p className="mt-4 text-sm text-[var(--ink)]/60 font-light leading-relaxed">{desc}</p>
+                <span className="font-display text-5xl md:text-6xl text-[var(--crimson)]/25 group-hover:text-[var(--crimson)] transition-colors leading-none">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <h3 className="mt-6 font-display text-xl md:text-2xl text-[var(--ink)] tracking-tight">{name}</h3>
+                <p className="mt-3 text-sm text-[var(--ink)]/55 font-light leading-relaxed">{tag}</p>
               </div>
             ))}
-            <Link
-              to="/pre-launch"
-              className="group border border-[var(--ink)]/10 p-6 md:p-8 flex flex-col items-center justify-center text-center bg-[var(--paper)] hover:border-[var(--crimson)]/30 hover:bg-[var(--ink)] transition-all duration-500"
-            >
-              <span className="font-display text-3xl text-[var(--crimson)] group-hover:text-white leading-none tracking-tight transition-colors duration-500">+5</span>
-              <p className="mt-4 font-condensed uppercase tracking-[0.18em] text-xs text-[var(--ink)]/60 group-hover:text-white/70 transition-colors duration-500">Unlock all nine</p>
-              <ArrowRight size={16} className="mt-3 text-[var(--crimson)] group-hover:text-white transition-colors duration-500" />
-            </Link>
+            <div className="sm:col-span-2 lg:col-span-2 bg-[var(--ink)] p-8 md:p-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-white">
+              <div className="md:max-w-md">
+                <span className="font-display text-5xl md:text-6xl text-[var(--crimson)] leading-none">+5</span>
+                <h3 className="mt-6 font-display text-xl md:text-2xl tracking-tight">Five more principles await.</h3>
+                <p className="mt-3 text-sm text-white/65 font-light leading-relaxed">
+                  Enter your email to unlock the full nine.
+                </p>
+              </div>
+              <Link
+                to="/pre-launch"
+                className="shrink-0 inline-flex items-center justify-between gap-3 bg-[var(--crimson)] text-white px-6 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--crimson-deep)] transition-colors"
+              >
+                Unlock all nine <ArrowRight size={14} />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
