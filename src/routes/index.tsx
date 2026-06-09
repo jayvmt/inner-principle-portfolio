@@ -221,7 +221,7 @@ function HomePage() {
             </h2>
             <div className="mt-8 space-y-5 text-base md:text-lg text-[var(--ink)]/70 leading-relaxed font-light">
               <p>
-                For over two decades building businesses across India, Vietnam and Sri Lanka, by every external
+                25+ Years of building Businesses across India, Vietnam and Sri Lanka, by every external
                 measure Samresh was succeeding. Inside, something was missing.
               </p>
               <p>
