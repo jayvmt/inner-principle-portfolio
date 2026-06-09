@@ -11,7 +11,7 @@ import {
   Linkedin,
   Facebook,
   Instagram,
-  Quote,
+  
 } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
 import { LeadCaptureForm } from "@/components/LeadCaptureForm";
@@ -77,11 +77,6 @@ const READER_BENEFITS = [
   { icon: Users, title: "Early Reader Community", body: "Join a growing community focused on meaningful personal growth." },
 ];
 
-const TESTIMONIALS = [
-  { quote: "Add a short, honest reaction from an early reader here once available.", name: "Early Reader", role: "Founder" },
-  { quote: "A second placeholder quote that captures the calm, grounded tone of the book.", name: "Early Reader", role: "Coach" },
-  { quote: "A third placeholder testimonial that speaks to lasting personal change.", name: "Early Reader", role: "Writer" },
-];
 
 function PreLaunchPage() {
   useReveal();
@@ -288,37 +283,6 @@ function PreLaunchPage() {
                 </a>
               ))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* TESTIMONIALS */}
-      <section className="bg-[var(--cream)] py-16 md:py-28">
-        <div className="container-x">
-          <div className="max-w-2xl mx-auto text-center fade-up">
-            <span className="eyebrow">Early voices</span>
-            <h2 className="font-display text-3xl md:text-5xl mt-3 md:mt-4 leading-tight">
-              What early readers are saying
-            </h2>
-            <div className="w-12 h-px bg-[var(--crimson)] mx-auto mt-5" />
-          </div>
-
-          <div className="mt-12 md:mt-16 grid md:grid-cols-3 gap-5 md:gap-6">
-            {TESTIMONIALS.map((t, i) => (
-              <figure
-                key={i}
-                className="fade-up bg-white rounded-2xl p-6 md:p-8 border border-[var(--ink)]/8 shadow-[0_10px_40px_-20px_rgba(13,13,13,0.15)]"
-              >
-                <Quote size={28} className="text-[var(--crimson)]/60" />
-                <blockquote className="mt-4 font-display italic text-lg md:text-xl text-[var(--ink)] leading-snug">
-                  "{t.quote}"
-                </blockquote>
-                <figcaption className="mt-5 pt-5 border-t border-[var(--ink)]/10">
-                  <div className="font-condensed uppercase tracking-[0.22em] text-xs text-[var(--ink)]">{t.name}</div>
-                  <div className="text-xs text-[var(--ink)]/55 mt-1">{t.role}</div>
-                </figcaption>
-              </figure>
-            ))}
           </div>
         </div>
       </section>
