@@ -87,7 +87,7 @@ function PreLaunchPage() {
   return (
     <div className="bg-white text-[var(--ink)]">
       {/* HERO */}
-      <section className="relative overflow-hidden pt-10 md:pt-16 pb-16 md:pb-28">
+      <section className="relative overflow-hidden pt-10 md:pt-16 pb-8 md:pb-12">
 
         {/* Subtle luxury accents */}
         <div
@@ -141,7 +141,7 @@ function PreLaunchPage() {
       </section>
 
       {/* WHY THIS BOOK */}
-      <section className="bg-[var(--cream)] py-16 md:py-28">
+      <section className="bg-[var(--cream)] pt-8 md:pt-12 pb-16 md:pb-20">
         <div className="container-x">
           <div className="max-w-2xl mx-auto text-center fade-up">
             <span className="eyebrow">Why this book</span>
@@ -169,7 +169,7 @@ function PreLaunchPage() {
       </section>
 
       {/* BOOK PREVIEW SHOWCASE */}
-      <section className="bg-white py-16 md:py-28">
+      <section className="bg-white pt-8 md:pt-12 pb-16 md:pb-20">
         <div className="container-x">
           <div className="max-w-2xl fade-up">
             <span className="eyebrow">The book</span>
