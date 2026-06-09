@@ -217,7 +217,7 @@ function HomePage() {
             </div>
             <h2 className="font-display text-4xl md:text-6xl leading-[1.05] text-[var(--ink)] tracking-tight">
               9 Principles.
-              <span className="block italic font-light text-[var(--crimson)] mt-2">A guide to living from the inside out.</span>
+              <span className="block italic font-light text-[var(--crimson)] mt-2">to live a life from the inside out.</span>
             </h2>
             <div className="mt-8 space-y-5 text-base md:text-lg text-[var(--ink)]/70 leading-relaxed font-light">
               <p>
