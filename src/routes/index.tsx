@@ -57,8 +57,7 @@ function HomePage() {
       <section className="relative bg-white text-[var(--ink)] pt-36 md:pt-44 pb-20 md:pb-32 overflow-hidden">
         <div className="container-x grid md:grid-cols-12 gap-12 md:gap-14 items-center relative">
           <div className="md:col-span-6 order-2 md:order-1">
-            <div className="flex items-center gap-3 mb-8">
-              <span className="block w-10 h-px bg-[var(--crimson)]" />
+            <div className="mb-8">
               <span className="eyebrow">Business Builder · CEO · Investor · Speaker </span>
             </div>
             <h1 className="font-display text-6xl md:text-8xl lg:text-[8.5rem] leading-[0.95] tracking-[-0.035em] text-[var(--ink)]">
