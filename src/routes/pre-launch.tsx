@@ -21,7 +21,6 @@ import bookHeld from "@/assets/book-held-one-hand.jpg";
 import bookStanding from "@/assets/promo-built-for-more.jpg";
 import bookFlat from "@/assets/book-on-chair.jpg";
 import bookStack from "@/assets/book-stack-spines.jpg";
-import booksRed from "@/assets/promo-within-you.jpg";
 import samreshAuthor from "@/assets/samresh-headshot-formal.jpg";
 
 export const Route = createFileRoute("/pre-launch")({
@@ -291,38 +290,6 @@ function PreLaunchPage() {
         </div>
       </section>
 
-      {/* FINAL CTA */}
-      <section className="relative overflow-hidden bg-[var(--ink)] text-[var(--cream)] py-16 md:py-28">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 opacity-[0.1]"
-          style={{ backgroundImage: "radial-gradient(circle at 80% 20%, var(--crimson) 0%, transparent 50%)" }}
-        />
-        <div className="container-x relative grid md:grid-cols-2 gap-10 md:gap-14 items-center">
-          <div className="fade-up">
-            <span className="eyebrow text-[var(--crimson)]">Final call</span>
-            <h2 className="font-display text-3xl md:text-5xl mt-3 md:mt-4 leading-tight">
-              Be Among the First to Experience <span className="italic">9 Principles</span>
-            </h2>
-            <p className="mt-5 md:mt-6 text-base md:text-lg text-[var(--cream)]/75 leading-relaxed max-w-lg">
-              Join the reader community and receive exclusive updates before launch.
-            </p>
-            <div className="mt-6 flex items-center gap-3">
-              <img src={booksRed} alt="" aria-hidden className="h-14 w-14 object-cover rounded-full border-2 border-[var(--crimson)]/40" />
-              <p className="font-condensed uppercase tracking-[0.22em] text-xs text-[var(--cream)]/70">
-                Limited launch announcements · No spam, ever
-              </p>
-            </div>
-          </div>
-          <div className="fade-up rounded-2xl border border-white/15 bg-white/[0.04] p-6 md:p-8 backdrop-blur">
-            <LeadCaptureForm
-              ctaLabel="Notify Me When It Launches"
-              variant="dark"
-              trustMessage="No spam. Exclusive updates only."
-            />
-          </div>
-        </div>
-      </section>
 
     </div>
   );
