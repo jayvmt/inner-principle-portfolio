@@ -15,10 +15,10 @@ export function SiteFooter() {
           {"\u200B"}
         </div>
         <nav className="flex justify-center gap-6 md:gap-8 font-condensed uppercase tracking-[0.22em] text-xs">
-          <Link to="/" className="hover:text-[var(--crimson)]">Home</Link>
-          <Link to="/about" className="hover:text-[var(--crimson)]">The Journey</Link>
-          <Link to="/blog" className="hover:text-[var(--crimson)]">Blogs</Link>
-          <Link to="/contact" className="hover:text-[var(--crimson)]">Contact</Link>
+          <Link to="/" className="hover:text-[var(--crimson)] mx-[5px]">Home</Link>
+          <Link to="/about" className="hover:text-[var(--crimson)] mx-[5px]">The Journey</Link>
+          <Link to="/blog" className="hover:text-[var(--crimson)] mx-[5px]">Blogs</Link>
+          <Link to="/contact" className="hover:text-[var(--crimson)] mx-[5px]">Contact</Link>
         </nav>
         <div className="flex md:justify-end gap-5">
           {socials.map((s) => (
