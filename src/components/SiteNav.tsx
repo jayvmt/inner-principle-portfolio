@@ -38,6 +38,12 @@ export function SiteNav() {
                 {l.label}
               </Link>
             ))}
+            <Link
+              to="/pre-launch"
+              className="font-condensed uppercase tracking-[0.28em] text-xs bg-[var(--crimson)] text-white px-5 py-2.5 hover:bg-[var(--crimson-deep)] transition-colors"
+            >
+              Order Now
+            </Link>
           </nav>
           <button
             aria-label="Menu"
