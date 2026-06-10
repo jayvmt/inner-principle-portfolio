@@ -130,7 +130,7 @@ function HomePage() {
               <img
                 src={samreshEditorial}
                 alt="Samresh Kumar portrait"
-                className="w-full aspect-[4/5] object-cover ken-burns transition-transform duration-700 group-hover:scale-[1.05]"
+                className="w-full aspect-[4/5] object-cover ken-burns transition-transform duration-700 group-hover:scale-[1.10]"
               />
               <div className="absolute bottom-0 left-0 right-0 h-1 bg-[var(--crimson)]" />
             </div>
