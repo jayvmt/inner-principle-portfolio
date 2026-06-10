@@ -67,6 +67,13 @@ export function SiteNav() {
               {l.label}
             </Link>
           ))}
+          <Link
+            to="/pre-launch"
+            onClick={() => setOpen(false)}
+            className="font-condensed uppercase tracking-[0.28em] text-sm bg-[var(--crimson)] text-white px-8 py-3.5 hover:bg-[var(--crimson-deep)] transition-colors"
+          >
+            Order Now
+          </Link>
         </div>
       )}
     </>
