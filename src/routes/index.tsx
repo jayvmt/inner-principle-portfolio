@@ -94,7 +94,7 @@ function HomePage() {
               <img
                 src={samreshAuthor}
                 alt="Samresh Kumar - writer, entrepreneur and investor"
-                className="w-full h-full object-cover object-top ken-burns transition-transform duration-700 group-hover:scale-[1.04]"
+                className="w-full h-full object-cover object-top ken-burns transition-transform duration-700 group-hover:scale-[1.10]"
               />
               {/* Soft ink gradient at bottom for depth */}
               <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[var(--ink)]/55 via-[var(--ink)]/10 to-transparent" />
@@ -130,7 +130,7 @@ function HomePage() {
               <img
                 src={samreshEditorial}
                 alt="Samresh Kumar portrait"
-                className="w-full aspect-[4/5] object-cover ken-burns transition-transform duration-700 group-hover:scale-[1.05]"
+                className="w-full aspect-[4/5] object-cover ken-burns transition-transform duration-700 group-hover:scale-[1.10]"
               />
               <div className="absolute bottom-0 left-0 right-0 h-1 bg-[var(--crimson)]" />
             </div>
