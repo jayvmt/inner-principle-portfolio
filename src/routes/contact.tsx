@@ -138,7 +138,7 @@ function ContactPage() {
       <section className="bg-[var(--charcoal)] text-[var(--cream)] py-12 md:py-20 text-center">
         <div className="container-x">
           <MapPin size={28} className="mx-auto text-[var(--crimson)]" strokeWidth={1.4} />
-          <p className="mt-5 md:mt-6 font-display text-xl md:text-4xl">Operating across India · Vietnam · Shri Lanka</p>
+          <p className="mt-5 md:mt-6 font-display text-xl md:text-4xl">Operating across India · Vietnam · Sri Lanka</p>
         </div>
       </section>
 
