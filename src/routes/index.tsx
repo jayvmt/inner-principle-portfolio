@@ -73,12 +73,6 @@ function HomePage() {
             </p>
 
             <div className="mt-6 md:mt-14 flex flex-wrap gap-4">
-              <Link
-                to="/pre-launch"
-                className="group inline-flex items-center gap-3 bg-[var(--crimson)] text-white px-7 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--crimson-deep)] transition-colors"
-              >
-                Order Now <ArrowRight size={16} />
-              </Link>
               <a
                 href="#author"
                 className="group inline-flex items-center gap-3 border border-[var(--ink)] text-[var(--ink)] px-7 py-4 font-condensed uppercase tracking-[0.28em] text-xs hover:bg-[var(--ink)] hover:text-white transition-colors"

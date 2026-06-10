@@ -174,7 +174,7 @@ function AboutPage() {
               <c.icon size={24} className="mx-auto text-[var(--crimson)] md:hidden" strokeWidth={1.4} />
               <c.icon size={28} className="mx-auto text-[var(--crimson)] hidden md:block" strokeWidth={1.4} />
               <div className="mt-3 md:mt-4 font-display text-lg md:text-2xl">{c.label}</div>
-              <div className="mt-1 font-condensed uppercase tracking-[0.2em] text-[9px] md:text-[10px] text-[var(--cream)]/60 whitespace-nowrap">
+              <div className="mt-1 font-condensed uppercase tracking-[0.2em] text-[9px] md:text-[10px] text-[var(--cream)]/60">
                 {c.sub}
               </div>
             </div>
