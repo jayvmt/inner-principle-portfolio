@@ -167,7 +167,7 @@ function AboutPage() {
           {[
             { icon: GraduationCap, label: "IIT Delhi", sub: "Engineering" },
             { icon: GraduationCap, label: "IIM Kolkata", sub: "MBA" },
-            { icon: Globe, label: "3 Countries", sub: "India · Vietnam · Sri Lanka" },
+            { icon: Globe, label: "5 Countries", sub: "India · Vietnam · Sri Lanka · US · UK" },
             { icon: BookOpen, label: "1 Book", sub: "9 Principles" },
           ].map((c) => (
             <div key={c.label} className="bg-[var(--ink)] p-5 md:p-8 text-center">
