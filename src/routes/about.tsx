@@ -8,7 +8,7 @@ import galleryTeam from "@/assets/gallery-team-meeting.jpg";
 
 import galleryBw from "@/assets/gallery-bw-portrait.jpg";
 import gallerySolarAwards from "@/assets/gallery-solar-awards.jpeg";
-import galleryBlueSuit2 from "@/assets/gallery-blue-suit-portrait-2.jpeg";
+import galleryBlueSuit2 from "@/assets/iit-delhi-alumni.jpg.asset.json";
 import galleryInterviewHtv from "@/assets/gallery-interview-htv.jpg";
 import gallerySolarWeek2023 from "@/assets/gallery-solar-week-2023.jpg";
 import galleryGavaskar from "@/assets/gallery-gavaskar.jpg";
@@ -196,7 +196,7 @@ function AboutPage() {
               { type: "image", src: galleryTeam, alt: "Samresh Kumar with his team" },
               { type: "image", src: galleryMountain, alt: "Samresh Kumar at mountain cafe in Vietnam" },
               { type: "image", src: gallerySolarAwards, alt: "Samresh Kumar at Solar Assets Asia awards" },
-              { type: "image", src: galleryBlueSuit2, alt: "Samresh Kumar formal portrait in blue suit" },
+              { type: "image", src: galleryBlueSuit2.url, alt: "Samresh Kumar with IIT Delhi alumni" },
               { type: "image", src: galleryInterviewHtv, alt: "Samresh Kumar HTV interview" },
               { type: "image", src: gallerySolarWeek2023, alt: "Samresh Kumar at Solar Week Vietnam 2023 Leadership Awards" },
               { type: "image", src: galleryGavaskar, alt: "Samresh Kumar with Sunil Gavaskar" },
