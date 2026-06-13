@@ -21,6 +21,9 @@ import galleryWasimAkram from "@/assets/gallery-wasim-akram.jpg";
 import galleryFriendsMalaysia from "@/assets/gallery-friends-malaysia.jpg";
 import galleryVinaCapitalKeynote from "@/assets/gallery-vinacapital-keynote.jpg";
 import galleryVietnamPanel from "@/assets/gallery-vietnam-panel.jpg";
+import galleryIitDining from "@/assets/iit-dining-hall.jpg.asset.json";
+import galleryIitClass2000 from "@/assets/iit-class-2000.jpg.asset.json";
+import galleryIitAlumniGroup from "@/assets/iit-alumni-group.jpg.asset.json";
 import bookSplit from "@/assets/bdfc045d-e053-4319-b4b9-38b7f1cccd09.jpg";
 import storyPortrait from "@/assets/samresh-story-portrait.jpg";
 
@@ -209,6 +212,9 @@ function AboutPage() {
               { type: "image", src: galleryFriendsMalaysia, alt: "Samresh Kumar with friends in Malaysia" },
               { type: "image", src: galleryVinaCapitalKeynote, alt: "Samresh Kumar keynote on Renewable Energy in Vietnam at VinaCapital" },
               { type: "image", src: galleryVietnamPanel, alt: "Samresh Kumar on Vietnam solar energy panel" },
+              { type: "image", src: galleryIitClass2000.url, alt: "Samresh Kumar at IIT Delhi Class of 2000 reunion" },
+              { type: "image", src: galleryIitAlumniGroup.url, alt: "Samresh Kumar with IIT Delhi alumni group" },
+              { type: "image", src: galleryIitDining.url, alt: "Samresh Kumar at IIT Delhi dining hall reunion" },
             ].map((item, i) => (
               <div key={i} className="overflow-hidden bg-[var(--ink)] aspect-[4/3] fade-up">
                 {item.type === "video" ? (
