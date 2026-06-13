@@ -190,13 +190,13 @@ function PreLaunchPage() {
               />
             </div>
             <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square">
-              <img src={bookStack} alt="Stack of 9 Principles" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
+              <img src={bookStack} alt="Stack of 9 Principles" className="h-full w-full object-cover ken-burns transition-transform duration-700 hover:scale-105" />
             </div>
             <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square">
-              <img src={bookStanding} alt="9 Principles standing" className="h-full w-full object-cover transition-transform duration-700 hover:scale-110" />
+              <img src={bookStanding} alt="9 Principles standing" className="h-full w-full object-cover ken-burns transition-transform duration-700 hover:scale-110" />
             </div>
             <div className="fade-up overflow-hidden rounded-2xl bg-[var(--cream)] aspect-square">
-              <img src={bookFlat} alt="9 Principles flat lay" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
+              <img src={bookFlat} alt="9 Principles flat lay" className="h-full w-full object-cover ken-burns transition-transform duration-700 hover:scale-105" />
             </div>
           </div>
 
