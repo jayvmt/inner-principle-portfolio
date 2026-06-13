@@ -102,7 +102,7 @@ function PreLaunchPage() {
 
         <div className="container-x grid md:grid-cols-2 gap-10 md:gap-14 items-center relative">
           {/* Book */}
-          <div className="relative order-1 md:order-2">
+          <div className="relative order-1 md:order-2 overflow-hidden">
             <div className="absolute -inset-10 bg-[var(--crimson)]/10 blur-3xl rounded-full" />
             <img
               src={bookHero}
