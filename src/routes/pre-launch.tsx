@@ -107,7 +107,7 @@ function PreLaunchPage() {
             <img
               src={bookHero}
               alt="9 Principles book by Samresh Kumar"
-              className="relative mx-auto w-full max-w-[280px] md:max-w-md object-cover shadow-2xl"
+              className="relative mx-auto w-full max-w-[280px] md:max-w-md object-cover shadow-2xl ken-burns transition-transform duration-700 hover:scale-105"
             />
             <span className="absolute top-4 left-4 inline-flex items-center gap-2 bg-[var(--crimson)] text-[var(--cream)] px-4 py-2 font-condensed uppercase tracking-[0.28em] text-[10px] md:text-[11px] shadow-[0_0_20px_rgba(185,28,28,0.6)]">
               <span className="h-1.5 w-1.5 rounded-full bg-[var(--cream)]" /> Coming Soon
