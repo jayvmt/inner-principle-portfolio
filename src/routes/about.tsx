@@ -52,6 +52,7 @@ function AboutPage() {
             <span className="eyebrow">The Journey</span>
             <h1 className="font-display text-3xl md:text-6xl mt-3 text-[var(--ink)] tracking-tight">
               Samresh <span className="italic text-[var(--crimson)]">Kumar</span>
+              <span className="sr-only"> — The Journey of a Writer, Entrepreneur and Investor</span>
             </h1>
             <div className="mx-auto mt-4 h-px w-24 bg-[var(--crimson)]" />
           </div>

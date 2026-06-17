@@ -69,7 +69,7 @@ function BlogPage() {
                   {p.tag}
                 </span>
               </div>
-              <h3 className="mt-5 md:mt-6 font-display text-xl md:text-2xl text-[var(--ink)] leading-snug">{p.title}</h3>
+              <h2 className="mt-5 md:mt-6 font-display text-xl md:text-2xl text-[var(--ink)] leading-snug">{p.title}</h2>
               <p className="mt-3 text-sm text-[var(--ink)]/65 leading-relaxed flex-1">{p.preview}</p>
               <div className="mt-6 md:mt-8 flex items-center justify-between border-t border-[var(--ink)]/10 pt-4 md:pt-5">
                 <span className="font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/70">

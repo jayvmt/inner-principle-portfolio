@@ -30,8 +30,7 @@ export const Route = createFileRoute("/pre-launch")({
       {
         name: "description",
         content:
-          "Reserve your spot for the launch of 9 Principles - A Business operators guide to achieving success, wealth and peace by living a life from within. Join the Early Reader List.",
-
+          "Reserve your spot for 9 Principles by Samresh Kumar — a guide to success, wealth and peace by living from within. Join the Early Reader List.",
       },
       { property: "og:title", content: "9 Principles by Samresh Kumar - Join the Early Reader List" },
       {
