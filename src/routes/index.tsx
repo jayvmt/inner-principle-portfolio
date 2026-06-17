@@ -17,6 +17,30 @@ export const Route = createFileRoute("/")({
       { property: "og:url", content: "/" },
     ],
     links: [{ rel: "canonical", href: "/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Person",
+          name: "Samresh Kumar",
+          jobTitle: "CEO, Investor and Author",
+          url: "https://samreshkumar.com",
+          sameAs: [
+            "https://www.linkedin.com/in/samresh/",
+          ],
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "Samresh Kumar",
+          url: "https://samreshkumar.com",
+        }),
+      },
+    ],
   }),
   component: HomePage,
 });
@@ -63,6 +87,7 @@ function HomePage() {
             <h1 className="font-display text-6xl md:text-8xl lg:text-[8.5rem] leading-[0.95] tracking-[-0.035em] text-[var(--ink)]">
               <span className="italic font-light text-[var(--crimson)]">Samresh </span>
               <span className="italic font-light text-[var(--ink)]">Kumar.</span>
+              <span className="sr-only"> — Writer of 9 Principles, a guide to inner transformation.</span>
             </h1>
             <p className="mt-5 md:mt-10 font-display text-xl md:text-3xl text-[var(--ink)]/85 leading-snug max-w-xl tracking-tight">
               Writer of <span className="italic text-[var(--crimson)]">9 Principles</span> - to live a life from the inside out.

@@ -1,0 +1,11 @@
+# Samresh Kumar
+
+> Personal site of Samresh Kumar — writer, entrepreneur and investor. Author of "9 Principles — To Live a Life From Inside Out", a guide to clarity, discipline and inner transformation drawn from 25+ years of building businesses across India, Vietnam, SE Asia, the UK and USA.
+
+## Pages
+
+- [Home](/): Introduction to Samresh Kumar and the 9 Principles.
+- [The Journey](/about): Background, career and personal story.
+- [9 Principles — Pre-launch](/pre-launch): Book overview and Early Reader List signup.
+- [Thoughts](/blog): Essays and reflections on business, leadership and inner growth.
+- [Contact](/contact): How to get in touch.
