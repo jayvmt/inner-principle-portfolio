@@ -97,18 +97,18 @@ function ContactPage() {
           <div className="fade-up">
             <form onSubmit={onSubmit} className="bg-white border border-[var(--ink)]/10 p-6 md:p-10 space-y-5 md:space-y-6">
               <div>
-                <label className="block eyebrow mb-2">Name</label>
-                <input required type="text" name="name"
+                <label htmlFor="contact-name" className="block eyebrow mb-2">Name</label>
+                <input id="contact-name" required type="text" name="name"
                   className="w-full bg-transparent border-b border-[var(--ink)]/25 py-3 focus:border-[var(--crimson)] outline-none text-[var(--ink)]" />
               </div>
               <div>
-                <label className="block eyebrow mb-2">Email</label>
-                <input required type="email" name="email"
+                <label htmlFor="contact-email" className="block eyebrow mb-2">Email</label>
+                <input id="contact-email" required type="email" name="email"
                   className="w-full bg-transparent border-b border-[var(--ink)]/25 py-3 focus:border-[var(--crimson)] outline-none text-[var(--ink)]" />
               </div>
               <div>
-                <label className="block eyebrow mb-2">Subject</label>
-                <select required name="subject" defaultValue=""
+                <label htmlFor="contact-subject" className="block eyebrow mb-2">Subject</label>
+                <select id="contact-subject" required name="subject" defaultValue=""
                   className="w-full bg-transparent border-b border-[var(--ink)]/25 py-3 focus:border-[var(--crimson)] outline-none text-[var(--ink)]">
                   <option value="" disabled>Select…</option>
                   <option>Book Inquiry</option>
@@ -118,8 +118,8 @@ function ContactPage() {
                 </select>
               </div>
               <div>
-                <label className="block eyebrow mb-2">Message</label>
-                <textarea required name="message" rows={5}
+                <label htmlFor="contact-message" className="block eyebrow mb-2">Message</label>
+                <textarea id="contact-message" required name="message" rows={5}
                   className="w-full bg-transparent border-b border-[var(--ink)]/25 py-3 focus:border-[var(--crimson)] outline-none text-[var(--ink)] resize-none" />
               </div>
               <button type="submit"
