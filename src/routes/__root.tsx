@@ -90,6 +90,7 @@ function RootShell({ children }: { children: React.ReactNode }) {
       <body>
         {children}
         <Scripts />
+        <script src="https://cdn-reach.hostinger.com/js/embed.js" async defer />
       </body>
     </html>
   );
