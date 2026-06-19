@@ -1,5 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { ArrowRight, Check, Loader2 } from "lucide-react";
+import { useServerFn } from "@tanstack/react-start";
+import { subscribeToReach } from "@/lib/reach.functions";
 
 export type LeadCaptureVariant = "light" | "dark";
 
@@ -8,45 +10,6 @@ interface LeadCaptureFormProps {
   variant?: LeadCaptureVariant;
   trustMessage?: string;
   className?: string;
-}
-
-interface SubscriptionPayload {
-  firstName: string;
-  email: string;
-}
-
-/**
- * Hostinger Reach integration placeholder.
- *
- * TODO: Connect to Hostinger Reach API.
- * Replace the simulated delay below with a real fetch call, e.g.:
- *
- *   await fetch("https://api.hostinger.com/reach/v1/contacts", {
- *     method: "POST",
- *     headers: {
- *       "Authorization": `Bearer ${HOSTINGER_REACH_API_KEY}`,
- *       "Content-Type": "application/json",
- *     },
- *     body: JSON.stringify({
- *       list_id: HOSTINGER_REACH_LIST_ID,
- *       first_name: payload.firstName,
- *       email: payload.email,
- *     }),
- *   });
- *
- * The API key should be stored as a secret (server-side env) and the
- * actual request should be made from a server function - never expose
- * the key in client code.
- */
-async function handleReachSubscription(payload: SubscriptionPayload): Promise<void> {
-  // Simulate network latency for now.
-  await new Promise((resolve) => setTimeout(resolve, 900));
-
-  if (!payload.email.includes("@")) {
-    throw new Error("Please enter a valid email address.");
-  }
-  // Real integration goes here.
-  return;
 }
 
 export function LeadCaptureForm({
