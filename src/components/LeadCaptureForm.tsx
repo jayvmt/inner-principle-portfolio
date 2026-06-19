@@ -23,6 +23,7 @@ export function LeadCaptureForm({
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
+  const subscribe = useServerFn(subscribeToReach);
 
   const isDark = variant === "dark";
 
@@ -48,7 +49,7 @@ export function LeadCaptureForm({
 
     try {
       setStatus("loading");
-      await handleReachSubscription({ firstName: firstName.trim(), email: email.trim() });
+      await subscribe({ data: { firstName: firstName.trim(), email: email.trim() } });
       setStatus("success");
       setFirstName("");
       setEmail("");
