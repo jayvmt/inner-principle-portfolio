@@ -1,7 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { ArrowRight, Check, Loader2 } from "lucide-react";
-import { useServerFn } from "@tanstack/react-start";
-import { subscribeToReach } from "@/lib/reach.functions";
+import { supabase } from "@/integrations/supabase/client";
 
 export type LeadCaptureVariant = "light" | "dark";
 
@@ -23,7 +22,6 @@ export function LeadCaptureForm({
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
-  const subscribe = useServerFn(subscribeToReach);
 
   const isDark = variant === "dark";
 
