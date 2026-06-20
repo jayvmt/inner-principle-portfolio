@@ -47,7 +47,15 @@ export function LeadCaptureForm({
 
     try {
       setStatus("loading");
-      await subscribe({ data: { firstName: firstName.trim(), email: email.trim() } });
+      const { error } = await supabase
+        .from("early_readers")
+        .insert({ first_name: firstName.trim(), email: email.trim().toLowerCase() });
+      if (error) {
+        if (error.code === "23505") {
+          throw new Error("This email is already on the list.");
+        }
+        throw new Error(error.message);
+      }
       setStatus("success");
       setFirstName("");
       setEmail("");
