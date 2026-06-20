@@ -1,7 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { ArrowRight, Check, Loader2 } from "lucide-react";
-import { useServerFn } from "@tanstack/react-start";
-import { subscribeToReach } from "@/lib/reach.functions";
+import { supabase } from "@/integrations/supabase/client";
 
 export type LeadCaptureVariant = "light" | "dark";
 
@@ -23,7 +22,6 @@ export function LeadCaptureForm({
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
-  const subscribe = useServerFn(subscribeToReach);
 
   const isDark = variant === "dark";
 
@@ -49,7 +47,15 @@ export function LeadCaptureForm({
 
     try {
       setStatus("loading");
-      await subscribe({ data: { firstName: firstName.trim(), email: email.trim() } });
+      const { error } = await supabase
+        .from("early_readers")
+        .insert({ first_name: firstName.trim(), email: email.trim().toLowerCase() });
+      if (error) {
+        if (error.code === "23505") {
+          throw new Error("This email is already on the list.");
+        }
+        throw new Error(error.message);
+      }
       setStatus("success");
       setFirstName("");
       setEmail("");
