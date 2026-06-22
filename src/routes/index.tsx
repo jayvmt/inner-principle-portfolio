@@ -14,9 +14,15 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Samresh Kumar - business builder, CEO, private equity investor and writer of 9 Principles. A modern guide to clarity, discipline and inner transformation." },
       { property: "og:title", content: "Samresh Kumar - 9 Principles" },
       { property: "og:description", content: "Business builder, CEO, investor and writer of 9 Principles." },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://samreshkumar.com/" },
+      { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://samreshkumar.com/og/home.jpg" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Samresh Kumar - 9 Principles" },
+      { name: "twitter:description", content: "Business builder, CEO, investor and writer of 9 Principles." },
+      { name: "twitter:image", content: "https://samreshkumar.com/og/home.jpg" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://samreshkumar.com/" }],
     scripts: [
       {
         type: "application/ld+json",
