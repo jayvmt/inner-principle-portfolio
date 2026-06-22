@@ -57,6 +57,11 @@ export function LeadCaptureForm({
         }
         throw new Error(error.message);
       }
+      // Fire-and-forget sync to Hostinger Reach. Don't block or fail the signup
+      // if the external API is down — the lead is already saved in our DB.
+      addHostingerContact({
+        data: { email: email.trim().toLowerCase(), firstName: firstName.trim() },
+      }).catch((err) => console.error("Hostinger sync failed", err));
       setStatus("success");
       setFirstName("");
       setEmail("");
