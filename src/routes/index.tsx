@@ -101,7 +101,7 @@ function HomePage() {
             <p className="mt-5 md:mt-10 font-display text-xl md:text-3xl text-[var(--ink)]/85 leading-snug max-w-xl tracking-tight">
               Writer of <span className="italic text-[var(--crimson)]">9 Principles</span> - to live a life from the inside out.
             </p>
-            <p className="mt-6 max-w-lg text-base md:text-lg text-[var(--ink)]/60 leading-relaxed font-light">
+            <p className="mt-6 max-w-lg text-base md:text-lg text-[var(--ink)]/75 leading-relaxed font-light">
               25+ years of building Businesses across Vietnam, India, SE Asia, UK and USA -
               now sharing the inner principles that quietly shaped it all.
             </p>
@@ -198,7 +198,7 @@ function HomePage() {
               {STATS.map(([n, l]) => (
                 <div key={l} className="border-t border-[var(--ink)] pt-4">
                   <div className="font-display text-2xl md:text-4xl text-[var(--crimson)] leading-none tracking-tight">{n}</div>
-                  <div className="mt-3 font-condensed uppercase tracking-[0.22em] text-[10px] md:text-xs text-[var(--ink)]/60">{l}</div>
+                  <div className="mt-3 font-condensed uppercase tracking-[0.22em] text-[10px] md:text-xs text-[var(--ink)]/75">{l}</div>
                 </div>
               ))}
             </div>
@@ -218,7 +218,7 @@ function HomePage() {
               </p>
             </div>
 
-            <div className="mt-10 pt-8 border-t border-[var(--ink)]/10 flex flex-wrap gap-x-6 gap-y-2 font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/60">
+            <div className="mt-10 pt-8 border-t border-[var(--ink)]/10 flex flex-wrap gap-x-6 gap-y-2 font-condensed uppercase tracking-[0.22em] text-[11px] text-[var(--ink)]/75">
               <span>MBA · IIM Calcutta</span>
               <span className="text-[var(--ink)]/20">/</span>
               <span>B.Tech · IIT Delhi</span>
@@ -308,7 +308,7 @@ function HomePage() {
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <h3 className="mt-6 font-display text-xl md:text-2xl text-[var(--ink)] tracking-tight">{name}</h3>
-                <p className="mt-3 text-sm text-[var(--ink)]/55 font-light leading-relaxed">{tag}</p>
+                <p className="mt-3 text-sm text-[var(--ink)]/75 font-light leading-relaxed">{tag}</p>
               </div>
             ))}
             <div className="sm:col-span-2 lg:col-span-2 bg-[var(--ink)] p-8 md:p-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-white">
