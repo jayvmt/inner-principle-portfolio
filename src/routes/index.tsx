@@ -128,6 +128,10 @@ function HomePage() {
               <img
                 src={samreshAuthor}
                 alt="Samresh Kumar - writer, entrepreneur and investor"
+                width={1200}
+                height={1600}
+                fetchPriority="high"
+                decoding="async"
                 className="w-full h-full object-cover object-top ken-burns transition-transform duration-700 group-hover:scale-[1.10]"
               />
               {/* Soft ink gradient at bottom for depth */}
