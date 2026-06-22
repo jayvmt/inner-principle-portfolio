@@ -17,6 +17,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as EmailUnsubscribeRouteImport } from './routes/email/unsubscribe'
 import { Route as LovableEmailSuppressionRouteImport } from './routes/lovable/email/suppression'
+import { Route as ApiPublicPrelaunchSignupRouteImport } from './routes/api/public/prelaunch-signup'
 import { Route as LovableEmailTransactionalSendRouteImport } from './routes/lovable/email/transactional/send'
 import { Route as LovableEmailTransactionalPreviewRouteImport } from './routes/lovable/email/transactional/preview'
 import { Route as LovableEmailQueueProcessRouteImport } from './routes/lovable/email/queue/process'
@@ -61,6 +62,12 @@ const LovableEmailSuppressionRoute = LovableEmailSuppressionRouteImport.update({
   path: '/lovable/email/suppression',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicPrelaunchSignupRoute =
+  ApiPublicPrelaunchSignupRouteImport.update({
+    id: '/api/public/prelaunch-signup',
+    path: '/api/public/prelaunch-signup',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const LovableEmailTransactionalSendRoute =
   LovableEmailTransactionalSendRouteImport.update({
     id: '/lovable/email/transactional/send',
@@ -88,6 +95,7 @@ export interface FileRoutesByFullPath {
   '/pre-launch': typeof PreLaunchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/email/unsubscribe': typeof EmailUnsubscribeRoute
+  '/api/public/prelaunch-signup': typeof ApiPublicPrelaunchSignupRoute
   '/lovable/email/suppression': typeof LovableEmailSuppressionRoute
   '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -101,6 +109,7 @@ export interface FileRoutesByTo {
   '/pre-launch': typeof PreLaunchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/email/unsubscribe': typeof EmailUnsubscribeRoute
+  '/api/public/prelaunch-signup': typeof ApiPublicPrelaunchSignupRoute
   '/lovable/email/suppression': typeof LovableEmailSuppressionRoute
   '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -115,6 +124,7 @@ export interface FileRoutesById {
   '/pre-launch': typeof PreLaunchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/email/unsubscribe': typeof EmailUnsubscribeRoute
+  '/api/public/prelaunch-signup': typeof ApiPublicPrelaunchSignupRoute
   '/lovable/email/suppression': typeof LovableEmailSuppressionRoute
   '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -130,6 +140,7 @@ export interface FileRouteTypes {
     | '/pre-launch'
     | '/sitemap.xml'
     | '/email/unsubscribe'
+    | '/api/public/prelaunch-signup'
     | '/lovable/email/suppression'
     | '/lovable/email/queue/process'
     | '/lovable/email/transactional/preview'
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/pre-launch'
     | '/sitemap.xml'
     | '/email/unsubscribe'
+    | '/api/public/prelaunch-signup'
     | '/lovable/email/suppression'
     | '/lovable/email/queue/process'
     | '/lovable/email/transactional/preview'
@@ -156,6 +168,7 @@ export interface FileRouteTypes {
     | '/pre-launch'
     | '/sitemap.xml'
     | '/email/unsubscribe'
+    | '/api/public/prelaunch-signup'
     | '/lovable/email/suppression'
     | '/lovable/email/queue/process'
     | '/lovable/email/transactional/preview'
@@ -170,6 +183,7 @@ export interface RootRouteChildren {
   PreLaunchRoute: typeof PreLaunchRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   EmailUnsubscribeRoute: typeof EmailUnsubscribeRoute
+  ApiPublicPrelaunchSignupRoute: typeof ApiPublicPrelaunchSignupRoute
   LovableEmailSuppressionRoute: typeof LovableEmailSuppressionRoute
   LovableEmailQueueProcessRoute: typeof LovableEmailQueueProcessRoute
   LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
@@ -234,6 +248,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LovableEmailSuppressionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/prelaunch-signup': {
+      id: '/api/public/prelaunch-signup'
+      path: '/api/public/prelaunch-signup'
+      fullPath: '/api/public/prelaunch-signup'
+      preLoaderRoute: typeof ApiPublicPrelaunchSignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/lovable/email/transactional/send': {
       id: '/lovable/email/transactional/send'
       path: '/lovable/email/transactional/send'
@@ -266,6 +287,7 @@ const rootRouteChildren: RootRouteChildren = {
   PreLaunchRoute: PreLaunchRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   EmailUnsubscribeRoute: EmailUnsubscribeRoute,
+  ApiPublicPrelaunchSignupRoute: ApiPublicPrelaunchSignupRoute,
   LovableEmailSuppressionRoute: LovableEmailSuppressionRoute,
   LovableEmailQueueProcessRoute: LovableEmailQueueProcessRoute,
   LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,
