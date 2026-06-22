@@ -2,6 +2,7 @@ import { useState, type FormEvent } from "react";
 import { ArrowRight, Check, Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { addHostingerContact } from "@/lib/hostinger.functions";
+import { notifyPrelaunchSignup } from "@/lib/notification.functions";
 
 export type LeadCaptureVariant = "light" | "dark";
 
