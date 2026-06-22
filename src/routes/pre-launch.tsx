@@ -40,9 +40,14 @@ export const Route = createFileRoute("/pre-launch")({
 
       },
       { property: "og:type", content: "book" },
-      { property: "og:url", content: "https://inner-principle-portfolio.lovable.app/pre-launch" },
+      { property: "og:url", content: "https://samreshkumar.com/pre-launch" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "9 Principles by Samresh Kumar - Join the Early Reader List" },
+      { name: "twitter:description", content: "A Business operators guide to achieving success, wealth and peace by living a life from within. Join the Early Reader List." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/18af7edb-9bb1-45e9-8d06-32011e193d99/id-preview-c41ff852--ba43378b-b192-4093-879c-766f05745d49.lovable.app-1781349420135.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/18af7edb-9bb1-45e9-8d06-32011e193d99/id-preview-c41ff852--ba43378b-b192-4093-879c-766f05745d49.lovable.app-1781349420135.png" },
     ],
-    links: [{ rel: "canonical", href: "https://inner-principle-portfolio.lovable.app/pre-launch" }],
+    links: [{ rel: "canonical", href: "https://samreshkumar.com/pre-launch" }],
     scripts: [
       {
         type: "application/ld+json",
