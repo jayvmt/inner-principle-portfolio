@@ -65,6 +65,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "Samresh Kumar - 9 Principles" },
       { property: "og:description", content: "Samresh Kumar - Writer, entrepreneur and investor. Writer of 9 Principles, a modern guide to clarity, discipline and inner transformation." },
       { name: "twitter:description", content: "Samresh Kumar - Writer, entrepreneur and investor. Writer of 9 Principles, a modern guide to clarity, discipline and inner transformation." },
+      { name: "google-site-verification", content: "ZP8SPwF8-7bv_5U_H_TLddkVVtyvVg4h5OnhyoZIhnQ" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
