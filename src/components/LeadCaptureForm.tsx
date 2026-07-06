@@ -56,7 +56,8 @@ export function LeadCaptureForm({
         if (error.code === "23505") {
           throw new Error("This email is already on the list.");
         }
-        throw new Error(error.message);
+        console.error("early_readers insert failed", error);
+        throw new Error("Something went wrong. Please try again.");
       }
       // Fire-and-forget sync to Hostinger Reach and notification email.
       // Don't block or fail the signup if external services are down.
