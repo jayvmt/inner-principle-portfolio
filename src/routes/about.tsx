@@ -43,7 +43,44 @@ export const Route = createFileRoute("/about")({
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/18af7edb-9bb1-45e9-8d06-32011e193d99/id-preview-c41ff852--ba43378b-b192-4093-879c-766f05745d49.lovable.app-1781349420135.png" },
     ],
     links: [{ rel: "canonical", href: "https://samreshkumar.com/about" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Person",
+          name: "Samresh Kumar",
+          url: "https://samreshkumar.com",
+          image: "https://samreshkumar.com/assets/samresh-story-portrait.jpg",
+          jobTitle: "Writer, Entrepreneur & Investor",
+          description:
+            "Writer of 9 Principles. IIT Delhi and IIM Calcutta alumnus. Founder & CEO of Mega Energy. Previously Founder of SkyX Solar, Managing Director at VinaCapital, and EVP at Masan Group.",
+          alumniOf: [
+            { "@type": "CollegeOrUniversity", name: "Indian Institute of Technology, Delhi" },
+            { "@type": "CollegeOrUniversity", name: "Indian Institute of Management, Calcutta" },
+          ],
+          worksFor: {
+            "@type": "Organization",
+            name: "Mega Energy",
+          },
+          nationality: "Indian",
+          knowsAbout: [
+            "Private Equity",
+            "Renewable Energy",
+            "Entrepreneurship",
+            "Corporate Governance",
+            "Personal Growth",
+            "Inner Transformation",
+          ],
+          award: ["Solar CEO of the Year", "Master Entrepreneur Award"],
+          sameAs: [
+            "https://www.linkedin.com/in/samreshkumar/",
+          ],
+        }),
+      },
+    ],
   }),
+
   component: AboutPage,
 });
 
