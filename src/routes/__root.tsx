@@ -32,14 +32,14 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   return (
     <div className="flex min-h-screen items-center justify-center bg-[var(--ink)] px-4 text-[var(--cream)]">
       <div className="max-w-md text-center">
         <h1 className="font-display text-3xl">Something went wrong</h1>
-        <p className="mt-3 text-sm text-[var(--cream)]/70">{error.message}</p>
+        <p className="mt-3 text-sm text-[var(--cream)]/70">{error instanceof Error ? error.message : String(error)}</p>
         <button
           onClick={() => { router.invalidate(); reset(); }}
           className="mt-6 bg-[var(--crimson)] px-6 py-3 font-condensed uppercase tracking-[0.22em] text-xs"
